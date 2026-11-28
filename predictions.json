@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:56:14-03:00",
+  "generated_at": "2026-11-28T19:08:40-03:00",
   "analysis_date": "2026-11-28",
   "total_jogos": 74,
   "odds_debug_visual": false,
@@ -7309,7 +7309,7 @@
     {
       "competicao": "Primera Division",
       "data": "2026-11-28T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
         "casa": 1,
         "visitante": 2
@@ -7498,7 +7498,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -7512,7 +7512,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -7526,7 +7526,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "BTTS",
@@ -7540,7 +7540,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -7785,7 +7785,7 @@
     {
       "competicao": "Eredivisie",
       "data": "2026-11-28T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
         "casa": 2,
         "visitante": 2
@@ -7974,7 +7974,7 @@
           "ev_bruto": 0.3677,
           "prob_mercado_justa": 0.4489,
           "valor_esperado_positivo": true,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -7988,7 +7988,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -8002,7 +8002,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "BTTS",
@@ -8016,7 +8016,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -15010,9 +15010,9 @@
     }
   ],
   "acertos_hoje": {
-    "acertos": 67,
-    "total": 124,
-    "taxa": 0.54
+    "acertos": 71,
+    "total": 132,
+    "taxa": 0.538
   },
   "daily_tips_ids": [
     {
@@ -15042,7 +15042,25 @@
   ],
   "daily_tips_date": "2026-11-28",
   "recovery_tip": {
-    "ativo": false
+    "ativo": true,
+    "disparado_em": "2026-11-28T19:08:39-03:00",
+    "jogo": {
+      "casa": "Feyenoord",
+      "visitante": "Ajax",
+      "data": "2026-11-29T13:30:00Z",
+      "competicao": "Eredivisie",
+      "times": {
+        "casa": "Feyenoord",
+        "visitante": "Ajax"
+      }
+    },
+    "palpite": {
+      "tipo": "OVER_UNDER",
+      "opcao": "OVER_1.5",
+      "probabilidade": 0.9177,
+      "confianca": "HIGH",
+      "resultado_verificador": null
+    }
   },
   "recovery_tip_date": "2026-11-28"
 }
