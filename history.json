@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T17:57:47-03:00",
-      "finalizados": 23,
-      "taxa_geral": 0.628,
-      "total_acertos": 59,
-      "total_palpites": 94,
+      "ultima_atualizacao": "2026-11-29T18:10:46-03:00",
+      "finalizados": 26,
+      "taxa_geral": 0.589,
+      "total_acertos": 63,
+      "total_palpites": 107,
       "mercados": {
         "WINNER": {
-          "acertos": 9,
-          "total": 23,
-          "taxa": 0.391
+          "acertos": 10,
+          "total": 26,
+          "taxa": 0.385
         },
         "OVER_UNDER": {
-          "acertos": 35,
-          "total": 46,
-          "taxa": 0.761
+          "acertos": 38,
+          "total": 52,
+          "taxa": 0.731
         },
         "BTTS": {
           "acertos": 15,
-          "total": 23,
-          "taxa": 0.652
+          "total": 26,
+          "taxa": 0.577
         },
         "EMPATE": {
           "acertos": 0,
-          "total": 2,
+          "total": 3,
           "taxa": 0.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 23,
-          "brier": 0.7059,
-          "log_loss": 1.1668
+          "n": 26,
+          "brier": 0.688,
+          "log_loss": 1.1388
         },
         "OVER_UNDER": {
-          "n": 23,
-          "brier": 0.2416,
-          "log_loss": 0.6768
+          "n": 26,
+          "brier": 0.2606,
+          "log_loss": 0.7212
         },
         "BTTS": {
-          "n": 23,
-          "brier": 0.2137,
-          "log_loss": 0.617
+          "n": 26,
+          "brier": 0.2251,
+          "log_loss": 0.6413
         }
       },
       "jogos": [
@@ -909,6 +909,124 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.623,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T19:00:00Z",
+          "casa": "Vitória",
+          "visitante": "Santos",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "2-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.372,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.571,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.707,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.497,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.31,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T19:00:00Z",
+          "casa": "NEC",
+          "visitante": "Twente",
+          "competicao": "Eredivisie",
+          "placar": "0-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "HIGH",
+              "probabilidade": 0.729,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.639,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.976,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.739,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T19:00:00Z",
+          "casa": "Coritiba",
+          "visitante": "Flamengo",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.508,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.521,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.711,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.526,
+              "resultado": "ERRO"
             }
           ]
         }
