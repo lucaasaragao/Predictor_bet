@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T18:34:48-03:00",
-      "finalizados": 26,
-      "taxa_geral": 0.589,
-      "total_acertos": 63,
-      "total_palpites": 107,
+      "ultima_atualizacao": "2026-11-29T18:42:34-03:00",
+      "finalizados": 27,
+      "taxa_geral": 0.595,
+      "total_acertos": 66,
+      "total_palpites": 111,
       "mercados": {
         "WINNER": {
-          "acertos": 10,
-          "total": 26,
-          "taxa": 0.385
+          "acertos": 11,
+          "total": 27,
+          "taxa": 0.407
         },
         "OVER_UNDER": {
-          "acertos": 38,
-          "total": 52,
-          "taxa": 0.731
+          "acertos": 39,
+          "total": 54,
+          "taxa": 0.722
         },
         "BTTS": {
-          "acertos": 15,
-          "total": 26,
-          "taxa": 0.577
+          "acertos": 16,
+          "total": 27,
+          "taxa": 0.593
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 26,
-          "brier": 0.688,
-          "log_loss": 1.1388
+          "n": 27,
+          "brier": 0.6715,
+          "log_loss": 1.1154
         },
         "OVER_UNDER": {
-          "n": 26,
-          "brier": 0.2606,
-          "log_loss": 0.7212
+          "n": 27,
+          "brier": 0.2613,
+          "log_loss": 0.7223
         },
         "BTTS": {
-          "n": 26,
-          "brier": 0.2251,
-          "log_loss": 0.6413
+          "n": 27,
+          "brier": 0.2247,
+          "log_loss": 0.6405
         }
       },
       "jogos": [
@@ -1027,6 +1027,43 @@
               "confianca": "LOW",
               "probabilidade": 0.526,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T19:45:00Z",
+          "casa": "Como 1907",
+          "visitante": "Juventus",
+          "competicao": "Serie A",
+          "placar": "3-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.602,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.528,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.739,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.538,
+              "resultado": "ACERTO"
             }
           ]
         }
