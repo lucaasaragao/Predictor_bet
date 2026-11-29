@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:58:45-03:00",
+  "generated_at": "2026-11-28T21:35:46-03:00",
   "analysis_date": "2026-11-28",
   "total_jogos": 5,
   "temporada": 2026,
@@ -8,30 +8,30 @@
       "game_id": 21718204,
       "competicao": "NBA",
       "data": "2026-11-28T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 10:37",
+      "tempo": "Final",
       "times": {
         "casa": "Washington Wizards",
         "visitante": "Orlando Magic",
         "abrev_casa": "WAS",
         "abrev_visit": "ORL"
       },
-      "placar_casa": 71,
-      "placar_visitante": 95,
+      "placar_casa": 91,
+      "placar_visitante": 116,
       "quarters": {
         "casa": [
           21,
           17,
           30,
-          3
+          23
         ],
         "visitante": [
           30,
           38,
           27,
-          0
+          21
         ]
       },
       "probabilidades": {
@@ -67,7 +67,7 @@
           "confianca": "LOW",
           "justificativa": "Orlando Magic favorito com 55.6% de chance (spread esperado: -1.5 pts).",
           "edge": 0.112,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -77,7 +77,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 228.7 pts. Linha: 228.5. Tendência de OVER.",
           "edge": 0.0019,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -86,7 +86,7 @@
           "confianca": "LOW",
           "justificativa": "Orlando Magic favorito por ~1.5 pontos.",
           "edge": 0.075,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -95,28 +95,28 @@
       "competicao": "NBA",
       "data": "2026-11-28T00:00:00.000Z",
       "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Q2 2:57",
+      "status_display": "3rd Qtr",
+      "periodo": 3,
+      "tempo": "Q3 4:36",
       "times": {
         "casa": "Charlotte Hornets",
         "visitante": "Brooklyn Nets",
         "abrev_casa": "CHA",
         "abrev_visit": "BKN"
       },
-      "placar_casa": 40,
-      "placar_visitante": 64,
+      "placar_casa": 73,
+      "placar_visitante": 87,
       "quarters": {
         "casa": [
           21,
-          19,
-          0,
+          29,
+          23,
           0
         ],
         "visitante": [
           39,
-          25,
-          0,
+          34,
+          14,
           0
         ]
       },
@@ -457,8 +457,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 0,
-    "total": 0,
-    "taxa": null
+    "acertos": 1,
+    "total": 3,
+    "taxa": 0.3333
   }
 }
