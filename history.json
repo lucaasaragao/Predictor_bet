@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T15:29:47-03:00",
-      "finalizados": 17,
-      "taxa_geral": 0.643,
-      "total_acertos": 45,
-      "total_palpites": 70,
+      "ultima_atualizacao": "2026-11-29T15:37:23-03:00",
+      "finalizados": 19,
+      "taxa_geral": 0.628,
+      "total_acertos": 49,
+      "total_palpites": 78,
       "mercados": {
         "WINNER": {
           "acertos": 7,
-          "total": 17,
-          "taxa": 0.412
+          "total": 19,
+          "taxa": 0.368
         },
         "OVER_UNDER": {
-          "acertos": 25,
-          "total": 34,
-          "taxa": 0.735
+          "acertos": 28,
+          "total": 38,
+          "taxa": 0.737
         },
         "BTTS": {
-          "acertos": 13,
-          "total": 17,
-          "taxa": 0.765
+          "acertos": 14,
+          "total": 19,
+          "taxa": 0.737
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 17,
-          "brier": 0.7295,
-          "log_loss": 1.2018
+          "n": 19,
+          "brier": 0.7345,
+          "log_loss": 1.2068
         },
         "OVER_UNDER": {
-          "n": 17,
-          "brier": 0.2568,
-          "log_loss": 0.7109
+          "n": 19,
+          "brier": 0.2459,
+          "log_loss": 0.6879
         },
         "BTTS": {
-          "n": 17,
-          "brier": 0.1755,
-          "log_loss": 0.5362
+          "n": 19,
+          "brier": 0.1911,
+          "log_loss": 0.5695
         }
       },
       "jogos": [
@@ -686,6 +686,80 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.653,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T16:30:00Z",
+          "casa": "Hoffenheim",
+          "visitante": "Augsburg",
+          "competicao": "Bundesliga",
+          "placar": "0-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.467,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.527,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.88,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.693,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T16:30:00Z",
+          "casa": "Arsenal",
+          "visitante": "Man City",
+          "competicao": "Premier League",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.391,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.544,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.793,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.592,
               "resultado": "ACERTO"
             }
           ]
