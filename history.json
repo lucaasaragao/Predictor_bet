@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T17:25:56-03:00",
-      "finalizados": 22,
-      "taxa_geral": 0.622,
-      "total_acertos": 56,
-      "total_palpites": 90,
+      "ultima_atualizacao": "2026-11-29T17:34:53-03:00",
+      "finalizados": 23,
+      "taxa_geral": 0.628,
+      "total_acertos": 59,
+      "total_palpites": 94,
       "mercados": {
         "WINNER": {
           "acertos": 9,
-          "total": 22,
-          "taxa": 0.409
+          "total": 23,
+          "taxa": 0.391
         },
         "OVER_UNDER": {
-          "acertos": 33,
-          "total": 44,
-          "taxa": 0.75
+          "acertos": 35,
+          "total": 46,
+          "taxa": 0.761
         },
         "BTTS": {
-          "acertos": 14,
-          "total": 22,
-          "taxa": 0.636
+          "acertos": 15,
+          "total": 23,
+          "taxa": 0.652
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 22,
-          "brier": 0.7005,
-          "log_loss": 1.1601
+          "n": 23,
+          "brier": 0.7059,
+          "log_loss": 1.1668
         },
         "OVER_UNDER": {
-          "n": 22,
-          "brier": 0.2453,
-          "log_loss": 0.6843
+          "n": 23,
+          "brier": 0.2416,
+          "log_loss": 0.6768
         },
         "BTTS": {
-          "n": 22,
-          "brier": 0.217,
-          "log_loss": 0.6236
+          "n": 23,
+          "brier": 0.2137,
+          "log_loss": 0.617
         }
       },
       "jogos": [
@@ -872,6 +872,43 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.674,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T18:30:00Z",
+          "casa": "Dortmund",
+          "visitante": "Leverkusen",
+          "competicao": "Bundesliga",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.473,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.6,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.83,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.623,
+              "resultado": "ACERTO"
             }
           ]
         }
