@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T16:56:24-03:00",
-      "finalizados": 21,
-      "taxa_geral": 0.628,
-      "total_acertos": 54,
-      "total_palpites": 86,
+      "ultima_atualizacao": "2026-11-29T17:10:24-03:00",
+      "finalizados": 22,
+      "taxa_geral": 0.622,
+      "total_acertos": 56,
+      "total_palpites": 90,
       "mercados": {
         "WINNER": {
-          "acertos": 8,
-          "total": 21,
-          "taxa": 0.381
+          "acertos": 9,
+          "total": 22,
+          "taxa": 0.409
         },
         "OVER_UNDER": {
-          "acertos": 32,
-          "total": 42,
-          "taxa": 0.762
+          "acertos": 33,
+          "total": 44,
+          "taxa": 0.75
         },
         "BTTS": {
           "acertos": 14,
-          "total": 21,
-          "taxa": 0.667
+          "total": 22,
+          "taxa": 0.636
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 21,
-          "brier": 0.7202,
-          "log_loss": 1.1889
+          "n": 22,
+          "brier": 0.7005,
+          "log_loss": 1.1601
         },
         "OVER_UNDER": {
-          "n": 21,
-          "brier": 0.2352,
-          "log_loss": 0.6633
+          "n": 22,
+          "brier": 0.2453,
+          "log_loss": 0.6843
         },
         "BTTS": {
-          "n": 21,
-          "brier": 0.2067,
-          "log_loss": 0.6023
+          "n": 22,
+          "brier": 0.217,
+          "log_loss": 0.6236
         }
       },
       "jogos": [
@@ -834,6 +834,43 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.572,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T18:00:00Z",
+          "casa": "Gil Vicente",
+          "visitante": "Estoril Praia",
+          "competicao": "Primeira Liga",
+          "placar": "4-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.573,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.676,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.594,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.674,
               "resultado": "ERRO"
             }
           ]
