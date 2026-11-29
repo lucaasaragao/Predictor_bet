@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T20:35:08-03:00",
-      "finalizados": 30,
-      "taxa_geral": 0.602,
-      "total_acertos": 74,
-      "total_palpites": 123,
+      "ultima_atualizacao": "2026-11-29T20:42:38-03:00",
+      "finalizados": 33,
+      "taxa_geral": 0.61,
+      "total_acertos": 83,
+      "total_palpites": 136,
       "mercados": {
         "WINNER": {
-          "acertos": 12,
-          "total": 30,
-          "taxa": 0.4
+          "acertos": 15,
+          "total": 33,
+          "taxa": 0.455
         },
         "OVER_UNDER": {
-          "acertos": 45,
-          "total": 60,
-          "taxa": 0.75
+          "acertos": 48,
+          "total": 66,
+          "taxa": 0.727
         },
         "BTTS": {
-          "acertos": 17,
-          "total": 30,
-          "taxa": 0.567
+          "acertos": 20,
+          "total": 33,
+          "taxa": 0.606
         },
         "EMPATE": {
           "acertos": 0,
-          "total": 3,
+          "total": 4,
           "taxa": 0.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 30,
-          "brier": 0.6845,
-          "log_loss": 1.1376
+          "n": 33,
+          "brier": 0.6597,
+          "log_loss": 1.1015
         },
         "OVER_UNDER": {
-          "n": 30,
-          "brier": 0.2571,
-          "log_loss": 0.7132
+          "n": 33,
+          "brier": 0.2612,
+          "log_loss": 0.7211
         },
         "BTTS": {
-          "n": 30,
-          "brier": 0.2272,
-          "log_loss": 0.6457
+          "n": 33,
+          "brier": 0.228,
+          "log_loss": 0.6475
         }
       },
       "jogos": [
@@ -1174,6 +1174,124 @@
               "opcao": "YES",
               "confianca": "HIGH",
               "probabilidade": 0.703,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T21:30:00Z",
+          "casa": "Corinthians",
+          "visitante": "Grêmio",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "3-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.428,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.516,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.8,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.596,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T21:30:00Z",
+          "casa": "Internacional",
+          "visitante": "Bragantino",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.55,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.552,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.826,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.409,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T21:30:00Z",
+          "casa": "Mirassol",
+          "visitante": "Paranaense",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "3-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.46,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.608,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.675,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.544,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.31,
               "resultado": "ERRO"
             }
           ]
