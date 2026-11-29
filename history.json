@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T15:22:18-03:00",
-      "finalizados": 16,
-      "taxa_geral": 0.621,
-      "total_acertos": 41,
-      "total_palpites": 66,
+      "ultima_atualizacao": "2026-11-29T15:29:47-03:00",
+      "finalizados": 17,
+      "taxa_geral": 0.643,
+      "total_acertos": 45,
+      "total_palpites": 70,
       "mercados": {
         "WINNER": {
-          "acertos": 6,
-          "total": 16,
-          "taxa": 0.375
+          "acertos": 7,
+          "total": 17,
+          "taxa": 0.412
         },
         "OVER_UNDER": {
-          "acertos": 23,
-          "total": 32,
-          "taxa": 0.719
+          "acertos": 25,
+          "total": 34,
+          "taxa": 0.735
         },
         "BTTS": {
-          "acertos": 12,
-          "total": 16,
-          "taxa": 0.75
+          "acertos": 13,
+          "total": 17,
+          "taxa": 0.765
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 16,
-          "brier": 0.7622,
-          "log_loss": 1.248
+          "n": 17,
+          "brier": 0.7295,
+          "log_loss": 1.2018
         },
         "OVER_UNDER": {
-          "n": 16,
-          "brier": 0.268,
-          "log_loss": 0.735
+          "n": 17,
+          "brier": 0.2568,
+          "log_loss": 0.7109
         },
         "BTTS": {
-          "n": 16,
-          "brier": 0.1796,
-          "log_loss": 0.5445
+          "n": 17,
+          "brier": 0.1755,
+          "log_loss": 0.5362
         }
       },
       "jogos": [
@@ -649,6 +649,43 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.629,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T16:15:00Z",
+          "casa": "Toulouse",
+          "visitante": "Stade Rennais",
+          "competicao": "Ligue 1",
+          "placar": "3-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.63,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.515,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.885,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.653,
               "resultado": "ACERTO"
             }
           ]
