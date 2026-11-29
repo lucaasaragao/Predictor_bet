@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-11-29",
-      "ultima_atualizacao": "2026-11-29T10:57:46-03:00",
-      "finalizados": 2,
-      "taxa_geral": 0.5,
-      "total_acertos": 4,
-      "total_palpites": 8,
+      "ultima_atualizacao": "2026-11-29T11:11:10-03:00",
+      "finalizados": 4,
+      "taxa_geral": 0.562,
+      "total_acertos": 9,
+      "total_palpites": 16,
       "mercados": {
         "WINNER": {
-          "acertos": 0,
-          "total": 2,
-          "taxa": 0.0
+          "acertos": 1,
+          "total": 4,
+          "taxa": 0.25
         },
         "OVER_UNDER": {
-          "acertos": 3,
-          "total": 4,
+          "acertos": 6,
+          "total": 8,
           "taxa": 0.75
         },
         "BTTS": {
-          "acertos": 1,
-          "total": 2,
+          "acertos": 2,
+          "total": 4,
           "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 2,
-          "brier": 0.992,
-          "log_loss": 1.5477
+          "n": 4,
+          "brier": 0.8334,
+          "log_loss": 1.3315
         },
         "OVER_UNDER": {
-          "n": 2,
-          "brier": 0.2635,
-          "log_loss": 0.7151
+          "n": 4,
+          "brier": 0.268,
+          "log_loss": 0.7266
         },
         "BTTS": {
-          "n": 2,
-          "brier": 0.2509,
-          "log_loss": 0.6893
+          "n": 4,
+          "brier": 0.2453,
+          "log_loss": 0.6806
         }
       },
       "jogos": [
@@ -112,6 +112,80 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.609,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T12:00:00Z",
+          "casa": "Everton",
+          "visitante": "Liverpool",
+          "competicao": "Premier League",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.391,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.544,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.793,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.592,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T12:00:00Z",
+          "casa": "Swansea",
+          "visitante": "Cardiff",
+          "competicao": "Championship",
+          "placar": "3-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
               "resultado": "ERRO"
             }
           ]
