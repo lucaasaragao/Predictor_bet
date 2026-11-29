@@ -2,43 +2,48 @@
   "dias": [
     {
       "data": "2026-11-28",
-      "ultima_atualizacao": "2026-11-28T22:56:30-03:00",
-      "finalizados": 38,
-      "taxa_geral": 0.526,
-      "total_acertos": 80,
-      "total_palpites": 152,
+      "ultima_atualizacao": "2026-11-28T23:15:44-03:00",
+      "finalizados": 39,
+      "taxa_geral": 0.516,
+      "total_acertos": 81,
+      "total_palpites": 157,
       "mercados": {
         "WINNER": {
           "acertos": 20,
-          "total": 38,
-          "taxa": 0.526
+          "total": 39,
+          "taxa": 0.513
         },
         "OVER_UNDER": {
-          "acertos": 38,
-          "total": 76,
+          "acertos": 39,
+          "total": 78,
           "taxa": 0.5
         },
         "BTTS": {
           "acertos": 22,
-          "total": 38,
-          "taxa": 0.579
+          "total": 39,
+          "taxa": 0.564
+        },
+        "EMPATE": {
+          "acertos": 0,
+          "total": 1,
+          "taxa": 0.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 38,
-          "brier": 0.6417,
-          "log_loss": 1.0783
+          "n": 39,
+          "brier": 0.6432,
+          "log_loss": 1.0801
         },
         "OVER_UNDER": {
-          "n": 38,
-          "brier": 0.238,
-          "log_loss": 0.6658
+          "n": 39,
+          "brier": 0.2403,
+          "log_loss": 0.6704
         },
         "BTTS": {
-          "n": 38,
-          "brier": 0.2672,
-          "log_loss": 0.7279
+          "n": 39,
+          "brier": 0.2667,
+          "log_loss": 0.7269
         }
       },
       "jogos": [
@@ -1444,6 +1449,50 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.676,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-29T00:00:00Z",
+          "casa": "Botafogo",
+          "visitante": "Bahia",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.372,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.571,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.707,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.497,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.31,
               "resultado": "ERRO"
             }
           ]
