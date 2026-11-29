@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-11-28",
-      "ultima_atualizacao": "2026-11-28T22:01:10-03:00",
-      "finalizados": 34,
-      "taxa_geral": 0.537,
-      "total_acertos": 73,
-      "total_palpites": 136,
+      "ultima_atualizacao": "2026-11-28T22:14:43-03:00",
+      "finalizados": 38,
+      "taxa_geral": 0.526,
+      "total_acertos": 80,
+      "total_palpites": 152,
       "mercados": {
         "WINNER": {
-          "acertos": 18,
-          "total": 34,
-          "taxa": 0.529
+          "acertos": 20,
+          "total": 38,
+          "taxa": 0.526
         },
         "OVER_UNDER": {
-          "acertos": 35,
-          "total": 68,
-          "taxa": 0.515
+          "acertos": 38,
+          "total": 76,
+          "taxa": 0.5
         },
         "BTTS": {
-          "acertos": 20,
-          "total": 34,
-          "taxa": 0.588
+          "acertos": 22,
+          "total": 38,
+          "taxa": 0.579
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 34,
-          "brier": 0.6429,
-          "log_loss": 1.0816
+          "n": 38,
+          "brier": 0.6417,
+          "log_loss": 1.0783
         },
         "OVER_UNDER": {
-          "n": 34,
-          "brier": 0.2296,
-          "log_loss": 0.6478
+          "n": 38,
+          "brier": 0.238,
+          "log_loss": 0.6658
         },
         "BTTS": {
-          "n": 34,
-          "brier": 0.2599,
-          "log_loss": 0.7124
+          "n": 38,
+          "brier": 0.2672,
+          "log_loss": 0.7279
         }
       },
       "jogos": [
@@ -1296,6 +1296,154 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.518,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-28T12:30:00Z",
+          "casa": "Lincoln City",
+          "visitante": "Wolverhampton",
+          "competicao": "Championship",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.428,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.509,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.748,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.464,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-28T12:30:00Z",
+          "casa": "Preston NE",
+          "visitante": "Norwich",
+          "competicao": "Championship",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.365,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.508,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.756,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.553,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-28T12:30:00Z",
+          "casa": "Blackburn",
+          "visitante": "Charlton",
+          "competicao": "Championship",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-28T20:00:00Z",
+          "casa": "Palmeiras",
+          "visitante": "Estudiantes LP",
+          "competicao": "Copa Libertadores",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.465,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.517,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.864,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.676,
               "resultado": "ERRO"
             }
           ]
