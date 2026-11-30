@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-11-30",
-      "ultima_atualizacao": "2026-11-30T19:00:05-03:00",
-      "finalizados": 2,
-      "taxa_geral": 0.667,
-      "total_acertos": 6,
-      "total_palpites": 9,
+      "ultima_atualizacao": "2026-11-30T19:14:57-03:00",
+      "finalizados": 4,
+      "taxa_geral": 0.588,
+      "total_acertos": 10,
+      "total_palpites": 17,
       "mercados": {
         "WINNER": {
-          "acertos": 1,
-          "total": 2,
+          "acertos": 2,
+          "total": 4,
           "taxa": 0.5
         },
         "OVER_UNDER": {
+          "acertos": 5,
+          "total": 8,
+          "taxa": 0.625
+        },
+        "BTTS": {
           "acertos": 3,
           "total": 4,
           "taxa": 0.75
-        },
-        "BTTS": {
-          "acertos": 2,
-          "total": 2,
-          "taxa": 1.0
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 2,
-          "brier": 0.5625,
-          "log_loss": 0.9448
+          "n": 4,
+          "brier": 0.6291,
+          "log_loss": 1.0196
         },
         "OVER_UNDER": {
-          "n": 2,
-          "brier": 0.1691,
-          "log_loss": 0.5297
+          "n": 4,
+          "brier": 0.1908,
+          "log_loss": 0.5729
         },
         "BTTS": {
-          "n": 2,
-          "brier": 0.1846,
-          "log_loss": 0.5604
+          "n": 4,
+          "brier": 0.2054,
+          "log_loss": 0.6026
         }
       },
       "jogos": [
@@ -124,6 +124,80 @@
               "opcao": "X",
               "confianca": "LOW",
               "probabilidade": 0.315,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-30T20:00:00Z",
+          "casa": "Espanyol",
+          "visitante": "Getafe",
+          "competicao": "Primera Division",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.537,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.625,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.655,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.594,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-11-30T20:15:00Z",
+          "casa": "SL Benfica",
+          "visitante": "Famalicão",
+          "competicao": "Primeira Liga",
+          "placar": "4-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.379,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.533,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.738,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.533,
               "resultado": "ERRO"
             }
           ]
