@@ -2,43 +2,48 @@
   "dias": [
     {
       "data": "2026-12-02",
-      "ultima_atualizacao": "2026-12-02T18:57:52-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.75,
-      "total_acertos": 15,
-      "total_palpites": 20,
+      "ultima_atualizacao": "2026-12-02T19:15:09-03:00",
+      "finalizados": 8,
+      "taxa_geral": 0.667,
+      "total_acertos": 22,
+      "total_palpites": 33,
       "mercados": {
         "WINNER": {
           "acertos": 4,
-          "total": 5,
-          "taxa": 0.8
+          "total": 8,
+          "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 9,
-          "total": 10,
-          "taxa": 0.9
+          "acertos": 13,
+          "total": 16,
+          "taxa": 0.812
         },
         "BTTS": {
-          "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
+          "acertos": 4,
+          "total": 8,
+          "taxa": 0.5
+        },
+        "EMPATE": {
+          "acertos": 1,
+          "total": 1,
+          "taxa": 1.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 5,
-          "brier": 0.5333,
-          "log_loss": 0.8966
+          "n": 8,
+          "brier": 0.6085,
+          "log_loss": 1.0029
         },
         "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.2124,
-          "log_loss": 0.6125
+          "n": 8,
+          "brier": 0.2186,
+          "log_loss": 0.6268
         },
         "BTTS": {
-          "n": 5,
-          "brier": 0.2953,
-          "log_loss": 0.7897
+          "n": 8,
+          "brier": 0.2641,
+          "log_loss": 0.7249
         }
       },
       "jogos": [
@@ -223,6 +228,124 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.592,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-02T20:15:00Z",
+          "casa": "Bournemouth",
+          "visitante": "Brighton Hove",
+          "competicao": "Premier League",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.423,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.575,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.752,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.452,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.307,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-02T20:15:00Z",
+          "casa": "Brentford",
+          "visitante": "Arsenal",
+          "competicao": "Premier League",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.486,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.512,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.894,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.31,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-02T20:15:00Z",
+          "casa": "Newcastle",
+          "visitante": "Man United",
+          "competicao": "Premier League",
+          "placar": "2-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.368,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.506,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.767,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.564,
               "resultado": "ACERTO"
             }
           ]
