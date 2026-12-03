@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-02",
-      "ultima_atualizacao": "2026-12-02T23:07:49-03:00",
-      "finalizados": 10,
-      "taxa_geral": 0.707,
-      "total_acertos": 29,
-      "total_palpites": 41,
+      "ultima_atualizacao": "2026-12-02T23:30:45-03:00",
+      "finalizados": 11,
+      "taxa_geral": 0.696,
+      "total_acertos": 32,
+      "total_palpites": 46,
       "mercados": {
         "WINNER": {
           "acertos": 6,
-          "total": 10,
-          "taxa": 0.6
+          "total": 11,
+          "taxa": 0.545
         },
         "OVER_UNDER": {
-          "acertos": 17,
-          "total": 20,
-          "taxa": 0.85
+          "acertos": 18,
+          "total": 22,
+          "taxa": 0.818
         },
         "BTTS": {
-          "acertos": 5,
-          "total": 10,
-          "taxa": 0.5
+          "acertos": 6,
+          "total": 11,
+          "taxa": 0.545
         },
         "EMPATE": {
-          "acertos": 1,
-          "total": 1,
+          "acertos": 2,
+          "total": 2,
           "taxa": 1.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 10,
-          "brier": 0.5609,
-          "log_loss": 0.9383
+          "n": 11,
+          "brier": 0.5749,
+          "log_loss": 0.9594
         },
         "OVER_UNDER": {
-          "n": 10,
-          "brier": 0.2235,
-          "log_loss": 0.6373
+          "n": 11,
+          "brier": 0.2199,
+          "log_loss": 0.6303
         },
         "BTTS": {
-          "n": 10,
-          "brier": 0.2607,
-          "log_loss": 0.7174
+          "n": 11,
+          "brier": 0.26,
+          "log_loss": 0.7157
         }
       },
       "jogos": [
@@ -420,6 +420,50 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.565,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-03T00:30:00Z",
+          "casa": "Flamengo",
+          "visitante": "Chapecoense",
+          "competicao": "Campeonato Brasileiro Série A",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.372,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.571,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.707,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.497,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.31,
               "resultado": "ACERTO"
             }
           ]
