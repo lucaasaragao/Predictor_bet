@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-05",
-      "ultima_atualizacao": "2026-12-05T19:33:08-03:00",
-      "finalizados": 40,
-      "taxa_geral": 0.613,
-      "total_acertos": 98,
-      "total_palpites": 160,
+      "ultima_atualizacao": "2026-12-05T19:40:32-03:00",
+      "finalizados": 41,
+      "taxa_geral": 0.61,
+      "total_acertos": 100,
+      "total_palpites": 164,
       "mercados": {
         "WINNER": {
-          "acertos": 15,
-          "total": 40,
-          "taxa": 0.375
+          "acertos": 16,
+          "total": 41,
+          "taxa": 0.39
         },
         "OVER_UNDER": {
-          "acertos": 61,
-          "total": 80,
-          "taxa": 0.762
+          "acertos": 62,
+          "total": 82,
+          "taxa": 0.756
         },
         "BTTS": {
           "acertos": 22,
-          "total": 40,
-          "taxa": 0.55
+          "total": 41,
+          "taxa": 0.537
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 40,
-          "brier": 0.6892,
-          "log_loss": 1.1208
+          "n": 41,
+          "brier": 0.684,
+          "log_loss": 1.1136
         },
         "OVER_UNDER": {
-          "n": 40,
-          "brier": 0.2545,
-          "log_loss": 0.7014
+          "n": 41,
+          "brier": 0.2568,
+          "log_loss": 0.7062
         },
         "BTTS": {
-          "n": 40,
-          "brier": 0.2486,
-          "log_loss": 0.6911
+          "n": 41,
+          "brier": 0.2492,
+          "log_loss": 0.6924
         }
       },
       "jogos": [
@@ -1518,6 +1518,43 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.433,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T20:30:00Z",
+          "casa": "Braga",
+          "visitante": "Arouca",
+          "competicao": "Primeira Liga",
+          "placar": "3-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.438,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.592,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.691,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.523,
               "resultado": "ERRO"
             }
           ]
