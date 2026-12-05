@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-05",
-      "ultima_atualizacao": "2026-12-05T15:58:48-03:00",
-      "finalizados": 25,
-      "taxa_geral": 0.65,
-      "total_acertos": 65,
-      "total_palpites": 100,
+      "ultima_atualizacao": "2026-12-05T16:09:39-03:00",
+      "finalizados": 26,
+      "taxa_geral": 0.654,
+      "total_acertos": 68,
+      "total_palpites": 104,
       "mercados": {
         "WINNER": {
           "acertos": 11,
-          "total": 25,
-          "taxa": 0.44
+          "total": 26,
+          "taxa": 0.423
         },
         "OVER_UNDER": {
-          "acertos": 41,
-          "total": 50,
-          "taxa": 0.82
+          "acertos": 43,
+          "total": 52,
+          "taxa": 0.827
         },
         "BTTS": {
-          "acertos": 13,
-          "total": 25,
-          "taxa": 0.52
+          "acertos": 14,
+          "total": 26,
+          "taxa": 0.538
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 25,
-          "brier": 0.6838,
-          "log_loss": 1.1083
+          "n": 26,
+          "brier": 0.6985,
+          "log_loss": 1.1294
         },
         "OVER_UNDER": {
-          "n": 25,
-          "brier": 0.2631,
-          "log_loss": 0.7184
+          "n": 26,
+          "brier": 0.2545,
+          "log_loss": 0.6994
         },
         "BTTS": {
-          "n": 25,
-          "brier": 0.2426,
-          "log_loss": 0.6794
+          "n": 26,
+          "brier": 0.2357,
+          "log_loss": 0.6645
         }
       },
       "jogos": [
@@ -963,6 +963,43 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.616,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T17:00:00Z",
+          "casa": "Frosinone",
+          "visitante": "Inter",
+          "competicao": "Serie A",
+          "placar": "4-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.609,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.617,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.953,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.768,
               "resultado": "ACERTO"
             }
           ]
