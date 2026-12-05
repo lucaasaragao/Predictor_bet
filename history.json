@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-05",
-      "ultima_atualizacao": "2026-12-05T14:24:58-03:00",
-      "finalizados": 21,
-      "taxa_geral": 0.69,
-      "total_acertos": 58,
-      "total_palpites": 84,
+      "ultima_atualizacao": "2026-12-05T14:33:03-03:00",
+      "finalizados": 24,
+      "taxa_geral": 0.646,
+      "total_acertos": 62,
+      "total_palpites": 96,
       "mercados": {
         "WINNER": {
-          "acertos": 10,
-          "total": 21,
-          "taxa": 0.476
+          "acertos": 11,
+          "total": 24,
+          "taxa": 0.458
         },
         "OVER_UNDER": {
-          "acertos": 36,
-          "total": 42,
-          "taxa": 0.857
+          "acertos": 39,
+          "total": 48,
+          "taxa": 0.812
         },
         "BTTS": {
           "acertos": 12,
-          "total": 21,
-          "taxa": 0.571
+          "total": 24,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 21,
-          "brier": 0.675,
+          "n": 24,
+          "brier": 0.6734,
           "log_loss": 1.0938
         },
         "OVER_UNDER": {
-          "n": 21,
-          "brier": 0.2491,
-          "log_loss": 0.6894
+          "n": 24,
+          "brier": 0.2557,
+          "log_loss": 0.703
         },
         "BTTS": {
-          "n": 21,
-          "brier": 0.2411,
-          "log_loss": 0.6766
+          "n": 24,
+          "brier": 0.2477,
+          "log_loss": 0.69
         }
       },
       "jogos": [
@@ -815,6 +815,117 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.697,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T15:15:00Z",
+          "casa": "Rayo Vallecano",
+          "visitante": "Levante",
+          "competicao": "Primera Division",
+          "placar": "2-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.5,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.509,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.774,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.451,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T15:30:00Z",
+          "casa": "Willem II",
+          "visitante": "Feyenoord",
+          "competicao": "Eredivisie",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.518,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.616,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.839,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.623,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T15:30:00Z",
+          "casa": "CD Nacional",
+          "visitante": "SL Benfica",
+          "competicao": "Primeira Liga",
+          "placar": "0-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.379,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.533,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.738,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.533,
               "resultado": "ERRO"
             }
           ]
