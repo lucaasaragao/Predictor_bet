@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-05",
-      "ultima_atualizacao": "2026-12-05T18:57:26-03:00",
-      "finalizados": 37,
-      "taxa_geral": 0.628,
-      "total_acertos": 93,
-      "total_palpites": 148,
+      "ultima_atualizacao": "2026-12-05T19:10:15-03:00",
+      "finalizados": 40,
+      "taxa_geral": 0.613,
+      "total_acertos": 98,
+      "total_palpites": 160,
       "mercados": {
         "WINNER": {
-          "acertos": 14,
-          "total": 37,
-          "taxa": 0.378
+          "acertos": 15,
+          "total": 40,
+          "taxa": 0.375
         },
         "OVER_UNDER": {
-          "acertos": 58,
-          "total": 74,
-          "taxa": 0.784
+          "acertos": 61,
+          "total": 80,
+          "taxa": 0.762
         },
         "BTTS": {
-          "acertos": 21,
-          "total": 37,
-          "taxa": 0.568
+          "acertos": 22,
+          "total": 40,
+          "taxa": 0.55
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 37,
-          "brier": 0.6972,
-          "log_loss": 1.13
+          "n": 40,
+          "brier": 0.6892,
+          "log_loss": 1.1208
         },
         "OVER_UNDER": {
-          "n": 37,
-          "brier": 0.2521,
-          "log_loss": 0.6964
+          "n": 40,
+          "brier": 0.2545,
+          "log_loss": 0.7014
         },
         "BTTS": {
-          "n": 37,
-          "brier": 0.2466,
-          "log_loss": 0.6868
+          "n": 40,
+          "brier": 0.2486,
+          "log_loss": 0.6911
         }
       },
       "jogos": [
@@ -1408,6 +1408,117 @@
               "confianca": "LOW",
               "probabilidade": 0.395,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T20:00:00Z",
+          "casa": "Sittard",
+          "visitante": "Zwolle",
+          "competicao": "Eredivisie",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.414,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.575,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.857,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.668,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T20:00:00Z",
+          "casa": "Brentford",
+          "visitante": "Man City",
+          "competicao": "Premier League",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.391,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.544,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.793,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.592,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-05T20:00:00Z",
+          "casa": "Barça",
+          "visitante": "Celta",
+          "competicao": "Primera Division",
+          "placar": "4-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.684,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.596,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.863,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.433,
+              "resultado": "ERRO"
             }
           ]
         }
