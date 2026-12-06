@@ -2,25 +2,25 @@
   "dias": [
     {
       "data": "2026-12-06",
-      "ultima_atualizacao": "2026-12-06T18:49:16-03:00",
-      "finalizados": 20,
-      "taxa_geral": 0.571,
-      "total_acertos": 48,
-      "total_palpites": 84,
+      "ultima_atualizacao": "2026-12-06T18:56:33-03:00",
+      "finalizados": 22,
+      "taxa_geral": 0.565,
+      "total_acertos": 52,
+      "total_palpites": 92,
       "mercados": {
         "WINNER": {
-          "acertos": 11,
-          "total": 20,
-          "taxa": 0.55
+          "acertos": 13,
+          "total": 22,
+          "taxa": 0.591
         },
         "OVER_UNDER": {
-          "acertos": 25,
-          "total": 40,
-          "taxa": 0.625
+          "acertos": 26,
+          "total": 44,
+          "taxa": 0.591
         },
         "BTTS": {
-          "acertos": 10,
-          "total": 20,
+          "acertos": 11,
+          "total": 22,
           "taxa": 0.5
         },
         "EMPATE": {
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 20,
-          "brier": 0.6523,
-          "log_loss": 1.0706
+          "n": 22,
+          "brier": 0.6181,
+          "log_loss": 1.0223
         },
         "OVER_UNDER": {
-          "n": 20,
-          "brier": 0.2138,
-          "log_loss": 0.6137
+          "n": 22,
+          "brier": 0.2478,
+          "log_loss": 0.6922
         },
         "BTTS": {
-          "n": 20,
-          "brier": 0.2216,
-          "log_loss": 0.6344
+          "n": 22,
+          "brier": 0.245,
+          "log_loss": 0.684
         }
       },
       "jogos": [
@@ -812,6 +812,80 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.654,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T19:45:00Z",
+          "casa": "Milan",
+          "visitante": "Parma",
+          "competicao": "Serie A",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.772,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.648,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.918,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.358,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T19:45:00Z",
+          "casa": "Marseille",
+          "visitante": "Nice",
+          "competicao": "Ligue 1",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.44,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.892,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.714,
+              "resultado": "ERRO"
             }
           ]
         }
