@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-06",
-      "ultima_atualizacao": "2026-12-06T15:37:53-03:00",
-      "finalizados": 15,
-      "taxa_geral": 0.556,
-      "total_acertos": 35,
-      "total_palpites": 63,
+      "ultima_atualizacao": "2026-12-06T15:45:20-03:00",
+      "finalizados": 17,
+      "taxa_geral": 0.563,
+      "total_acertos": 40,
+      "total_palpites": 71,
       "mercados": {
         "WINNER": {
-          "acertos": 7,
-          "total": 15,
-          "taxa": 0.467
+          "acertos": 8,
+          "total": 17,
+          "taxa": 0.471
         },
         "OVER_UNDER": {
-          "acertos": 18,
-          "total": 30,
-          "taxa": 0.6
+          "acertos": 22,
+          "total": 34,
+          "taxa": 0.647
         },
         "BTTS": {
           "acertos": 8,
-          "total": 15,
-          "taxa": 0.533
+          "total": 17,
+          "taxa": 0.471
         },
         "EMPATE": {
           "acertos": 2,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 15,
-          "brier": 0.6646,
-          "log_loss": 1.0876
+          "n": 17,
+          "brier": 0.6622,
+          "log_loss": 1.0842
         },
         "OVER_UNDER": {
-          "n": 15,
-          "brier": 0.2072,
-          "log_loss": 0.5989
+          "n": 17,
+          "brier": 0.2069,
+          "log_loss": 0.5993
         },
         "BTTS": {
-          "n": 15,
-          "brier": 0.229,
-          "log_loss": 0.6493
+          "n": 17,
+          "brier": 0.2232,
+          "log_loss": 0.6377
         }
       },
       "jogos": [
@@ -619,6 +619,80 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.348,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T16:30:00Z",
+          "casa": "Elversberg",
+          "visitante": "Stuttgart",
+          "competicao": "Bundesliga",
+          "placar": "5-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.419,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.584,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.708,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.508,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T16:30:00Z",
+          "casa": "Tottenham",
+          "visitante": "Arsenal",
+          "competicao": "Premier League",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.455,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.514,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.752,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.464,
               "resultado": "ERRO"
             }
           ]
