@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-06",
-      "ultima_atualizacao": "2026-12-06T13:23:29-03:00",
-      "finalizados": 10,
-      "taxa_geral": 0.548,
-      "total_acertos": 23,
-      "total_palpites": 42,
+      "ultima_atualizacao": "2026-12-06T13:31:07-03:00",
+      "finalizados": 11,
+      "taxa_geral": 0.553,
+      "total_acertos": 26,
+      "total_palpites": 47,
       "mercados": {
         "WINNER": {
-          "acertos": 4,
-          "total": 10,
-          "taxa": 0.4
+          "acertos": 5,
+          "total": 11,
+          "taxa": 0.455
         },
         "OVER_UNDER": {
-          "acertos": 12,
-          "total": 20,
-          "taxa": 0.6
+          "acertos": 13,
+          "total": 22,
+          "taxa": 0.591
         },
         "BTTS": {
-          "acertos": 5,
-          "total": 10,
-          "taxa": 0.5
+          "acertos": 6,
+          "total": 11,
+          "taxa": 0.545
         },
         "EMPATE": {
           "acertos": 2,
-          "total": 2,
-          "taxa": 1.0
+          "total": 3,
+          "taxa": 0.667
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 10,
-          "brier": 0.6651,
-          "log_loss": 1.0886
+          "n": 11,
+          "brier": 0.655,
+          "log_loss": 1.0731
         },
         "OVER_UNDER": {
-          "n": 10,
-          "brier": 0.2167,
-          "log_loss": 0.6181
+          "n": 11,
+          "brier": 0.2013,
+          "log_loss": 0.5842
         },
         "BTTS": {
-          "n": 10,
-          "brier": 0.2517,
-          "log_loss": 0.6959
+          "n": 11,
+          "brier": 0.2375,
+          "log_loss": 0.6663
         }
       },
       "jogos": [
@@ -428,6 +428,50 @@
               "confianca": "HIGH",
               "probabilidade": 0.713,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T14:30:00Z",
+          "casa": "Schalke",
+          "visitante": "Dortmund",
+          "competicao": "Bundesliga",
+          "placar": "0-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.399,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.508,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.496,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.686,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.379,
+              "resultado": "ERRO"
             }
           ]
         }
