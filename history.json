@@ -1,6 +1,33 @@
 {
   "dias": [
     {
+      "data": "2026-12-06",
+      "ultima_atualizacao": "2026-12-06T00:19:40-03:00",
+      "finalizados": 0,
+      "taxa_geral": 0.0,
+      "total_acertos": 0,
+      "total_palpites": 0,
+      "mercados": {},
+      "metricas_probabilisticas": {
+        "1X2": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "OVER_UNDER": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "BTTS": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        }
+      },
+      "jogos": []
+    },
+    {
       "data": "2026-12-05",
       "ultima_atualizacao": "2026-12-05T23:56:25-03:00",
       "finalizados": 41,
@@ -2768,87 +2795,6 @@
               "opcao": "X",
               "confianca": "LOW",
               "probabilidade": 0.31,
-              "resultado": "ERRO"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "data": "2026-12-01",
-      "ultima_atualizacao": "2026-12-01T23:55:25-03:00",
-      "finalizados": 1,
-      "taxa_geral": 0.75,
-      "total_acertos": 3,
-      "total_palpites": 4,
-      "mercados": {
-        "WINNER": {
-          "acertos": 1,
-          "total": 1,
-          "taxa": 1.0
-        },
-        "OVER_UNDER": {
-          "acertos": 2,
-          "total": 2,
-          "taxa": 1.0
-        },
-        "BTTS": {
-          "acertos": 0,
-          "total": 1,
-          "taxa": 0.0
-        }
-      },
-      "metricas_probabilisticas": {
-        "1X2": {
-          "n": 1,
-          "brier": 0.3949,
-          "log_loss": 0.719
-        },
-        "OVER_UNDER": {
-          "n": 1,
-          "brier": 0.4534,
-          "log_loss": 1.1188
-        },
-        "BTTS": {
-          "n": 1,
-          "brier": 0.4594,
-          "log_loss": 1.1326
-        }
-      },
-      "jogos": [
-        {
-          "data_jogo": "2026-12-01T20:00:00Z",
-          "casa": "Coventry City",
-          "visitante": "Ipswich Town",
-          "competicao": "Premier League",
-          "placar": "2-0",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.487,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "UNDER_3.5",
-              "confianca": "LOW",
-              "probabilidade": 0.544,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.782,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "LOW",
-              "probabilidade": 0.575,
               "resultado": "ERRO"
             }
           ]
