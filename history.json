@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-06",
-      "ultima_atualizacao": "2026-12-06T16:25:24-03:00",
-      "finalizados": 18,
-      "taxa_geral": 0.56,
-      "total_acertos": 42,
-      "total_palpites": 75,
+      "ultima_atualizacao": "2026-12-06T16:34:23-03:00",
+      "finalizados": 19,
+      "taxa_geral": 0.562,
+      "total_acertos": 45,
+      "total_palpites": 80,
       "mercados": {
         "WINNER": {
-          "acertos": 9,
-          "total": 18,
-          "taxa": 0.5
+          "acertos": 10,
+          "total": 19,
+          "taxa": 0.526
         },
         "OVER_UNDER": {
-          "acertos": 23,
-          "total": 36,
-          "taxa": 0.639
+          "acertos": 24,
+          "total": 38,
+          "taxa": 0.632
         },
         "BTTS": {
-          "acertos": 8,
-          "total": 18,
-          "taxa": 0.444
+          "acertos": 9,
+          "total": 19,
+          "taxa": 0.474
         },
         "EMPATE": {
           "acertos": 2,
-          "total": 3,
-          "taxa": 0.667
+          "total": 4,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 18,
-          "brier": 0.6573,
-          "log_loss": 1.0774
+          "n": 19,
+          "brier": 0.6543,
+          "log_loss": 1.0733
         },
         "OVER_UNDER": {
-          "n": 18,
-          "brier": 0.21,
-          "log_loss": 0.6059
+          "n": 19,
+          "brier": 0.221,
+          "log_loss": 0.6289
         },
         "BTTS": {
-          "n": 18,
-          "brier": 0.2276,
-          "log_loss": 0.6465
+          "n": 19,
+          "brier": 0.2258,
+          "log_loss": 0.643
         }
       },
       "jogos": [
@@ -730,6 +730,50 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.549,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T17:30:00Z",
+          "casa": "Getafe",
+          "visitante": "Valencia",
+          "competicao": "Primera Division",
+          "placar": "0-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.368,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.648,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.584,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.624,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.333,
               "resultado": "ERRO"
             }
           ]
