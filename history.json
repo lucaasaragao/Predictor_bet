@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-06",
-      "ultima_atualizacao": "2026-12-06T15:12:54-03:00",
-      "finalizados": 14,
-      "taxa_geral": 0.559,
-      "total_acertos": 33,
-      "total_palpites": 59,
+      "ultima_atualizacao": "2026-12-06T15:22:55-03:00",
+      "finalizados": 15,
+      "taxa_geral": 0.556,
+      "total_acertos": 35,
+      "total_palpites": 63,
       "mercados": {
         "WINNER": {
-          "acertos": 6,
-          "total": 14,
-          "taxa": 0.429
+          "acertos": 7,
+          "total": 15,
+          "taxa": 0.467
         },
         "OVER_UNDER": {
-          "acertos": 17,
-          "total": 28,
-          "taxa": 0.607
+          "acertos": 18,
+          "total": 30,
+          "taxa": 0.6
         },
         "BTTS": {
           "acertos": 8,
-          "total": 14,
-          "taxa": 0.571
+          "total": 15,
+          "taxa": 0.533
         },
         "EMPATE": {
           "acertos": 2,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 14,
-          "brier": 0.6748,
-          "log_loss": 1.1017
+          "n": 15,
+          "brier": 0.6646,
+          "log_loss": 1.0876
         },
         "OVER_UNDER": {
-          "n": 14,
-          "brier": 0.2034,
-          "log_loss": 0.5906
+          "n": 15,
+          "brier": 0.2072,
+          "log_loss": 0.5989
         },
         "BTTS": {
-          "n": 14,
-          "brier": 0.2307,
-          "log_loss": 0.6526
+          "n": 15,
+          "brier": 0.229,
+          "log_loss": 0.6493
         }
       },
       "jogos": [
@@ -582,6 +582,43 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.533,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-06T16:15:00Z",
+          "casa": "Stade Rennais",
+          "visitante": "Brest",
+          "competicao": "Ligue 1",
+          "placar": "4-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.41,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.511,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.846,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.348,
               "resultado": "ERRO"
             }
           ]
