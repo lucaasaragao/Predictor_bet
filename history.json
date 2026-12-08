@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-08",
-      "ultima_atualizacao": "2026-12-08T18:43:19-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.7,
-      "total_acertos": 14,
-      "total_palpites": 20,
+      "ultima_atualizacao": "2026-12-08T18:51:00-03:00",
+      "finalizados": 8,
+      "taxa_geral": 0.656,
+      "total_acertos": 21,
+      "total_palpites": 32,
       "mercados": {
         "WINNER": {
           "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
+          "total": 8,
+          "taxa": 0.25
         },
         "OVER_UNDER": {
-          "acertos": 9,
-          "total": 10,
-          "taxa": 0.9
+          "acertos": 14,
+          "total": 16,
+          "taxa": 0.875
         },
         "BTTS": {
-          "acertos": 3,
-          "total": 5,
-          "taxa": 0.6
+          "acertos": 5,
+          "total": 8,
+          "taxa": 0.625
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 5,
-          "brier": 0.6566,
-          "log_loss": 1.083
+          "n": 8,
+          "brier": 0.7285,
+          "log_loss": 1.1902
         },
         "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.1641,
-          "log_loss": 0.5148
+          "n": 8,
+          "brier": 0.181,
+          "log_loss": 0.5503
         },
         "BTTS": {
-          "n": 5,
-          "brier": 0.1729,
-          "log_loss": 0.5349
+          "n": 8,
+          "brier": 0.1743,
+          "log_loss": 0.5385
         }
       },
       "jogos": [
@@ -224,6 +224,117 @@
               "confianca": "LOW",
               "probabilidade": 0.555,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-08T19:45:00Z",
+          "casa": "West Brom",
+          "visitante": "Cardiff",
+          "competicao": "Championship",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-08T19:45:00Z",
+          "casa": "Millwall",
+          "visitante": "Sheffield Utd",
+          "competicao": "Championship",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-08T19:45:00Z",
+          "casa": "Swansea",
+          "visitante": "Bolton",
+          "competicao": "Championship",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.576,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.578,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.951,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.266,
+              "resultado": "ERRO"
             }
           ]
         }
