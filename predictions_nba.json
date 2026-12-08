@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:24:18-03:00",
+  "generated_at": "2026-12-07T23:33:45-03:00",
   "analysis_date": "2026-12-07",
   "total_jogos": 4,
   "temporada": 2026,
@@ -8,30 +8,30 @@
       "game_id": 24975413,
       "competicao": "NBA",
       "data": "2026-12-07T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 2:47",
+      "tempo": "Final",
       "times": {
         "casa": "Indiana Pacers",
         "visitante": "Miami Heat",
         "abrev_casa": "IND",
         "abrev_visit": "MIA"
       },
-      "placar_casa": 134,
-      "placar_visitante": 106,
+      "placar_casa": 138,
+      "placar_visitante": 110,
       "quarters": {
         "casa": [
           33,
           41,
           39,
-          21
+          25
         ],
         "visitante": [
           34,
           36,
           24,
-          12
+          16
         ]
       },
       "probabilidades": {
@@ -67,7 +67,7 @@
           "confianca": "LOW",
           "justificativa": "Miami Heat favorito com 53.6% de chance (spread esperado: -0.9 pts).",
           "edge": 0.0714,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -77,7 +77,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 242.9 pts. Linha: 243.5. Tendência de UNDER.",
           "edge": 0.0058,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -86,7 +86,7 @@
           "confianca": "LOW",
           "justificativa": "Miami Heat favorito por ~0.9 pontos.",
           "edge": 0.045,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -95,28 +95,28 @@
       "competicao": "NBA",
       "data": "2026-12-07T00:00:00.000Z",
       "status": "IN_PLAY",
-      "status_display": "3rd Qtr",
-      "periodo": 3,
-      "tempo": "Q3 2:12",
+      "status_display": "4th Qtr",
+      "periodo": 4,
+      "tempo": "Q4 11:18",
       "times": {
         "casa": "Toronto Raptors",
         "visitante": "Charlotte Hornets",
         "abrev_casa": "TOR",
         "abrev_visit": "CHA"
       },
-      "placar_casa": 80,
-      "placar_visitante": 74,
+      "placar_casa": 85,
+      "placar_visitante": 83,
       "quarters": {
         "casa": [
           26,
           35,
-          19,
-          0
+          22,
+          2
         ],
         "visitante": [
           23,
           30,
-          21,
+          30,
           0
         ]
       },
@@ -183,7 +183,7 @@
       "status": "IN_PLAY",
       "status_display": "3rd Qtr",
       "periodo": 3,
-      "tempo": "Q3 10:06",
+      "tempo": "Q3 8:07",
       "times": {
         "casa": "Chicago Bulls",
         "visitante": "Brooklyn Nets",
@@ -191,7 +191,7 @@
         "abrev_visit": "BKN"
       },
       "placar_casa": 55,
-      "placar_visitante": 74,
+      "placar_visitante": 78,
       "quarters": {
         "casa": [
           27,
@@ -202,7 +202,7 @@
         "visitante": [
           38,
           25,
-          11,
+          15,
           0
         ]
       },
@@ -371,8 +371,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 0,
-    "total": 0,
-    "taxa": null
+    "acertos": 1,
+    "total": 3,
+    "taxa": 0.3333
   }
 }
