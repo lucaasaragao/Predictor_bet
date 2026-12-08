@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:35:36-03:00",
+  "generated_at": "2026-12-08T18:43:19-03:00",
   "analysis_date": "2026-12-08",
   "total_jogos": 31,
   "odds_debug_visual": false,
@@ -489,7 +489,7 @@
     {
       "competicao": "Championship",
       "data": "2026-12-08T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
         "casa": 0,
         "visitante": 1
@@ -679,7 +679,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -693,7 +693,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -707,7 +707,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "BTTS",
@@ -721,7 +721,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -885,7 +885,7 @@
       "status": "IN_PLAY",
       "placar_atual": {
         "casa": 2,
-        "visitante": 1
+        "visitante": 2
       },
       "times": {
         "casa": "Millwall",
@@ -1036,7 +1036,7 @@
     {
       "competicao": "Championship",
       "data": "2026-12-08T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
         "casa": 2,
         "visitante": 2
@@ -1228,7 +1228,7 @@
           "ev_bruto": 0.0037,
           "prob_mercado_justa": 0.4586,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -1242,7 +1242,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -1256,7 +1256,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "BTTS",
@@ -1270,16 +1270,16 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
     {
       "competicao": "Championship",
       "data": "2026-12-08T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
-        "casa": 1,
+        "casa": 2,
         "visitante": 0
       },
       "times": {
@@ -1469,7 +1469,7 @@
           "ev_bruto": 0.0682,
           "prob_mercado_justa": 0.5534,
           "valor_esperado_positivo": true,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -1483,7 +1483,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -1497,7 +1497,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "BTTS",
@@ -1511,7 +1511,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -2592,8 +2592,8 @@
       "data": "2026-12-08T20:00:00Z",
       "status": "IN_PLAY",
       "placar_atual": {
-        "casa": 2,
-        "visitante": 4
+        "casa": 3,
+        "visitante": 5
       },
       "times": {
         "casa": "Bayern",
@@ -2833,7 +2833,7 @@
       "status": "IN_PLAY",
       "placar_atual": {
         "casa": 3,
-        "visitante": 2
+        "visitante": 3
       },
       "times": {
         "casa": "Birmingham",
@@ -3183,8 +3183,8 @@
       "data": "2026-12-08T20:00:00Z",
       "status": "IN_PLAY",
       "placar_atual": {
-        "casa": 1,
-        "visitante": 0
+        "casa": 2,
+        "visitante": 1
       },
       "times": {
         "casa": "Barça",
@@ -3423,7 +3423,7 @@
       "status": "IN_PLAY",
       "placar_atual": {
         "casa": 2,
-        "visitante": 2
+        "visitante": 3
       },
       "times": {
         "casa": "PAE AEK",
@@ -6625,9 +6625,9 @@
     }
   ],
   "acertos_hoje": {
-    "acertos": 7,
-    "total": 8,
-    "taxa": 0.875
+    "acertos": 15,
+    "total": 20,
+    "taxa": 0.75
   },
   "daily_tips_ids": [
     {
