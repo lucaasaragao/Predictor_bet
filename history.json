@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-09",
-      "ultima_atualizacao": "2026-12-09T17:37:46-03:00",
-      "finalizados": 2,
+      "ultima_atualizacao": "2026-12-09T17:45:25-03:00",
+      "finalizados": 3,
       "taxa_geral": 0.5,
-      "total_acertos": 4,
-      "total_palpites": 8,
+      "total_acertos": 6,
+      "total_palpites": 12,
       "mercados": {
         "WINNER": {
           "acertos": 1,
-          "total": 2,
-          "taxa": 0.5
+          "total": 3,
+          "taxa": 0.333
         },
         "OVER_UNDER": {
-          "acertos": 2,
-          "total": 4,
-          "taxa": 0.5
+          "acertos": 4,
+          "total": 6,
+          "taxa": 0.667
         },
         "BTTS": {
           "acertos": 1,
-          "total": 2,
-          "taxa": 0.5
+          "total": 3,
+          "taxa": 0.333
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 2,
-          "brier": 0.7194,
-          "log_loss": 1.1611
+          "n": 3,
+          "brier": 0.7369,
+          "log_loss": 1.1884
         },
         "OVER_UNDER": {
-          "n": 2,
-          "brier": 0.4353,
-          "log_loss": 1.0803
+          "n": 3,
+          "brier": 0.3596,
+          "log_loss": 0.9233
         },
         "BTTS": {
-          "n": 2,
-          "brier": 0.3251,
-          "log_loss": 0.8522
+          "n": 3,
+          "brier": 0.3314,
+          "log_loss": 0.8625
         }
       },
       "jogos": [
@@ -112,6 +112,43 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.659,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-09T19:00:00Z",
+          "casa": "Rayo Vallecano",
+          "visitante": "Athletic",
+          "competicao": "Primera Division",
+          "placar": "0-5",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.435,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.544,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.759,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.548,
               "resultado": "ERRO"
             }
           ]
