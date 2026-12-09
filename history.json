@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-09",
-      "ultima_atualizacao": "2026-12-09T18:40:06-03:00",
-      "finalizados": 3,
-      "taxa_geral": 0.5,
-      "total_acertos": 6,
-      "total_palpites": 12,
+      "ultima_atualizacao": "2026-12-09T18:48:06-03:00",
+      "finalizados": 6,
+      "taxa_geral": 0.542,
+      "total_acertos": 13,
+      "total_palpites": 24,
       "mercados": {
         "WINNER": {
-          "acertos": 1,
-          "total": 3,
-          "taxa": 0.333
+          "acertos": 3,
+          "total": 6,
+          "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 4,
-          "total": 6,
+          "acertos": 8,
+          "total": 12,
           "taxa": 0.667
         },
         "BTTS": {
-          "acertos": 1,
-          "total": 3,
+          "acertos": 2,
+          "total": 6,
           "taxa": 0.333
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 3,
-          "brier": 0.7369,
-          "log_loss": 1.1884
+          "n": 6,
+          "brier": 0.6925,
+          "log_loss": 1.1326
         },
         "OVER_UNDER": {
-          "n": 3,
-          "brier": 0.3596,
-          "log_loss": 0.9233
+          "n": 6,
+          "brier": 0.2795,
+          "log_loss": 0.7555
         },
         "BTTS": {
-          "n": 3,
-          "brier": 0.3314,
-          "log_loss": 0.8625
+          "n": 6,
+          "brier": 0.2971,
+          "log_loss": 0.7906
         }
       },
       "jogos": [
@@ -150,6 +150,117 @@
               "confianca": "LOW",
               "probabilidade": 0.548,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-09T19:45:00Z",
+          "casa": "Lincoln City",
+          "visitante": "Stoke",
+          "competicao": "Championship",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-09T19:45:00Z",
+          "casa": "Derby County",
+          "visitante": "Bristol City",
+          "competicao": "Championship",
+          "placar": "3-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-09T19:45:00Z",
+          "casa": "Preston NE",
+          "visitante": "Portsmouth",
+          "competicao": "Championship",
+          "placar": "0-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.388,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.686,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.665,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.524,
+              "resultado": "ACERTO"
             }
           ]
         }
