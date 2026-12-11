@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-11",
-      "ultima_atualizacao": "2026-12-11T19:00:21-03:00",
-      "finalizados": 3,
-      "taxa_geral": 0.583,
-      "total_acertos": 7,
-      "total_palpites": 12,
+      "ultima_atualizacao": "2026-12-11T19:14:35-03:00",
+      "finalizados": 5,
+      "taxa_geral": 0.4,
+      "total_acertos": 8,
+      "total_palpites": 20,
       "mercados": {
         "WINNER": {
           "acertos": 1,
-          "total": 3,
-          "taxa": 0.333
+          "total": 5,
+          "taxa": 0.2
         },
         "OVER_UNDER": {
-          "acertos": 5,
-          "total": 6,
-          "taxa": 0.833
+          "acertos": 6,
+          "total": 10,
+          "taxa": 0.6
         },
         "BTTS": {
           "acertos": 1,
-          "total": 3,
-          "taxa": 0.333
+          "total": 5,
+          "taxa": 0.2
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 3,
-          "brier": 0.8426,
-          "log_loss": 1.3936
+          "n": 5,
+          "brier": 0.8042,
+          "log_loss": 1.3244
         },
         "OVER_UNDER": {
-          "n": 3,
-          "brier": 0.1597,
-          "log_loss": 0.5093
+          "n": 5,
+          "brier": 0.2353,
+          "log_loss": 0.6642
         },
         "BTTS": {
-          "n": 3,
-          "brier": 0.1847,
-          "log_loss": 0.559
+          "n": 5,
+          "brier": 0.267,
+          "log_loss": 0.7288
         }
       },
       "jogos": [
@@ -150,6 +150,80 @@
               "confianca": "LOW",
               "probabilidade": 0.561,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-11T20:00:00Z",
+          "casa": "Bolton",
+          "visitante": "Wrexham",
+          "competicao": "Championship",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.368,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.524,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.85,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.658,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-11T20:00:00Z",
+          "casa": "Elche",
+          "visitante": "Sevilla FC",
+          "competicao": "Primera Division",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.44,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.57,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.783,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.581,
+              "resultado": "ERRO"
             }
           ]
         }
