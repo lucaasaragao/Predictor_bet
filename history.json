@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T18:45:26-03:00",
-      "finalizados": 32,
-      "taxa_geral": 0.595,
-      "total_acertos": 78,
-      "total_palpites": 131,
+      "ultima_atualizacao": "2026-12-12T18:53:13-03:00",
+      "finalizados": 34,
+      "taxa_geral": 0.576,
+      "total_acertos": 80,
+      "total_palpites": 139,
       "mercados": {
         "WINNER": {
           "acertos": 17,
-          "total": 32,
-          "taxa": 0.531
+          "total": 34,
+          "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 44,
-          "total": 64,
-          "taxa": 0.688
+          "acertos": 45,
+          "total": 68,
+          "taxa": 0.662
         },
         "BTTS": {
-          "acertos": 17,
-          "total": 32,
-          "taxa": 0.531
+          "acertos": 18,
+          "total": 34,
+          "taxa": 0.529
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 32,
-          "brier": 0.6421,
-          "log_loss": 1.0779
+          "n": 34,
+          "brier": 0.6505,
+          "log_loss": 1.0894
         },
         "OVER_UNDER": {
-          "n": 32,
-          "brier": 0.2121,
-          "log_loss": 0.6105
+          "n": 34,
+          "brier": 0.2192,
+          "log_loss": 0.6252
         },
         "BTTS": {
-          "n": 32,
-          "brier": 0.2439,
-          "log_loss": 0.679
+          "n": 34,
+          "brier": 0.251,
+          "log_loss": 0.6936
         }
       },
       "jogos": [
@@ -1249,6 +1249,80 @@
               "confianca": "LOW",
               "probabilidade": 0.311,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T19:45:00Z",
+          "casa": "Angers SCO",
+          "visitante": "Strasbourg",
+          "competicao": "Ligue 1",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.377,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.599,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.739,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.532,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T19:45:00Z",
+          "casa": "Brest",
+          "visitante": "Troyes",
+          "competicao": "Ligue 1",
+          "placar": "0-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.516,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.524,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.779,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.451,
+              "resultado": "ACERTO"
             }
           ]
         }
