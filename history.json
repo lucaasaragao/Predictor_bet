@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T18:37:52-03:00",
-      "finalizados": 29,
-      "taxa_geral": 0.602,
-      "total_acertos": 71,
-      "total_palpites": 118,
+      "ultima_atualizacao": "2026-12-12T18:45:26-03:00",
+      "finalizados": 32,
+      "taxa_geral": 0.595,
+      "total_acertos": 78,
+      "total_palpites": 131,
       "mercados": {
         "WINNER": {
-          "acertos": 15,
-          "total": 29,
-          "taxa": 0.517
+          "acertos": 17,
+          "total": 32,
+          "taxa": 0.531
         },
         "OVER_UNDER": {
-          "acertos": 40,
-          "total": 58,
-          "taxa": 0.69
+          "acertos": 44,
+          "total": 64,
+          "taxa": 0.688
         },
         "BTTS": {
-          "acertos": 16,
-          "total": 29,
-          "taxa": 0.552
+          "acertos": 17,
+          "total": 32,
+          "taxa": 0.531
         },
         "EMPATE": {
           "acertos": 0,
-          "total": 2,
+          "total": 3,
           "taxa": 0.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 29,
-          "brier": 0.6276,
-          "log_loss": 1.0563
+          "n": 32,
+          "brier": 0.6421,
+          "log_loss": 1.0779
         },
         "OVER_UNDER": {
-          "n": 29,
-          "brier": 0.2119,
-          "log_loss": 0.611
+          "n": 32,
+          "brier": 0.2121,
+          "log_loss": 0.6105
         },
         "BTTS": {
-          "n": 29,
-          "brier": 0.2455,
-          "log_loss": 0.6826
+          "n": 32,
+          "brier": 0.2439,
+          "log_loss": 0.679
         }
       },
       "jogos": [
@@ -1130,6 +1130,124 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.48,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T19:45:00Z",
+          "casa": "Le Havre",
+          "visitante": "Le Mans",
+          "competicao": "Ligue 1",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.383,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.507,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.757,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.553,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T19:45:00Z",
+          "casa": "Nice",
+          "visitante": "RC Lens",
+          "competicao": "Ligue 1",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.717,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.621,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.888,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.64,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T19:45:00Z",
+          "casa": "Como 1907",
+          "visitante": "Bologna",
+          "competicao": "Serie A",
+          "placar": "2-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.443,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.6,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.739,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.468,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.311,
               "resultado": "ERRO"
             }
           ]
