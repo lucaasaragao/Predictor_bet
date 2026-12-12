@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T13:27:03-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.545,
-      "total_acertos": 12,
-      "total_palpites": 22,
+      "ultima_atualizacao": "2026-12-12T13:37:16-03:00",
+      "finalizados": 9,
+      "taxa_geral": 0.632,
+      "total_acertos": 24,
+      "total_palpites": 38,
       "mercados": {
         "WINNER": {
-          "acertos": 3,
-          "total": 5,
-          "taxa": 0.6
+          "acertos": 5,
+          "total": 9,
+          "taxa": 0.556
         },
         "OVER_UNDER": {
-          "acertos": 7,
-          "total": 10,
-          "taxa": 0.7
+          "acertos": 14,
+          "total": 18,
+          "taxa": 0.778
         },
         "BTTS": {
-          "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
+          "acertos": 5,
+          "total": 9,
+          "taxa": 0.556
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 5,
-          "brier": 0.577,
-          "log_loss": 0.9763
+          "n": 9,
+          "brier": 0.6646,
+          "log_loss": 1.1411
         },
         "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.2414,
-          "log_loss": 0.676
+          "n": 9,
+          "brier": 0.1945,
+          "log_loss": 0.5763
         },
         "BTTS": {
-          "n": 5,
-          "brier": 0.2475,
-          "log_loss": 0.6881
+          "n": 9,
+          "brier": 0.2061,
+          "log_loss": 0.6014
         }
       },
       "jogos": [
@@ -243,6 +243,154 @@
               "confianca": "LOW",
               "probabilidade": 0.549,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T14:30:00Z",
+          "casa": "1. FC Köln",
+          "visitante": "RB Leipzig",
+          "competicao": "Bundesliga",
+          "placar": "4-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.463,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.613,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.861,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.661,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T14:30:00Z",
+          "casa": "Dortmund",
+          "visitante": "Augsburg",
+          "competicao": "Bundesliga",
+          "placar": "5-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.478,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.554,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 1.0,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.846,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T14:30:00Z",
+          "casa": "SC Paderborn",
+          "visitante": "Elversberg",
+          "competicao": "Bundesliga",
+          "placar": "1-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.787,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.504,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.791,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.583,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T14:30:00Z",
+          "casa": "Stuttgart",
+          "visitante": "Union Berlin",
+          "competicao": "Bundesliga",
+          "placar": "2-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.414,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.503,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.764,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.558,
+              "resultado": "ACERTO"
             }
           ]
         }
