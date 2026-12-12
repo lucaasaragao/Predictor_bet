@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T16:27:20-03:00",
-      "finalizados": 24,
-      "taxa_geral": 0.602,
-      "total_acertos": 59,
-      "total_palpites": 98,
+      "ultima_atualizacao": "2026-12-12T16:36:59-03:00",
+      "finalizados": 26,
+      "taxa_geral": 0.613,
+      "total_acertos": 65,
+      "total_palpites": 106,
       "mercados": {
         "WINNER": {
-          "acertos": 12,
-          "total": 24,
+          "acertos": 13,
+          "total": 26,
           "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 34,
-          "total": 48,
-          "taxa": 0.708
+          "acertos": 37,
+          "total": 52,
+          "taxa": 0.712
         },
         "BTTS": {
-          "acertos": 13,
-          "total": 24,
-          "taxa": 0.542
+          "acertos": 15,
+          "total": 26,
+          "taxa": 0.577
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 24,
-          "brier": 0.6725,
-          "log_loss": 1.1236
+          "n": 26,
+          "brier": 0.6548,
+          "log_loss": 1.0975
         },
         "OVER_UNDER": {
-          "n": 24,
-          "brier": 0.2243,
-          "log_loss": 0.6393
+          "n": 26,
+          "brier": 0.2135,
+          "log_loss": 0.6149
         },
         "BTTS": {
-          "n": 24,
-          "brier": 0.2405,
-          "log_loss": 0.6719
+          "n": 26,
+          "brier": 0.2444,
+          "log_loss": 0.6803
         }
       },
       "jogos": [
@@ -945,6 +945,80 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.463,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T17:30:00Z",
+          "casa": "M'gladbach",
+          "visitante": "Frankfurt",
+          "competicao": "Bundesliga",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.402,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.602,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.843,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.65,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T17:30:00Z",
+          "casa": "Málaga",
+          "visitante": "Barça",
+          "competicao": "Primera Division",
+          "placar": "0-6",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "HIGH",
+              "probabilidade": 0.798,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.686,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.996,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.274,
               "resultado": "ACERTO"
             }
           ]
