@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T14:11:56-03:00",
-      "finalizados": 19,
-      "taxa_geral": 0.603,
-      "total_acertos": 47,
-      "total_palpites": 78,
+      "ultima_atualizacao": "2026-12-12T14:20:34-03:00",
+      "finalizados": 20,
+      "taxa_geral": 0.598,
+      "total_acertos": 49,
+      "total_palpites": 82,
       "mercados": {
         "WINNER": {
-          "acertos": 9,
-          "total": 19,
-          "taxa": 0.474
+          "acertos": 10,
+          "total": 20,
+          "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 28,
-          "total": 38,
-          "taxa": 0.737
+          "acertos": 29,
+          "total": 40,
+          "taxa": 0.725
         },
         "BTTS": {
           "acertos": 10,
-          "total": 19,
-          "taxa": 0.526
+          "total": 20,
+          "taxa": 0.5
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 19,
-          "brier": 0.6833,
-          "log_loss": 1.131
+          "n": 20,
+          "brier": 0.6775,
+          "log_loss": 1.1221
         },
         "OVER_UNDER": {
-          "n": 19,
-          "brier": 0.2204,
-          "log_loss": 0.631
+          "n": 20,
+          "brier": 0.2223,
+          "log_loss": 0.635
         },
         "BTTS": {
-          "n": 19,
-          "brier": 0.2324,
-          "log_loss": 0.6553
+          "n": 20,
+          "brier": 0.2368,
+          "log_loss": 0.6642
         }
       },
       "jogos": [
@@ -760,6 +760,43 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.696,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T15:15:00Z",
+          "casa": "Villarreal",
+          "visitante": "Rayo Vallecano",
+          "competicao": "Primera Division",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.385,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.508,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.769,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.565,
               "resultado": "ERRO"
             }
           ]
