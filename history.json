@@ -2,25 +2,25 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T14:28:24-03:00",
-      "finalizados": 20,
-      "taxa_geral": 0.598,
-      "total_acertos": 49,
-      "total_palpites": 82,
+      "ultima_atualizacao": "2026-12-12T14:37:34-03:00",
+      "finalizados": 22,
+      "taxa_geral": 0.578,
+      "total_acertos": 52,
+      "total_palpites": 90,
       "mercados": {
         "WINNER": {
           "acertos": 10,
-          "total": 20,
-          "taxa": 0.5
+          "total": 22,
+          "taxa": 0.455
         },
         "OVER_UNDER": {
-          "acertos": 29,
-          "total": 40,
-          "taxa": 0.725
+          "acertos": 31,
+          "total": 44,
+          "taxa": 0.705
         },
         "BTTS": {
-          "acertos": 10,
-          "total": 20,
+          "acertos": 11,
+          "total": 22,
           "taxa": 0.5
         },
         "EMPATE": {
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 20,
-          "brier": 0.6775,
-          "log_loss": 1.1221
+          "n": 22,
+          "brier": 0.7018,
+          "log_loss": 1.1661
         },
         "OVER_UNDER": {
-          "n": 20,
-          "brier": 0.2223,
-          "log_loss": 0.635
+          "n": 22,
+          "brier": 0.2236,
+          "log_loss": 0.6377
         },
         "BTTS": {
-          "n": 20,
-          "brier": 0.2368,
-          "log_loss": 0.6642
+          "n": 22,
+          "brier": 0.2389,
+          "log_loss": 0.6686
         }
       },
       "jogos": [
@@ -798,6 +798,80 @@
               "confianca": "LOW",
               "probabilidade": 0.565,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T15:30:00Z",
+          "casa": "Utrecht",
+          "visitante": "Sittard",
+          "competicao": "Eredivisie",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.404,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.591,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.857,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.664,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T15:30:00Z",
+          "casa": "Estoril Praia",
+          "visitante": "Santa Clara",
+          "competicao": "Primeira Liga",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.596,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.648,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.669,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.607,
+              "resultado": "ACERTO"
             }
           ]
         }
