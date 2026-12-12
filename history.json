@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T19:32:12-03:00",
-      "finalizados": 36,
-      "taxa_geral": 0.565,
-      "total_acertos": 83,
-      "total_palpites": 147,
+      "ultima_atualizacao": "2026-12-12T19:39:45-03:00",
+      "finalizados": 37,
+      "taxa_geral": 0.566,
+      "total_acertos": 86,
+      "total_palpites": 152,
       "mercados": {
         "WINNER": {
           "acertos": 17,
-          "total": 36,
-          "taxa": 0.472
+          "total": 37,
+          "taxa": 0.459
         },
         "OVER_UNDER": {
-          "acertos": 48,
-          "total": 72,
-          "taxa": 0.667
+          "acertos": 50,
+          "total": 74,
+          "taxa": 0.676
         },
         "BTTS": {
-          "acertos": 18,
-          "total": 36,
-          "taxa": 0.5
+          "acertos": 19,
+          "total": 37,
+          "taxa": 0.514
         },
         "EMPATE": {
           "acertos": 0,
-          "total": 3,
+          "total": 4,
           "taxa": 0.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 36,
-          "brier": 0.6584,
-          "log_loss": 1.0976
+          "n": 37,
+          "brier": 0.659,
+          "log_loss": 1.0982
         },
         "OVER_UNDER": {
-          "n": 36,
-          "brier": 0.227,
-          "log_loss": 0.6414
+          "n": 37,
+          "brier": 0.2356,
+          "log_loss": 0.6602
         },
         "BTTS": {
-          "n": 36,
-          "brier": 0.2546,
-          "log_loss": 0.7012
+          "n": 37,
+          "brier": 0.2513,
+          "log_loss": 0.6944
         }
       },
       "jogos": [
@@ -1396,6 +1396,50 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.468,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T20:30:00Z",
+          "casa": "Gil Vicente",
+          "visitante": "Sporting CP",
+          "competicao": "Primeira Liga",
+          "placar": "0-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.366,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.547,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.588,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.59,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.366,
               "resultado": "ERRO"
             }
           ]
