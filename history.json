@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-12",
-      "ultima_atualizacao": "2026-12-12T16:59:33-03:00",
-      "finalizados": 28,
-      "taxa_geral": 0.605,
-      "total_acertos": 69,
-      "total_palpites": 114,
+      "ultima_atualizacao": "2026-12-12T17:13:58-03:00",
+      "finalizados": 29,
+      "taxa_geral": 0.602,
+      "total_acertos": 71,
+      "total_palpites": 118,
       "mercados": {
         "WINNER": {
-          "acertos": 14,
-          "total": 28,
-          "taxa": 0.5
+          "acertos": 15,
+          "total": 29,
+          "taxa": 0.517
         },
         "OVER_UNDER": {
-          "acertos": 39,
-          "total": 56,
-          "taxa": 0.696
+          "acertos": 40,
+          "total": 58,
+          "taxa": 0.69
         },
         "BTTS": {
           "acertos": 16,
-          "total": 28,
-          "taxa": 0.571
+          "total": 29,
+          "taxa": 0.552
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 28,
-          "brier": 0.6375,
-          "log_loss": 1.0706
+          "n": 29,
+          "brier": 0.6276,
+          "log_loss": 1.0563
         },
         "OVER_UNDER": {
-          "n": 28,
-          "brier": 0.2102,
-          "log_loss": 0.6074
+          "n": 29,
+          "brier": 0.2119,
+          "log_loss": 0.611
         },
         "BTTS": {
-          "n": 28,
-          "brier": 0.246,
-          "log_loss": 0.6836
+          "n": 29,
+          "brier": 0.2455,
+          "log_loss": 0.6826
         }
       },
       "jogos": [
@@ -1094,6 +1094,43 @@
               "confianca": "LOW",
               "probabilidade": 0.44,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-12T18:00:00Z",
+          "casa": "Marítimo",
+          "visitante": "Rio Ave",
+          "competicao": "Primeira Liga",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.519,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.51,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.754,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.48,
+              "resultado": "ERRO"
             }
           ]
         }
