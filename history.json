@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T15:17:20-03:00",
-      "finalizados": 16,
-      "taxa_geral": 0.545,
-      "total_acertos": 36,
-      "total_palpites": 66,
+      "ultima_atualizacao": "2026-12-13T15:30:33-03:00",
+      "finalizados": 18,
+      "taxa_geral": 0.568,
+      "total_acertos": 42,
+      "total_palpites": 74,
       "mercados": {
         "WINNER": {
-          "acertos": 6,
-          "total": 16,
-          "taxa": 0.375
+          "acertos": 7,
+          "total": 18,
+          "taxa": 0.389
         },
         "OVER_UNDER": {
-          "acertos": 22,
-          "total": 32,
-          "taxa": 0.688
+          "acertos": 25,
+          "total": 36,
+          "taxa": 0.694
         },
         "BTTS": {
-          "acertos": 7,
-          "total": 16,
-          "taxa": 0.438
+          "acertos": 9,
+          "total": 18,
+          "taxa": 0.5
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 16,
-          "brier": 0.6199,
-          "log_loss": 1.0231
+          "n": 18,
+          "brier": 0.6063,
+          "log_loss": 1.0051
         },
         "OVER_UNDER": {
-          "n": 16,
-          "brier": 0.2117,
-          "log_loss": 0.6101
+          "n": 18,
+          "brier": 0.2054,
+          "log_loss": 0.5977
         },
         "BTTS": {
-          "n": 16,
-          "brier": 0.2083,
-          "log_loss": 0.6051
+          "n": 18,
+          "brier": 0.201,
+          "log_loss": 0.5905
         }
       },
       "jogos": [
@@ -650,6 +650,80 @@
               "confianca": "LOW",
               "probabilidade": 0.567,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T16:15:00Z",
+          "casa": "Stade Rennais",
+          "visitante": "Monaco",
+          "competicao": "Ligue 1",
+          "placar": "4-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.56,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.57,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.92,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.706,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T16:30:00Z",
+          "casa": "Hoffenheim",
+          "visitante": "Bayern",
+          "competicao": "Bundesliga",
+          "placar": "3-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.408,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.568,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.817,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.618,
+              "resultado": "ACERTO"
             }
           ]
         }
