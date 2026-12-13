@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T15:30:33-03:00",
-      "finalizados": 18,
-      "taxa_geral": 0.568,
-      "total_acertos": 42,
-      "total_palpites": 74,
+      "ultima_atualizacao": "2026-12-13T15:41:11-03:00",
+      "finalizados": 19,
+      "taxa_geral": 0.577,
+      "total_acertos": 45,
+      "total_palpites": 78,
       "mercados": {
         "WINNER": {
           "acertos": 7,
-          "total": 18,
-          "taxa": 0.389
+          "total": 19,
+          "taxa": 0.368
         },
         "OVER_UNDER": {
-          "acertos": 25,
-          "total": 36,
-          "taxa": 0.694
+          "acertos": 27,
+          "total": 38,
+          "taxa": 0.711
         },
         "BTTS": {
-          "acertos": 9,
-          "total": 18,
-          "taxa": 0.5
+          "acertos": 10,
+          "total": 19,
+          "taxa": 0.526
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 18,
-          "brier": 0.6063,
-          "log_loss": 1.0051
+          "n": 19,
+          "brier": 0.6254,
+          "log_loss": 1.0331
         },
         "OVER_UNDER": {
-          "n": 18,
-          "brier": 0.2054,
-          "log_loss": 0.5977
+          "n": 19,
+          "brier": 0.2024,
+          "log_loss": 0.5919
         },
         "BTTS": {
-          "n": 18,
-          "brier": 0.201,
-          "log_loss": 0.5905
+          "n": 19,
+          "brier": 0.2103,
+          "log_loss": 0.6095
         }
       },
       "jogos": [
@@ -723,6 +723,43 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.618,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T16:30:00Z",
+          "casa": "Coventry City",
+          "visitante": "Aston Villa",
+          "competicao": "Premier League",
+          "placar": "0-6",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.542,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.614,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.838,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.386,
               "resultado": "ACERTO"
             }
           ]
