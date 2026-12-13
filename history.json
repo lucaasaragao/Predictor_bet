@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T13:15:14-03:00",
-      "finalizados": 11,
-      "taxa_geral": 0.587,
-      "total_acertos": 27,
-      "total_palpites": 46,
+      "ultima_atualizacao": "2026-12-13T13:26:52-03:00",
+      "finalizados": 12,
+      "taxa_geral": 0.62,
+      "total_acertos": 31,
+      "total_palpites": 50,
       "mercados": {
         "WINNER": {
-          "acertos": 5,
-          "total": 11,
-          "taxa": 0.455
+          "acertos": 6,
+          "total": 12,
+          "taxa": 0.5
         },
         "OVER_UNDER": {
-          "acertos": 16,
-          "total": 22,
-          "taxa": 0.727
+          "acertos": 18,
+          "total": 24,
+          "taxa": 0.75
         },
         "BTTS": {
-          "acertos": 5,
-          "total": 11,
-          "taxa": 0.455
+          "acertos": 6,
+          "total": 12,
+          "taxa": 0.5
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 11,
-          "brier": 0.5911,
-          "log_loss": 0.9806
+          "n": 12,
+          "brier": 0.5774,
+          "log_loss": 0.9622
         },
         "OVER_UNDER": {
-          "n": 11,
-          "brier": 0.1913,
-          "log_loss": 0.5678
+          "n": 12,
+          "brier": 0.1818,
+          "log_loss": 0.5476
         },
         "BTTS": {
-          "n": 11,
-          "brier": 0.2044,
-          "log_loss": 0.597
+          "n": 12,
+          "brier": 0.1939,
+          "log_loss": 0.5746
         }
       },
       "jogos": [
@@ -465,6 +465,43 @@
               "confianca": "LOW",
               "probabilidade": 0.338,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T14:30:00Z",
+          "casa": "Mainz",
+          "visitante": "Freiburg",
+          "competicao": "Bundesliga",
+          "placar": "1-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.468,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.515,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.997,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.832,
+              "resultado": "ACERTO"
             }
           ]
         }
