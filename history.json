@@ -2,43 +2,48 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T12:52:07-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.6,
-      "total_acertos": 12,
-      "total_palpites": 20,
+      "ultima_atualizacao": "2026-12-13T12:59:36-03:00",
+      "finalizados": 8,
+      "taxa_geral": 0.515,
+      "total_acertos": 17,
+      "total_palpites": 33,
       "mercados": {
         "WINNER": {
           "acertos": 3,
-          "total": 5,
-          "taxa": 0.6
+          "total": 8,
+          "taxa": 0.375
         },
         "OVER_UNDER": {
-          "acertos": 7,
-          "total": 10,
-          "taxa": 0.7
+          "acertos": 10,
+          "total": 16,
+          "taxa": 0.625
         },
         "BTTS": {
-          "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
+          "acertos": 3,
+          "total": 8,
+          "taxa": 0.375
+        },
+        "EMPATE": {
+          "acertos": 1,
+          "total": 1,
+          "taxa": 1.0
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 5,
-          "brier": 0.5394,
-          "log_loss": 0.9177
+          "n": 8,
+          "brier": 0.6228,
+          "log_loss": 1.0202
         },
         "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.1857,
-          "log_loss": 0.5514
+          "n": 8,
+          "brier": 0.2031,
+          "log_loss": 0.5901
         },
         "BTTS": {
-          "n": 5,
-          "brier": 0.2008,
-          "log_loss": 0.587
+          "n": 8,
+          "brier": 0.2031,
+          "log_loss": 0.5929
         }
       },
       "jogos": [
@@ -223,6 +228,124 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.661,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T14:00:00Z",
+          "casa": "Inter",
+          "visitante": "Torino",
+          "competicao": "Serie A",
+          "placar": "3-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.605,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.515,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.864,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.397,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T14:00:00Z",
+          "casa": "Arsenal",
+          "visitante": "Bournemouth",
+          "competicao": "Premier League",
+          "placar": "4-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.385,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.558,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.873,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.688,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T14:00:00Z",
+          "casa": "Lincoln City",
+          "visitante": "Norwich",
+          "competicao": "Championship",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.377,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.562,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.715,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.49,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.308,
               "resultado": "ACERTO"
             }
           ]
