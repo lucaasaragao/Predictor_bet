@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T18:52:25-03:00",
-      "finalizados": 26,
-      "taxa_geral": 0.594,
-      "total_acertos": 63,
-      "total_palpites": 106,
+      "ultima_atualizacao": "2026-12-13T18:59:59-03:00",
+      "finalizados": 28,
+      "taxa_geral": 0.623,
+      "total_acertos": 71,
+      "total_palpites": 114,
       "mercados": {
         "WINNER": {
-          "acertos": 11,
-          "total": 26,
-          "taxa": 0.423
+          "acertos": 13,
+          "total": 28,
+          "taxa": 0.464
         },
         "OVER_UNDER": {
-          "acertos": 38,
-          "total": 52,
-          "taxa": 0.731
+          "acertos": 42,
+          "total": 56,
+          "taxa": 0.75
         },
         "BTTS": {
-          "acertos": 13,
-          "total": 26,
-          "taxa": 0.5
+          "acertos": 15,
+          "total": 28,
+          "taxa": 0.536
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 26,
-          "brier": 0.6059,
-          "log_loss": 1.0049
+          "n": 28,
+          "brier": 0.5856,
+          "log_loss": 0.9764
         },
         "OVER_UNDER": {
-          "n": 26,
-          "brier": 0.196,
-          "log_loss": 0.5777
+          "n": 28,
+          "brier": 0.1889,
+          "log_loss": 0.5624
         },
         "BTTS": {
-          "n": 26,
-          "brier": 0.2262,
-          "log_loss": 0.6467
+          "n": 28,
+          "brier": 0.2289,
+          "log_loss": 0.6522
         }
       },
       "jogos": [
@@ -1020,6 +1020,80 @@
               "confianca": "LOW",
               "probabilidade": 0.412,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T19:45:00Z",
+          "casa": "Olympique Lyon",
+          "visitante": "Marseille",
+          "competicao": "Ligue 1",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "LOW",
+              "probabilidade": 0.401,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.596,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.838,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.645,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T20:00:00Z",
+          "casa": "Real Madrid",
+          "visitante": "Osasuna",
+          "competicao": "Primera Division",
+          "placar": "5-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.743,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.577,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.976,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.296,
+              "resultado": "ACERTO"
             }
           ]
         }
