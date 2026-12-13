@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T18:37:38-03:00",
-      "finalizados": 25,
-      "taxa_geral": 0.598,
-      "total_acertos": 61,
-      "total_palpites": 102,
+      "ultima_atualizacao": "2026-12-13T18:44:54-03:00",
+      "finalizados": 26,
+      "taxa_geral": 0.594,
+      "total_acertos": 63,
+      "total_palpites": 106,
       "mercados": {
         "WINNER": {
           "acertos": 11,
-          "total": 25,
-          "taxa": 0.44
+          "total": 26,
+          "taxa": 0.423
         },
         "OVER_UNDER": {
-          "acertos": 36,
-          "total": 50,
-          "taxa": 0.72
+          "acertos": 38,
+          "total": 52,
+          "taxa": 0.731
         },
         "BTTS": {
           "acertos": 13,
-          "total": 25,
-          "taxa": 0.52
+          "total": 26,
+          "taxa": 0.5
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 25,
-          "brier": 0.5993,
-          "log_loss": 0.996
+          "n": 26,
+          "brier": 0.6059,
+          "log_loss": 1.0049
         },
         "OVER_UNDER": {
-          "n": 25,
-          "brier": 0.1954,
-          "log_loss": 0.5762
+          "n": 26,
+          "brier": 0.196,
+          "log_loss": 0.5777
         },
         "BTTS": {
-          "n": 25,
-          "brier": 0.2258,
-          "log_loss": 0.6459
+          "n": 26,
+          "brier": 0.2262,
+          "log_loss": 0.6467
         }
       },
       "jogos": [
@@ -983,6 +983,43 @@
               "confianca": "LOW",
               "probabilidade": 0.592,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T19:45:00Z",
+          "casa": "Napoli",
+          "visitante": "Milan",
+          "competicao": "Serie A",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.459,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.541,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.796,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.412,
+              "resultado": "ERRO"
             }
           ]
         }
