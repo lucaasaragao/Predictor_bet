@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-13",
-      "ultima_atualizacao": "2026-12-13T12:27:07-03:00",
-      "finalizados": 3,
-      "taxa_geral": 0.667,
-      "total_acertos": 8,
-      "total_palpites": 12,
+      "ultima_atualizacao": "2026-12-13T12:37:05-03:00",
+      "finalizados": 5,
+      "taxa_geral": 0.6,
+      "total_acertos": 12,
+      "total_palpites": 20,
       "mercados": {
         "WINNER": {
-          "acertos": 2,
-          "total": 3,
-          "taxa": 0.667
+          "acertos": 3,
+          "total": 5,
+          "taxa": 0.6
         },
         "OVER_UNDER": {
-          "acertos": 5,
-          "total": 6,
-          "taxa": 0.833
+          "acertos": 7,
+          "total": 10,
+          "taxa": 0.7
         },
         "BTTS": {
-          "acertos": 1,
-          "total": 3,
-          "taxa": 0.333
+          "acertos": 2,
+          "total": 5,
+          "taxa": 0.4
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 3,
-          "brier": 0.4437,
-          "log_loss": 0.7747
+          "n": 5,
+          "brier": 0.5394,
+          "log_loss": 0.9177
         },
         "OVER_UNDER": {
-          "n": 3,
-          "brier": 0.1306,
-          "log_loss": 0.4314
+          "n": 5,
+          "brier": 0.1857,
+          "log_loss": 0.5514
         },
         "BTTS": {
-          "n": 3,
-          "brier": 0.1508,
-          "log_loss": 0.4798
+          "n": 5,
+          "brier": 0.2008,
+          "log_loss": 0.587
         }
       },
       "jogos": [
@@ -150,6 +150,80 @@
               "confianca": "LOW",
               "probabilidade": 0.374,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T13:30:00Z",
+          "casa": "Willem II",
+          "visitante": "Den Haag",
+          "competicao": "Eredivisie",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.404,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.586,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.852,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.661,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-13T13:30:00Z",
+          "casa": "Groningen",
+          "visitante": "Feyenoord",
+          "competicao": "Eredivisie",
+          "placar": "6-5",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.404,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.586,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.852,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.661,
+              "resultado": "ACERTO"
             }
           ]
         }
