@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:39:55-03:00",
+  "generated_at": "2026-12-14T18:47:59-03:00",
   "analysis_date": "2026-12-14",
   "total_jogos": 5,
   "odds_debug_visual": false,
@@ -247,7 +247,7 @@
     {
       "competicao": "Serie A",
       "data": "2026-12-14T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "placar_atual": {
         "casa": 1,
         "visitante": 2
@@ -434,7 +434,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -448,7 +448,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -462,7 +462,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "BTTS",
@@ -476,7 +476,7 @@
           "ev_bruto": null,
           "prob_mercado_justa": null,
           "valor_esperado_positivo": false,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -876,7 +876,7 @@
       "status": "IN_PLAY",
       "placar_atual": {
         "casa": 2,
-        "visitante": 1
+        "visitante": 2
       },
       "times": {
         "casa": "SL Benfica",
@@ -1026,9 +1026,9 @@
     }
   ],
   "acertos_hoje": {
-    "acertos": 2,
-    "total": 4,
-    "taxa": 0.5
+    "acertos": 3,
+    "total": 8,
+    "taxa": 0.375
   },
   "daily_tips_ids": [
     {
@@ -1042,7 +1042,25 @@
   ],
   "daily_tips_date": "2026-12-14",
   "recovery_tip": {
-    "ativo": false
+    "ativo": true,
+    "disparado_em": "2026-12-14T18:47:59-03:00",
+    "jogo": {
+      "casa": "Hull City",
+      "visitante": "Tottenham",
+      "data": "2026-12-14T20:00:00Z",
+      "competicao": "Premier League",
+      "times": {
+        "casa": "Hull City",
+        "visitante": "Tottenham"
+      }
+    },
+    "palpite": {
+      "tipo": "OVER_UNDER",
+      "opcao": "OVER_1.5",
+      "probabilidade": 0.8064,
+      "confianca": "HIGH",
+      "resultado_verificador": null
+    }
   },
   "recovery_tip_date": "2026-12-14"
 }
