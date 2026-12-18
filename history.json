@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-18",
-      "ultima_atualizacao": "2026-12-18T18:54:43-03:00",
-      "finalizados": 4,
-      "taxa_geral": 0.625,
-      "total_acertos": 10,
-      "total_palpites": 16,
+      "ultima_atualizacao": "2026-12-18T19:04:04-03:00",
+      "finalizados": 5,
+      "taxa_geral": 0.6,
+      "total_acertos": 12,
+      "total_palpites": 20,
       "mercados": {
         "WINNER": {
-          "acertos": 2,
-          "total": 4,
-          "taxa": 0.5
+          "acertos": 3,
+          "total": 5,
+          "taxa": 0.6
         },
         "OVER_UNDER": {
-          "acertos": 6,
-          "total": 8,
-          "taxa": 0.75
+          "acertos": 7,
+          "total": 10,
+          "taxa": 0.7
         },
         "BTTS": {
           "acertos": 2,
-          "total": 4,
-          "taxa": 0.5
+          "total": 5,
+          "taxa": 0.4
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 4,
-          "brier": 0.5127,
-          "log_loss": 0.872
+          "n": 5,
+          "brier": 0.5241,
+          "log_loss": 0.889
         },
         "OVER_UNDER": {
-          "n": 4,
-          "brier": 0.3494,
-          "log_loss": 0.9157
+          "n": 5,
+          "brier": 0.3297,
+          "log_loss": 0.8715
         },
         "BTTS": {
-          "n": 4,
-          "brier": 0.319,
-          "log_loss": 0.8391
+          "n": 5,
+          "brier": 0.3178,
+          "log_loss": 0.8351
         }
       },
       "jogos": [
@@ -187,6 +187,43 @@
               "confianca": "LOW",
               "probabilidade": 0.549,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-18T20:00:00Z",
+          "casa": "West Brom",
+          "visitante": "Sheffield Utd",
+          "competicao": "Championship",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ERRO"
             }
           ]
         }
