@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-19",
-      "ultima_atualizacao": "2026-12-19T19:40:32-03:00",
-      "finalizados": 32,
-      "taxa_geral": 0.574,
-      "total_acertos": 74,
-      "total_palpites": 129,
+      "ultima_atualizacao": "2026-12-19T19:48:02-03:00",
+      "finalizados": 33,
+      "taxa_geral": 0.575,
+      "total_acertos": 77,
+      "total_palpites": 134,
       "mercados": {
         "WINNER": {
           "acertos": 15,
-          "total": 32,
-          "taxa": 0.469
+          "total": 33,
+          "taxa": 0.455
         },
         "OVER_UNDER": {
-          "acertos": 41,
-          "total": 64,
-          "taxa": 0.641
+          "acertos": 43,
+          "total": 66,
+          "taxa": 0.652
         },
         "BTTS": {
           "acertos": 18,
-          "total": 32,
-          "taxa": 0.562
+          "total": 33,
+          "taxa": 0.545
         },
         "EMPATE": {
-          "acertos": 0,
-          "total": 1,
-          "taxa": 0.0
+          "acertos": 1,
+          "total": 2,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 32,
-          "brier": 0.6414,
-          "log_loss": 1.0695
+          "n": 33,
+          "brier": 0.6421,
+          "log_loss": 1.07
         },
         "OVER_UNDER": {
-          "n": 32,
-          "brier": 0.2715,
-          "log_loss": 0.7409
+          "n": 33,
+          "brier": 0.2667,
+          "log_loss": 0.7308
         },
         "BTTS": {
-          "n": 32,
-          "brier": 0.2506,
-          "log_loss": 0.6988
+          "n": 33,
+          "brier": 0.2531,
+          "log_loss": 0.7036
         }
       },
       "jogos": [
@@ -1235,6 +1235,50 @@
               "confianca": "HIGH",
               "probabilidade": 0.724,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T20:30:00Z",
+          "casa": "Arouca",
+          "visitante": "Casa Pia",
+          "competicao": "Primeira Liga",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.381,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.664,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.624,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.576,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.337,
+              "resultado": "ACERTO"
             }
           ]
         }
