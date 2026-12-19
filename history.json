@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-19",
-      "ultima_atualizacao": "2026-12-19T13:28:51-03:00",
-      "finalizados": 8,
-      "taxa_geral": 0.5,
-      "total_acertos": 16,
-      "total_palpites": 32,
+      "ultima_atualizacao": "2026-12-19T13:36:31-03:00",
+      "finalizados": 12,
+      "taxa_geral": 0.542,
+      "total_acertos": 26,
+      "total_palpites": 48,
       "mercados": {
         "WINNER": {
-          "acertos": 2,
-          "total": 8,
-          "taxa": 0.25
+          "acertos": 4,
+          "total": 12,
+          "taxa": 0.333
         },
         "OVER_UNDER": {
-          "acertos": 11,
-          "total": 16,
-          "taxa": 0.688
+          "acertos": 16,
+          "total": 24,
+          "taxa": 0.667
         },
         "BTTS": {
-          "acertos": 3,
-          "total": 8,
-          "taxa": 0.375
+          "acertos": 6,
+          "total": 12,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 8,
-          "brier": 0.7322,
-          "log_loss": 1.191
+          "n": 12,
+          "brier": 0.7201,
+          "log_loss": 1.1735
         },
         "OVER_UNDER": {
-          "n": 8,
-          "brier": 0.2623,
-          "log_loss": 0.7226
+          "n": 12,
+          "brier": 0.2701,
+          "log_loss": 0.7487
         },
         "BTTS": {
-          "n": 8,
-          "brier": 0.2492,
-          "log_loss": 0.6958
+          "n": 12,
+          "brier": 0.2101,
+          "log_loss": 0.613
         }
       },
       "jogos": [
@@ -334,6 +334,154 @@
               "opcao": "NO",
               "confianca": "LOW",
               "probabilidade": 0.406,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T14:30:00Z",
+          "casa": "Leverkusen",
+          "visitante": "Frankfurt",
+          "competicao": "Bundesliga",
+          "placar": "4-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.402,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.602,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.843,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.65,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T14:30:00Z",
+          "casa": "Mainz",
+          "visitante": "1. FC Köln",
+          "competicao": "Bundesliga",
+          "placar": "2-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.403,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.6,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.861,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.671,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T14:30:00Z",
+          "casa": "Elversberg",
+          "visitante": "HSV",
+          "competicao": "Bundesliga",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.669,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.631,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.806,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.577,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T14:30:00Z",
+          "casa": "Augsburg",
+          "visitante": "SC Paderborn",
+          "competicao": "Bundesliga",
+          "placar": "3-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.582,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.55,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.816,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.435,
               "resultado": "ERRO"
             }
           ]
