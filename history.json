@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-19",
-      "ultima_atualizacao": "2026-12-19T19:01:22-03:00",
-      "finalizados": 30,
-      "taxa_geral": 0.595,
-      "total_acertos": 72,
-      "total_palpites": 121,
+      "ultima_atualizacao": "2026-12-19T19:10:24-03:00",
+      "finalizados": 32,
+      "taxa_geral": 0.574,
+      "total_acertos": 74,
+      "total_palpites": 129,
       "mercados": {
         "WINNER": {
-          "acertos": 14,
-          "total": 30,
-          "taxa": 0.467
+          "acertos": 15,
+          "total": 32,
+          "taxa": 0.469
         },
         "OVER_UNDER": {
-          "acertos": 40,
-          "total": 60,
-          "taxa": 0.667
+          "acertos": 41,
+          "total": 64,
+          "taxa": 0.641
         },
         "BTTS": {
           "acertos": 18,
-          "total": 30,
-          "taxa": 0.6
+          "total": 32,
+          "taxa": 0.562
         },
         "EMPATE": {
           "acertos": 0,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 30,
-          "brier": 0.6511,
-          "log_loss": 1.0835
+          "n": 32,
+          "brier": 0.6414,
+          "log_loss": 1.0695
         },
         "OVER_UNDER": {
-          "n": 30,
-          "brier": 0.2711,
-          "log_loss": 0.742
+          "n": 32,
+          "brier": 0.2715,
+          "log_loss": 0.7409
         },
         "BTTS": {
-          "n": 30,
-          "brier": 0.231,
-          "log_loss": 0.6559
+          "n": 32,
+          "brier": 0.2506,
+          "log_loss": 0.6988
         }
       },
       "jogos": [
@@ -1161,6 +1161,80 @@
               "confianca": "LOW",
               "probabilidade": 0.458,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T20:00:00Z",
+          "casa": "Barça",
+          "visitante": "Real Sociedad",
+          "competicao": "Primera Division",
+          "placar": "3-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.805,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.782,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 1.0,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.81,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-19T20:00:00Z",
+          "casa": "Utrecht",
+          "visitante": "Heerenveen",
+          "competicao": "Eredivisie",
+          "placar": "0-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.507,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.537,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.905,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "HIGH",
+              "probabilidade": 0.724,
+              "resultado": "ERRO"
             }
           ]
         }
