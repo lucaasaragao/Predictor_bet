@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:38:18-03:00",
+  "generated_at": "2026-12-19T22:45:52-03:00",
   "analysis_date": "2026-12-19",
   "total_jogos": 4,
   "temporada": 2026,
@@ -8,10 +8,10 @@
       "game_id": 21718307,
       "competicao": "NBA",
       "data": "2026-12-19T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "OT1",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 5,
-      "tempo": "OT :15.1",
+      "tempo": "Final",
       "times": {
         "casa": "Charlotte Hornets",
         "visitante": "Portland Trail Blazers",
@@ -67,7 +67,7 @@
           "confianca": "HIGH",
           "justificativa": "Portland Trail Blazers favorito com 88.5% de chance (spread esperado: -13.2 pts).",
           "edge": 0.771,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -77,7 +77,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 215.4 pts. Linha: 215.5. Tendência de UNDER.",
           "edge": 0.001,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -86,7 +86,7 @@
           "confianca": "HIGH",
           "justificativa": "Portland Trail Blazers favorito por ~13.2 pontos.",
           "edge": 0.66,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -97,26 +97,26 @@
       "status": "IN_PLAY",
       "status_display": "3rd Qtr",
       "periodo": 3,
-      "tempo": "Q3 4:33",
+      "tempo": "Q3 1:38",
       "times": {
         "casa": "Atlanta Hawks",
         "visitante": "Orlando Magic",
         "abrev_casa": "ATL",
         "abrev_visit": "ORL"
       },
-      "placar_casa": 70,
-      "placar_visitante": 63,
+      "placar_casa": 74,
+      "placar_visitante": 67,
       "quarters": {
         "casa": [
           18,
           39,
-          13,
+          17,
           0
         ],
         "visitante": [
           22,
           28,
-          13,
+          17,
           0
         ]
       },
@@ -183,25 +183,25 @@
       "status": "IN_PLAY",
       "status_display": "2nd Qtr",
       "periodo": 2,
-      "tempo": "Q2 12:00",
+      "tempo": "Q2 8:13",
       "times": {
         "casa": "Dallas Mavericks",
         "visitante": "Chicago Bulls",
         "abrev_casa": "DAL",
         "abrev_visit": "CHI"
       },
-      "placar_casa": 33,
-      "placar_visitante": 19,
+      "placar_casa": 42,
+      "placar_visitante": 28,
       "quarters": {
         "casa": [
           33,
-          0,
+          9,
           0,
           0
         ],
         "visitante": [
           19,
-          0,
+          9,
           0,
           0
         ]
@@ -371,8 +371,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 0,
-    "total": 0,
-    "taxa": null
+    "acertos": 1,
+    "total": 3,
+    "taxa": 0.3333
   }
 }
