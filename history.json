@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-20",
-      "ultima_atualizacao": "2026-12-20T13:22:41-03:00",
-      "finalizados": 10,
-      "taxa_geral": 0.659,
-      "total_acertos": 27,
-      "total_palpites": 41,
+      "ultima_atualizacao": "2026-12-20T13:33:52-03:00",
+      "finalizados": 11,
+      "taxa_geral": 0.689,
+      "total_acertos": 31,
+      "total_palpites": 45,
       "mercados": {
         "WINNER": {
-          "acertos": 6,
-          "total": 10,
-          "taxa": 0.6
+          "acertos": 7,
+          "total": 11,
+          "taxa": 0.636
         },
         "OVER_UNDER": {
-          "acertos": 16,
-          "total": 20,
-          "taxa": 0.8
+          "acertos": 18,
+          "total": 22,
+          "taxa": 0.818
         },
         "BTTS": {
-          "acertos": 4,
-          "total": 10,
-          "taxa": 0.4
+          "acertos": 5,
+          "total": 11,
+          "taxa": 0.455
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 10,
-          "brier": 0.5227,
-          "log_loss": 0.8977
+          "n": 11,
+          "brier": 0.5007,
+          "log_loss": 0.8676
         },
         "OVER_UNDER": {
-          "n": 10,
-          "brier": 0.1992,
-          "log_loss": 0.5889
+          "n": 11,
+          "brier": 0.1908,
+          "log_loss": 0.5712
         },
         "BTTS": {
-          "n": 10,
-          "brier": 0.199,
-          "log_loss": 0.5881
+          "n": 11,
+          "brier": 0.1918,
+          "log_loss": 0.5733
         }
       },
       "jogos": [
@@ -421,6 +421,43 @@
               "confianca": "LOW",
               "probabilidade": 0.549,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T14:30:00Z",
+          "casa": "Freiburg",
+          "visitante": "Stuttgart",
+          "competicao": "Bundesliga",
+          "placar": "2-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.567,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.543,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.854,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.632,
+              "resultado": "ACERTO"
             }
           ]
         }
