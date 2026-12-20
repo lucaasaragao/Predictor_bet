@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-20",
-      "ultima_atualizacao": "2026-12-20T10:37:05-03:00",
-      "finalizados": 1,
+      "ultima_atualizacao": "2026-12-20T10:44:45-03:00",
+      "finalizados": 2,
       "taxa_geral": 0.75,
-      "total_acertos": 3,
-      "total_palpites": 4,
+      "total_acertos": 6,
+      "total_palpites": 8,
       "mercados": {
         "WINNER": {
-          "acertos": 1,
-          "total": 1,
-          "taxa": 1.0
-        },
-        "OVER_UNDER": {
           "acertos": 2,
           "total": 2,
           "taxa": 1.0
         },
+        "OVER_UNDER": {
+          "acertos": 3,
+          "total": 4,
+          "taxa": 0.75
+        },
         "BTTS": {
-          "acertos": 0,
-          "total": 1,
-          "taxa": 0.0
+          "acertos": 1,
+          "total": 2,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 1,
-          "brier": 0.4284,
-          "log_loss": 0.7638
+          "n": 2,
+          "brier": 0.4112,
+          "log_loss": 0.7408
         },
         "OVER_UNDER": {
-          "n": 1,
-          "brier": 0.2479,
-          "log_loss": 0.689
+          "n": 2,
+          "brier": 0.1781,
+          "log_loss": 0.544
         },
         "BTTS": {
-          "n": 1,
-          "brier": 0.2056,
-          "log_loss": 0.604
+          "n": 2,
+          "brier": 0.1553,
+          "log_loss": 0.4979
         }
       },
       "jogos": [
@@ -76,6 +76,43 @@
               "confianca": "LOW",
               "probabilidade": 0.48,
               "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T11:30:00Z",
+          "casa": "Fiorentina",
+          "visitante": "Bologna",
+          "competicao": "Serie A",
+          "placar": "1-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.488,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.546,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.855,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.657,
+              "resultado": "ACERTO"
             }
           ]
         }
