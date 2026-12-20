@@ -2,48 +2,48 @@
   "dias": [
     {
       "data": "2026-12-20",
-      "ultima_atualizacao": "2026-12-20T13:58:22-03:00",
-      "finalizados": 11,
-      "taxa_geral": 0.689,
-      "total_acertos": 31,
-      "total_palpites": 45,
+      "ultima_atualizacao": "2026-12-20T14:14:44-03:00",
+      "finalizados": 12,
+      "taxa_geral": 0.66,
+      "total_acertos": 33,
+      "total_palpites": 50,
       "mercados": {
         "WINNER": {
           "acertos": 7,
-          "total": 11,
-          "taxa": 0.636
+          "total": 12,
+          "taxa": 0.583
         },
         "OVER_UNDER": {
-          "acertos": 18,
-          "total": 22,
-          "taxa": 0.818
+          "acertos": 20,
+          "total": 24,
+          "taxa": 0.833
         },
         "BTTS": {
           "acertos": 5,
-          "total": 11,
-          "taxa": 0.455
+          "total": 12,
+          "taxa": 0.417
         },
         "EMPATE": {
           "acertos": 1,
-          "total": 1,
-          "taxa": 1.0
+          "total": 2,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 11,
-          "brier": 0.5007,
-          "log_loss": 0.8676
+          "n": 12,
+          "brier": 0.5164,
+          "log_loss": 0.8894
         },
         "OVER_UNDER": {
-          "n": 11,
-          "brier": 0.1908,
-          "log_loss": 0.5712
+          "n": 12,
+          "brier": 0.1927,
+          "log_loss": 0.5753
         },
         "BTTS": {
-          "n": 11,
-          "brier": 0.1918,
-          "log_loss": 0.5733
+          "n": 12,
+          "brier": 0.1992,
+          "log_loss": 0.5884
         }
       },
       "jogos": [
@@ -458,6 +458,50 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.632,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T15:15:00Z",
+          "casa": "Celta",
+          "visitante": "Atleti",
+          "competicao": "Primera Division",
+          "placar": "0-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.375,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.538,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.738,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.534,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "EMPATE",
+              "opcao": "X",
+              "confianca": "LOW",
+              "probabilidade": 0.301,
+              "resultado": "ERRO"
             }
           ]
         }
