@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-20",
-      "ultima_atualizacao": "2026-12-20T16:28:24-03:00",
-      "finalizados": 17,
-      "taxa_geral": 0.629,
-      "total_acertos": 44,
-      "total_palpites": 70,
+      "ultima_atualizacao": "2026-12-20T16:36:31-03:00",
+      "finalizados": 19,
+      "taxa_geral": 0.628,
+      "total_acertos": 49,
+      "total_palpites": 78,
       "mercados": {
         "WINNER": {
-          "acertos": 9,
-          "total": 17,
-          "taxa": 0.529
+          "acertos": 11,
+          "total": 19,
+          "taxa": 0.579
         },
         "OVER_UNDER": {
-          "acertos": 26,
-          "total": 34,
-          "taxa": 0.765
+          "acertos": 28,
+          "total": 38,
+          "taxa": 0.737
         },
         "BTTS": {
-          "acertos": 8,
-          "total": 17,
-          "taxa": 0.471
+          "acertos": 9,
+          "total": 19,
+          "taxa": 0.474
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 17,
-          "brier": 0.6033,
-          "log_loss": 1.0207
+          "n": 19,
+          "brier": 0.5996,
+          "log_loss": 1.014
         },
         "OVER_UNDER": {
-          "n": 17,
-          "brier": 0.2298,
-          "log_loss": 0.6527
+          "n": 19,
+          "brier": 0.2315,
+          "log_loss": 0.6561
         },
         "BTTS": {
-          "n": 17,
-          "brier": 0.2177,
-          "log_loss": 0.6284
+          "n": 19,
+          "brier": 0.2268,
+          "log_loss": 0.6468
         }
       },
       "jogos": [
@@ -687,6 +687,80 @@
               "confianca": "LOW",
               "probabilidade": 0.546,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T17:30:00Z",
+          "casa": "Getafe",
+          "visitante": "Levante",
+          "competicao": "Primera Division",
+          "placar": "1-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.347,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.605,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "LOW",
+              "probabilidade": 0.596,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.618,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T17:30:00Z",
+          "casa": "Alavés",
+          "visitante": "Elche",
+          "competicao": "Primera Division",
+          "placar": "2-0",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.425,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.581,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.818,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.617,
+              "resultado": "ERRO"
             }
           ]
         }
