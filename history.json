@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-20",
-      "ultima_atualizacao": "2026-12-20T12:14:14-03:00",
-      "finalizados": 2,
+      "ultima_atualizacao": "2026-12-20T12:23:47-03:00",
+      "finalizados": 3,
       "taxa_geral": 0.75,
-      "total_acertos": 6,
-      "total_palpites": 8,
+      "total_acertos": 9,
+      "total_palpites": 12,
       "mercados": {
         "WINNER": {
-          "acertos": 2,
-          "total": 2,
+          "acertos": 3,
+          "total": 3,
           "taxa": 1.0
         },
         "OVER_UNDER": {
-          "acertos": 3,
-          "total": 4,
-          "taxa": 0.75
+          "acertos": 5,
+          "total": 6,
+          "taxa": 0.833
         },
         "BTTS": {
           "acertos": 1,
-          "total": 2,
-          "taxa": 0.5
+          "total": 3,
+          "taxa": 0.333
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 2,
-          "brier": 0.4112,
-          "log_loss": 0.7408
+          "n": 3,
+          "brier": 0.4052,
+          "log_loss": 0.7325
         },
         "OVER_UNDER": {
-          "n": 2,
-          "brier": 0.1781,
-          "log_loss": 0.544
+          "n": 3,
+          "brier": 0.202,
+          "log_loss": 0.5935
         },
         "BTTS": {
-          "n": 2,
-          "brier": 0.1553,
-          "log_loss": 0.4979
+          "n": 3,
+          "brier": 0.1745,
+          "log_loss": 0.5382
         }
       },
       "jogos": [
@@ -113,6 +113,43 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.657,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-20T13:00:00Z",
+          "casa": "Rayo Vallecano",
+          "visitante": "Málaga",
+          "competicao": "Primera Division",
+          "placar": "3-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.489,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.5,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.696,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.537,
+              "resultado": "ERRO"
             }
           ]
         }
