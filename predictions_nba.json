@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:18:39-03:00",
+  "generated_at": "2026-12-20T23:30:24-03:00",
   "analysis_date": "2026-12-20",
   "total_jogos": 10,
   "temporada": 2026,
@@ -438,30 +438,30 @@
       "game_id": 21718316,
       "competicao": "NBA",
       "data": "2026-12-20T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 3:57",
+      "tempo": "Final",
       "times": {
         "casa": "Atlanta Hawks",
         "visitante": "Oklahoma City Thunder",
         "abrev_casa": "ATL",
         "abrev_visit": "OKC"
       },
-      "placar_casa": 101,
-      "placar_visitante": 111,
+      "placar_casa": 110,
+      "placar_visitante": 120,
       "quarters": {
         "casa": [
           24,
           28,
           31,
-          18
+          27
         ],
         "visitante": [
           29,
           25,
           37,
-          20
+          29
         ]
       },
       "probabilidades": {
@@ -497,7 +497,7 @@
           "confianca": "LOW",
           "justificativa": "Atlanta Hawks favorito com 52.1% de chance (spread esperado: +0.5 pts).",
           "edge": 0.0422,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -507,7 +507,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 229.4 pts. Linha: 229.5. Tendência de UNDER.",
           "edge": 0.001,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -516,7 +516,7 @@
           "confianca": "LOW",
           "justificativa": "Atlanta Hawks favorito por ~0.5 pontos.",
           "edge": 0.025,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -524,30 +524,30 @@
       "game_id": 21718317,
       "competicao": "NBA",
       "data": "2026-12-20T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 4:33",
+      "tempo": "Final",
       "times": {
         "casa": "New Orleans Pelicans",
         "visitante": "San Antonio Spurs",
         "abrev_casa": "NOP",
         "abrev_visit": "SAS"
       },
-      "placar_casa": 84,
-      "placar_visitante": 98,
+      "placar_casa": 96,
+      "placar_visitante": 109,
       "quarters": {
         "casa": [
           28,
           19,
           18,
-          19
+          31
         ],
         "visitante": [
           28,
           25,
           30,
-          15
+          26
         ]
       },
       "probabilidades": {
@@ -583,7 +583,7 @@
           "confianca": "HIGH",
           "justificativa": "San Antonio Spurs favorito com 91.7% de chance (spread esperado: -15.5 pts).",
           "edge": 0.8338,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -593,7 +593,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 237.9 pts. Linha: 238.5. Tendência de UNDER.",
           "edge": 0.0058,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "SPREAD",
@@ -602,7 +602,7 @@
           "confianca": "HIGH",
           "justificativa": "San Antonio Spurs favorito por ~15.5 pontos.",
           "edge": 0.775,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -611,28 +611,28 @@
       "competicao": "NBA",
       "data": "2026-12-20T00:00:00.000Z",
       "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Half",
+      "status_display": "3rd Qtr",
+      "periodo": 3,
+      "tempo": "Q3 9:07",
       "times": {
         "casa": "Boston Celtics",
         "visitante": "Detroit Pistons",
         "abrev_casa": "BOS",
         "abrev_visit": "DET"
       },
-      "placar_casa": 65,
-      "placar_visitante": 63,
+      "placar_casa": 77,
+      "placar_visitante": 74,
       "quarters": {
         "casa": [
           33,
           32,
-          0,
+          12,
           0
         ],
         "visitante": [
           37,
           26,
-          0,
+          11,
           0
         ]
       },
@@ -697,28 +697,28 @@
       "competicao": "NBA",
       "data": "2026-12-20T00:00:00.000Z",
       "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Half",
+      "status_display": "3rd Qtr",
+      "periodo": 3,
+      "tempo": "Q3 7:57",
       "times": {
         "casa": "Milwaukee Bucks",
         "visitante": "Golden State Warriors",
         "abrev_casa": "MIL",
         "abrev_visit": "GSW"
       },
-      "placar_casa": 53,
-      "placar_visitante": 47,
+      "placar_casa": 60,
+      "placar_visitante": 60,
       "quarters": {
         "casa": [
           25,
           28,
-          0,
+          7,
           0
         ],
         "visitante": [
           21,
           26,
-          0,
+          13,
           0
         ]
       },
@@ -887,8 +887,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 10,
-    "total": 15,
-    "taxa": 0.6667
+    "acertos": 12,
+    "total": 21,
+    "taxa": 0.5714
   }
 }
