@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-22",
-      "ultima_atualizacao": "2026-12-22T19:58:43-03:00",
-      "finalizados": 1,
-      "taxa_geral": 1.0,
-      "total_acertos": 4,
-      "total_palpites": 4,
+      "ultima_atualizacao": "2026-12-22T20:09:53-03:00",
+      "finalizados": 2,
+      "taxa_geral": 0.75,
+      "total_acertos": 6,
+      "total_palpites": 8,
       "mercados": {
         "WINNER": {
-          "acertos": 1,
-          "total": 1,
-          "taxa": 1.0
-        },
-        "OVER_UNDER": {
           "acertos": 2,
           "total": 2,
           "taxa": 1.0
         },
+        "OVER_UNDER": {
+          "acertos": 3,
+          "total": 4,
+          "taxa": 0.75
+        },
         "BTTS": {
           "acertos": 1,
-          "total": 1,
-          "taxa": 1.0
+          "total": 2,
+          "taxa": 0.5
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 1,
-          "brier": 0.525,
-          "log_loss": 0.895
+          "n": 2,
+          "brier": 0.3336,
+          "log_loss": 0.6302
         },
         "OVER_UNDER": {
-          "n": 1,
-          "brier": 0.2244,
-          "log_loss": 0.6419
+          "n": 2,
+          "brier": 0.1546,
+          "log_loss": 0.4931
         },
         "BTTS": {
-          "n": 1,
-          "brier": 0.1791,
-          "log_loss": 0.5503
+          "n": 2,
+          "brier": 0.1633,
+          "log_loss": 0.5174
         }
       },
       "jogos": [
@@ -76,6 +76,43 @@
               "confianca": "MEDIUM",
               "probabilidade": 0.634,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-22T20:45:00Z",
+          "casa": "Sporting CP",
+          "visitante": "Estoril Praia",
+          "competicao": "Primeira Liga",
+          "placar": "3-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "HIGH",
+              "probabilidade": 0.694,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_3.5",
+              "confianca": "LOW",
+              "probabilidade": 0.502,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.842,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.438,
+              "resultado": "ERRO"
             }
           ]
         }
