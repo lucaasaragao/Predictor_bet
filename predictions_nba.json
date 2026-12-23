@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:36:58-03:00",
+  "generated_at": "2026-12-22T23:44:22-03:00",
   "analysis_date": "2026-12-22",
   "total_jogos": 3,
   "temporada": 2026,
@@ -8,30 +8,30 @@
       "game_id": 21718332,
       "competicao": "NBA",
       "data": "2026-12-22T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 :40.9",
+      "tempo": "Final",
       "times": {
         "casa": "Washington Wizards",
         "visitante": "Toronto Raptors",
         "abrev_casa": "WAS",
         "abrev_visit": "TOR"
       },
-      "placar_casa": 106,
-      "placar_visitante": 100,
+      "placar_casa": 109,
+      "placar_visitante": 102,
       "quarters": {
         "casa": [
           29,
           25,
           24,
-          28
+          31
         ],
         "visitante": [
           21,
           35,
           27,
-          17
+          19
         ]
       },
       "probabilidades": {
@@ -67,7 +67,7 @@
           "confianca": "HIGH",
           "justificativa": "Toronto Raptors favorito com 67.2% de chance (spread esperado: -4.6 pts).",
           "edge": 0.3436,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -77,7 +77,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 230.6 pts. Linha: 230.5. Tendência de OVER.",
           "edge": 0.001,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -86,7 +86,7 @@
           "confianca": "MEDIUM",
           "justificativa": "Toronto Raptors favorito por ~4.6 pontos.",
           "edge": 0.23,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -97,26 +97,26 @@
       "status": "IN_PLAY",
       "status_display": "3rd Qtr",
       "periodo": 3,
-      "tempo": "Q3 9:25",
+      "tempo": "Q3 6:27",
       "times": {
         "casa": "Oklahoma City Thunder",
         "visitante": "Detroit Pistons",
         "abrev_casa": "OKC",
         "abrev_visit": "DET"
       },
-      "placar_casa": 65,
-      "placar_visitante": 79,
+      "placar_casa": 75,
+      "placar_visitante": 87,
       "quarters": {
         "casa": [
           32,
           28,
-          5,
+          15,
           0
         ],
         "visitante": [
           32,
           37,
-          10,
+          18,
           0
         ]
       },
@@ -285,8 +285,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 0,
-    "total": 0,
-    "taxa": null
+    "acertos": 1,
+    "total": 3,
+    "taxa": 0.3333
   }
 }
