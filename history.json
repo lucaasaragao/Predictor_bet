@@ -1,6 +1,33 @@
 {
   "dias": [
     {
+      "data": "2026-12-25",
+      "ultima_atualizacao": "2026-12-25T00:04:35-03:00",
+      "finalizados": 0,
+      "taxa_geral": 0.0,
+      "total_acertos": 0,
+      "total_palpites": 0,
+      "mercados": {},
+      "metricas_probabilisticas": {
+        "1X2": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "OVER_UNDER": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "BTTS": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        }
+      },
+      "jogos": []
+    },
+    {
       "data": "2026-12-22",
       "ultima_atualizacao": "2026-12-22T23:59:14-03:00",
       "finalizados": 2,
@@ -2577,235 +2604,6 @@
               "confianca": "LOW",
               "probabilidade": 0.337,
               "resultado": "ACERTO"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "data": "2026-12-18",
-      "ultima_atualizacao": "2026-12-18T23:58:58-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.6,
-      "total_acertos": 12,
-      "total_palpites": 20,
-      "mercados": {
-        "WINNER": {
-          "acertos": 3,
-          "total": 5,
-          "taxa": 0.6
-        },
-        "OVER_UNDER": {
-          "acertos": 7,
-          "total": 10,
-          "taxa": 0.7
-        },
-        "BTTS": {
-          "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
-        }
-      },
-      "metricas_probabilisticas": {
-        "1X2": {
-          "n": 5,
-          "brier": 0.5241,
-          "log_loss": 0.889
-        },
-        "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.3297,
-          "log_loss": 0.8715
-        },
-        "BTTS": {
-          "n": 5,
-          "brier": 0.3178,
-          "log_loss": 0.8351
-        }
-      },
-      "jogos": [
-        {
-          "data_jogo": "2026-12-18T17:30:00Z",
-          "casa": "Frosinone",
-          "visitante": "Lazio",
-          "competicao": "Serie A",
-          "placar": "2-6",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.427,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_3.5",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.692,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.946,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "HIGH",
-              "probabilidade": 0.815,
-              "resultado": "ACERTO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-18T19:00:00Z",
-          "casa": "Telstar",
-          "visitante": "Willem II",
-          "competicao": "Eredivisie",
-          "placar": "2-0",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "HIGH",
-              "probabilidade": 0.62,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_3.5",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.628,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.871,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.673,
-              "resultado": "ERRO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-18T19:30:00Z",
-          "casa": "Bayern",
-          "visitante": "Bremen",
-          "competicao": "Bundesliga",
-          "placar": "2-0",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.411,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "UNDER_3.5",
-              "confianca": "LOW",
-              "probabilidade": 0.537,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.885,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "HIGH",
-              "probabilidade": 0.704,
-              "resultado": "ERRO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-18T19:45:00Z",
-          "casa": "Lecce",
-          "visitante": "Inter",
-          "competicao": "Serie A",
-          "placar": "1-5",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.382,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "UNDER_2.5",
-              "confianca": "LOW",
-              "probabilidade": 0.512,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.754,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "LOW",
-              "probabilidade": 0.549,
-              "resultado": "ACERTO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-18T20:00:00Z",
-          "casa": "West Brom",
-          "visitante": "Sheffield Utd",
-          "competicao": "Championship",
-          "placar": "2-0",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.384,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_2.5",
-              "confianca": "LOW",
-              "probabilidade": 0.501,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.763,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "LOW",
-              "probabilidade": 0.559,
-              "resultado": "ERRO"
             }
           ]
         }
