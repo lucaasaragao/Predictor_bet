@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-26",
-      "ultima_atualizacao": "2026-12-26T13:50:45-03:00",
-      "finalizados": 3,
-      "taxa_geral": 0.917,
-      "total_acertos": 11,
-      "total_palpites": 12,
+      "ultima_atualizacao": "2026-12-26T13:58:02-03:00",
+      "finalizados": 5,
+      "taxa_geral": 0.65,
+      "total_acertos": 13,
+      "total_palpites": 20,
       "mercados": {
         "WINNER": {
           "acertos": 3,
-          "total": 3,
-          "taxa": 1.0
+          "total": 5,
+          "taxa": 0.6
         },
         "OVER_UNDER": {
-          "acertos": 5,
-          "total": 6,
-          "taxa": 0.833
+          "acertos": 7,
+          "total": 10,
+          "taxa": 0.7
         },
         "BTTS": {
           "acertos": 3,
-          "total": 3,
-          "taxa": 1.0
+          "total": 5,
+          "taxa": 0.6
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 3,
-          "brier": 0.4146,
-          "log_loss": 0.7448
+          "n": 5,
+          "brier": 0.5715,
+          "log_loss": 0.9442
         },
         "OVER_UNDER": {
-          "n": 3,
-          "brier": 0.1692,
-          "log_loss": 0.5274
+          "n": 5,
+          "brier": 0.1986,
+          "log_loss": 0.5879
         },
         "BTTS": {
-          "n": 3,
-          "brier": 0.1996,
-          "log_loss": 0.5885
+          "n": 5,
+          "brier": 0.2364,
+          "log_loss": 0.6637
         }
       },
       "jogos": [
@@ -150,6 +150,80 @@
               "confianca": "LOW",
               "probabilidade": 0.521,
               "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-26T15:00:00Z",
+          "casa": "QPR",
+          "visitante": "Bristol City",
+          "competicao": "Championship",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.591,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.516,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.721,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.552,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-26T15:00:00Z",
+          "casa": "Cardiff",
+          "visitante": "Millwall",
+          "competicao": "Championship",
+          "placar": "0-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.384,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.501,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.763,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.559,
+              "resultado": "ERRO"
             }
           ]
         }
