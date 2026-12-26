@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-26",
-      "ultima_atualizacao": "2026-12-26T19:03:41-03:00",
-      "finalizados": 18,
+      "ultima_atualizacao": "2026-12-26T19:12:05-03:00",
+      "finalizados": 19,
       "taxa_geral": 0.5,
-      "total_acertos": 36,
-      "total_palpites": 72,
+      "total_acertos": 38,
+      "total_palpites": 76,
       "mercados": {
         "WINNER": {
           "acertos": 5,
-          "total": 18,
-          "taxa": 0.278
+          "total": 19,
+          "taxa": 0.263
         },
         "OVER_UNDER": {
-          "acertos": 22,
-          "total": 36,
-          "taxa": 0.611
+          "acertos": 23,
+          "total": 38,
+          "taxa": 0.605
         },
         "BTTS": {
-          "acertos": 9,
-          "total": 18,
-          "taxa": 0.5
+          "acertos": 10,
+          "total": 19,
+          "taxa": 0.526
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 18,
-          "brier": 0.7303,
-          "log_loss": 1.1803
+          "n": 19,
+          "brier": 0.7252,
+          "log_loss": 1.1734
         },
         "OVER_UNDER": {
-          "n": 18,
-          "brier": 0.2557,
-          "log_loss": 0.7062
+          "n": 19,
+          "brier": 0.2567,
+          "log_loss": 0.7082
         },
         "BTTS": {
-          "n": 18,
-          "brier": 0.2328,
-          "log_loss": 0.6574
+          "n": 19,
+          "brier": 0.2316,
+          "log_loss": 0.6551
         }
       },
       "jogos": [
@@ -704,6 +704,43 @@
               "opcao": "YES",
               "confianca": "MEDIUM",
               "probabilidade": 0.629,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-26T20:00:00Z",
+          "casa": "Newcastle",
+          "visitante": "Man City",
+          "competicao": "Premier League",
+          "placar": "1-2",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "LOW",
+              "probabilidade": 0.351,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.524,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.744,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "YES",
+              "confianca": "LOW",
+              "probabilidade": 0.541,
               "resultado": "ACERTO"
             }
           ]
