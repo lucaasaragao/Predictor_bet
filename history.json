@@ -1,6 +1,33 @@
 {
   "dias": [
     {
+      "data": "2026-12-28",
+      "ultima_atualizacao": "2026-12-28T00:09:56-03:00",
+      "finalizados": 0,
+      "taxa_geral": 0.0,
+      "total_acertos": 0,
+      "total_palpites": 0,
+      "mercados": {},
+      "metricas_probabilisticas": {
+        "1X2": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "OVER_UNDER": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "BTTS": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        }
+      },
+      "jogos": []
+    },
+    {
       "data": "2026-12-27",
       "ultima_atualizacao": "2026-12-27T23:54:35-03:00",
       "finalizados": 4,
@@ -1079,198 +1106,6 @@
               "confianca": "LOW",
               "probabilidade": 0.438,
               "resultado": "ERRO"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "data": "2026-12-21",
-      "ultima_atualizacao": "2026-12-21T23:53:02-03:00",
-      "finalizados": 4,
-      "taxa_geral": 0.688,
-      "total_acertos": 11,
-      "total_palpites": 16,
-      "mercados": {
-        "WINNER": {
-          "acertos": 2,
-          "total": 4,
-          "taxa": 0.5
-        },
-        "OVER_UNDER": {
-          "acertos": 6,
-          "total": 8,
-          "taxa": 0.75
-        },
-        "BTTS": {
-          "acertos": 3,
-          "total": 4,
-          "taxa": 0.75
-        }
-      },
-      "metricas_probabilisticas": {
-        "1X2": {
-          "n": 4,
-          "brier": 0.5212,
-          "log_loss": 0.8834
-        },
-        "OVER_UNDER": {
-          "n": 4,
-          "brier": 0.2743,
-          "log_loss": 0.7551
-        },
-        "BTTS": {
-          "n": 4,
-          "brier": 0.2541,
-          "log_loss": 0.7167
-        }
-      },
-      "jogos": [
-        {
-          "data_jogo": "2026-12-21T18:45:00Z",
-          "casa": "Rio Ave",
-          "visitante": "SL Benfica",
-          "competicao": "Primeira Liga",
-          "placar": "2-5",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "2",
-              "confianca": "HIGH",
-              "probabilidade": 0.697,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_3.5",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.678,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.865,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.648,
-              "resultado": "ACERTO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-21T20:00:00Z",
-          "casa": "Chelsea",
-          "visitante": "Aston Villa",
-          "competicao": "Premier League",
-          "placar": "0-2",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.488,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_3.5",
-              "confianca": "LOW",
-              "probabilidade": 0.61,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.857,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.689,
-              "resultado": "ERRO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-21T20:00:00Z",
-          "casa": "Athletic",
-          "visitante": "Real Betis",
-          "competicao": "Primera Division",
-          "placar": "2-1",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.435,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_2.5",
-              "confianca": "LOW",
-              "probabilidade": 0.604,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.807,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "LOW",
-              "probabilidade": 0.604,
-              "resultado": "ACERTO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-21T20:45:00Z",
-          "casa": "Famalicão",
-          "visitante": "Porto",
-          "competicao": "Primeira Liga",
-          "placar": "3-4",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.379,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "UNDER_2.5",
-              "confianca": "LOW",
-              "probabilidade": 0.533,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.738,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "LOW",
-              "probabilidade": 0.533,
-              "resultado": "ACERTO"
             }
           ]
         }
