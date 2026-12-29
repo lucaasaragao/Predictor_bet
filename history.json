@@ -2,26 +2,26 @@
   "dias": [
     {
       "data": "2026-12-29",
-      "ultima_atualizacao": "2026-12-29T19:06:58-03:00",
-      "finalizados": 14,
-      "taxa_geral": 0.483,
-      "total_acertos": 28,
-      "total_palpites": 58,
+      "ultima_atualizacao": "2026-12-29T19:14:19-03:00",
+      "finalizados": 15,
+      "taxa_geral": 0.5,
+      "total_acertos": 31,
+      "total_palpites": 62,
       "mercados": {
         "WINNER": {
           "acertos": 4,
-          "total": 14,
-          "taxa": 0.286
+          "total": 15,
+          "taxa": 0.267
         },
         "OVER_UNDER": {
-          "acertos": 17,
-          "total": 28,
-          "taxa": 0.607
+          "acertos": 19,
+          "total": 30,
+          "taxa": 0.633
         },
         "BTTS": {
-          "acertos": 6,
-          "total": 14,
-          "taxa": 0.429
+          "acertos": 7,
+          "total": 15,
+          "taxa": 0.467
         },
         "EMPATE": {
           "acertos": 1,
@@ -31,19 +31,19 @@
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 14,
-          "brier": 0.6835,
-          "log_loss": 1.1259
+          "n": 15,
+          "brier": 0.6985,
+          "log_loss": 1.1484
         },
         "OVER_UNDER": {
-          "n": 14,
-          "brier": 0.2389,
-          "log_loss": 0.6694
+          "n": 15,
+          "brier": 0.2394,
+          "log_loss": 0.6704
         },
         "BTTS": {
-          "n": 14,
-          "brier": 0.2663,
-          "log_loss": 0.7265
+          "n": 15,
+          "brier": 0.268,
+          "log_loss": 0.73
         }
       },
       "jogos": [
@@ -575,6 +575,43 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.559,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-29T20:15:00Z",
+          "casa": "Southampton",
+          "visitante": "West Ham",
+          "competicao": "Championship",
+          "placar": "0-3",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "1",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.491,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.504,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.828,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.388,
               "resultado": "ACERTO"
             }
           ]
