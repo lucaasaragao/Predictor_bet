@@ -1,6 +1,33 @@
 {
   "dias": [
     {
+      "data": "2026-12-29",
+      "ultima_atualizacao": "2026-12-29T00:27:03-03:00",
+      "finalizados": 0,
+      "taxa_geral": 0.0,
+      "total_acertos": 0,
+      "total_palpites": 0,
+      "mercados": {},
+      "metricas_probabilisticas": {
+        "1X2": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "OVER_UNDER": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        },
+        "BTTS": {
+          "n": 0,
+          "brier": null,
+          "log_loss": null
+        }
+      },
+      "jogos": []
+    },
+    {
       "data": "2026-12-28",
       "ultima_atualizacao": "2026-12-28T23:59:40-03:00",
       "finalizados": 3,
@@ -1120,124 +1147,6 @@
         }
       },
       "jogos": []
-    },
-    {
-      "data": "2026-12-22",
-      "ultima_atualizacao": "2026-12-22T23:59:14-03:00",
-      "finalizados": 2,
-      "taxa_geral": 0.75,
-      "total_acertos": 6,
-      "total_palpites": 8,
-      "mercados": {
-        "WINNER": {
-          "acertos": 2,
-          "total": 2,
-          "taxa": 1.0
-        },
-        "OVER_UNDER": {
-          "acertos": 3,
-          "total": 4,
-          "taxa": 0.75
-        },
-        "BTTS": {
-          "acertos": 1,
-          "total": 2,
-          "taxa": 0.5
-        }
-      },
-      "metricas_probabilisticas": {
-        "1X2": {
-          "n": 2,
-          "brier": 0.3336,
-          "log_loss": 0.6302
-        },
-        "OVER_UNDER": {
-          "n": 2,
-          "brier": 0.1546,
-          "log_loss": 0.4931
-        },
-        "BTTS": {
-          "n": 2,
-          "brier": 0.1633,
-          "log_loss": 0.5174
-        }
-      },
-      "jogos": [
-        {
-          "data_jogo": "2026-12-22T18:45:00Z",
-          "casa": "Braga",
-          "visitante": "Acad. Viseu",
-          "competicao": "Primeira Liga",
-          "placar": "3-2",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "LOW",
-              "probabilidade": 0.409,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_2.5",
-              "confianca": "LOW",
-              "probabilidade": 0.526,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.832,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "YES",
-              "confianca": "MEDIUM",
-              "probabilidade": 0.634,
-              "resultado": "ACERTO"
-            }
-          ]
-        },
-        {
-          "data_jogo": "2026-12-22T20:45:00Z",
-          "casa": "Sporting CP",
-          "visitante": "Estoril Praia",
-          "competicao": "Primeira Liga",
-          "placar": "3-1",
-          "palpites": [
-            {
-              "tipo": "WINNER",
-              "opcao": "1",
-              "confianca": "HIGH",
-              "probabilidade": 0.694,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "UNDER_3.5",
-              "confianca": "LOW",
-              "probabilidade": 0.502,
-              "resultado": "ERRO"
-            },
-            {
-              "tipo": "OVER_UNDER",
-              "opcao": "OVER_1.5",
-              "confianca": "HIGH",
-              "probabilidade": 0.842,
-              "resultado": "ACERTO"
-            },
-            {
-              "tipo": "BTTS",
-              "opcao": "NO",
-              "confianca": "LOW",
-              "probabilidade": 0.438,
-              "resultado": "ERRO"
-            }
-          ]
-        }
-      ]
     }
   ]
 }
