@@ -2,43 +2,43 @@
   "dias": [
     {
       "data": "2026-12-30",
-      "ultima_atualizacao": "2026-12-30T19:11:12-03:00",
-      "finalizados": 5,
-      "taxa_geral": 0.6,
-      "total_acertos": 12,
-      "total_palpites": 20,
+      "ultima_atualizacao": "2026-12-30T19:19:06-03:00",
+      "finalizados": 7,
+      "taxa_geral": 0.643,
+      "total_acertos": 18,
+      "total_palpites": 28,
       "mercados": {
         "WINNER": {
-          "acertos": 3,
-          "total": 5,
-          "taxa": 0.6
+          "acertos": 4,
+          "total": 7,
+          "taxa": 0.571
         },
         "OVER_UNDER": {
-          "acertos": 7,
-          "total": 10,
-          "taxa": 0.7
+          "acertos": 11,
+          "total": 14,
+          "taxa": 0.786
         },
         "BTTS": {
-          "acertos": 2,
-          "total": 5,
-          "taxa": 0.4
+          "acertos": 3,
+          "total": 7,
+          "taxa": 0.429
         }
       },
       "metricas_probabilisticas": {
         "1X2": {
-          "n": 5,
-          "brier": 0.5775,
-          "log_loss": 0.9733
+          "n": 7,
+          "brier": 0.5827,
+          "log_loss": 0.9787
         },
         "OVER_UNDER": {
-          "n": 5,
-          "brier": 0.2602,
-          "log_loss": 0.7136
+          "n": 7,
+          "brier": 0.2441,
+          "log_loss": 0.6814
         },
         "BTTS": {
-          "n": 5,
-          "brier": 0.2569,
-          "log_loss": 0.7071
+          "n": 7,
+          "brier": 0.2665,
+          "log_loss": 0.7264
         }
       },
       "jogos": [
@@ -223,6 +223,80 @@
               "opcao": "YES",
               "confianca": "LOW",
               "probabilidade": 0.592,
+              "resultado": "ACERTO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-30T20:15:00Z",
+          "casa": "Estoril Praia",
+          "visitante": "Alverca",
+          "competicao": "Primeira Liga",
+          "placar": "1-1",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.441,
+              "resultado": "ERRO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "UNDER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.556,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.69,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.529,
+              "resultado": "ERRO"
+            }
+          ]
+        },
+        {
+          "data_jogo": "2026-12-30T20:15:00Z",
+          "casa": "Ipswich Town",
+          "visitante": "Chelsea",
+          "competicao": "Premier League",
+          "placar": "0-4",
+          "palpites": [
+            {
+              "tipo": "WINNER",
+              "opcao": "2",
+              "confianca": "MEDIUM",
+              "probabilidade": 0.459,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_2.5",
+              "confianca": "LOW",
+              "probabilidade": 0.541,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "OVER_UNDER",
+              "opcao": "OVER_1.5",
+              "confianca": "HIGH",
+              "probabilidade": 0.711,
+              "resultado": "ACERTO"
+            },
+            {
+              "tipo": "BTTS",
+              "opcao": "NO",
+              "confianca": "LOW",
+              "probabilidade": 0.512,
               "resultado": "ACERTO"
             }
           ]
