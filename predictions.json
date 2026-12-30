@@ -1,4326 +1,11 @@
 {
-  "generated_at": "2026-12-29T23:53:22-03:00",
-  "analysis_date": "2026-12-29",
-  "total_jogos": 25,
+  "generated_at": "2026-12-30T00:02:52-03:00",
+  "analysis_date": "2026-12-30",
+  "total_jogos": 8,
   "odds_debug_visual": false,
   "odds_only_value_games": true,
   "odds_min_ev": 0.03,
   "jogos": [
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T18:00:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 1
-      },
-      "times": {
-        "casa": "Wrexham",
-        "visitante": "Blackburn",
-        "escudo_casa": "https://crests.football-data.org/404.png",
-        "escudo_visitante": "https://crests.football-data.org/59.png"
-      },
-      "probabilidades": {
-        "casa": 0.6190610636783307,
-        "empate": 0.24078869415609877,
-        "visitante": 0.14015024216557062
-      },
-      "favorito": {
-        "nome": "Wrexham",
-        "prob": 0.6190610636783307,
-        "vantagem": 0.3782723695222319
-      },
-      "gols_esperados": {
-        "casa": 1.91804441657754,
-        "visitante": 0.8186646227515799,
-        "total": 2.73670903932912
-      },
-      "mercados": {
-        "under_25": 0.4850851546796635,
-        "over_25": 0.5149148453203365,
-        "btts_yes": 0.4900343251595976,
-        "btts_no": 0.5099656748404024
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.7454545454545454,
-          "ataque": 0.64,
-          "defesa": 0.84,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.748909090909091
-        },
-        "visitante": {
-          "forma_recente": 0.2909090909090909,
-          "ataque": 0.6,
-          "defesa": 0.19999999999999996,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.4318181818181818
-        }
-      },
-      "leitura_rapida": "Wrexham favorito (62%, risco forte). Mercado de gols equilibrado (xG total ≈2.7).",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.9,
-          "prob_sofre": 0.6,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 3,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.8,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 5,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Wrexham jogou recentemente — possível desgaste físico.",
-        "Blackburn jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "Wrexham favorito (61.9%), margem 37.8 p.p., xG 1.9 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "e071b095b2c65b9f2657cef50f475b7b",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Stoke",
-            "visitante": "Wrexham",
-            "placar": "1 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Wrexham",
-            "visitante": "QPR",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "11/12 20:00",
-            "mandante": "Bolton",
-            "visitante": "Wrexham",
-            "placar": "1 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Wrexham",
-            "visitante": "Charlton",
-            "placar": "2 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Norwich",
-            "visitante": "Wrexham",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Blackburn",
-            "visitante": "Birmingham",
-            "placar": "0 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Southampton",
-            "visitante": "Blackburn",
-            "placar": "3 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Blackburn",
-            "visitante": "Derby County",
-            "placar": "0 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Blackburn",
-            "visitante": "Norwich",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Bolton",
-            "visitante": "Blackburn",
-            "placar": "3 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.6190610636783307,
-          "confianca": "HIGH",
-          "justificativa": "Wrexham projeta ≈1.9 gol(s) vs ≈0.8 do adversário. Prob vitória: 61.9% (margem: 37.8 p.p.)",
-          "edge": 0.3783,
-          "odd_decimal": 1.86,
-          "ev": 0.1519,
-          "ev_bruto": 0.1515,
-          "prob_mercado_justa": 0.5374,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5149148453203365,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 51.5% de probabilidade",
-          "edge": 0.0149,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8514,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7. | Forma: 90% casa marca, 80% visit marca",
-          "edge": 0.3514,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.418,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.9 (casa) x 0.8 (fora). Ambas marcam - Nao: 41.8% | Forma 2j/0j consecutivos com gol",
-          "edge": -0.082,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Primeira Liga",
-      "data": "2026-12-29T18:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 2,
-        "visitante": 2
-      },
-      "times": {
-        "casa": "Casa Pia",
-        "visitante": "Famalicão",
-        "escudo_casa": "https://crests.football-data.org/6618.png",
-        "escudo_visitante": "https://crests.football-data.org/5531.png"
-      },
-      "probabilidades": {
-        "casa": 0.20358885168635507,
-        "empate": 0.25075650129741867,
-        "visitante": 0.5456546470162262
-      },
-      "favorito": {
-        "nome": "Famalicão",
-        "prob": 0.5456546470162262,
-        "vantagem": 0.29489814571880757
-      },
-      "gols_esperados": {
-        "casa": 1.0942143733351546,
-        "visitante": 1.8907218582933352,
-        "total": 2.98493623162849
-      },
-      "mercados": {
-        "under_25": 0.42691008358876603,
-        "over_25": 0.573089916411234,
-        "btts_yes": 0.5782988402637729,
-        "btts_no": 0.4217011597362271
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.390909090909091,
-          "ataque": 0.16,
-          "defesa": 0.28,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.3928181818181819
-        },
-        "visitante": {
-          "forma_recente": 0.45454545454545453,
-          "ataque": 0.8,
-          "defesa": 0.28,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5550909090909092
-        }
-      },
-      "leitura_rapida": "Famalicão favorito (55%, risco moderado). Jogo mais aberto (xG total ≈3.0). Over 2.5 com 57%.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.7,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 1,
-          "sequencia_sofre": 6,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.7,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 4,
-          "jogos": 10
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "2",
-        "confianca_ia": "alta",
-        "nota": "Famalicão favorito (54.6%), margem 29.5 p.p., xG 1.9 e tendência de jogo aberto (Over 2.5 57%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Primeira Liga",
-        "sport_key": "soccer_portugal_primeira_liga",
-        "odds_match_id": "56324234c01b12331f7df6a9a8afcca7",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "19/12 20:30",
-            "mandante": "Arouca",
-            "visitante": "Casa Pia",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "13/12 15:30",
-            "mandante": "Casa Pia",
-            "visitante": "CD Nacional",
-            "placar": "0 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "06/12 15:30",
-            "mandante": "Rio Ave",
-            "visitante": "Casa Pia",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "30/11 20:15",
-            "mandante": "Casa Pia",
-            "visitante": "Braga",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "07/11 18:00",
-            "mandante": "Alverca",
-            "visitante": "Casa Pia",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "21/12 20:45",
-            "mandante": "Famalicão",
-            "visitante": "Porto",
-            "placar": "3 x 4",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "13/12 15:30",
-            "mandante": "Moreirense",
-            "visitante": "Famalicão",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "06/12 20:30",
-            "mandante": "Famalicão",
-            "visitante": "Acad. Viseu",
-            "placar": "3 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "30/11 20:15",
-            "mandante": "SL Benfica",
-            "visitante": "Famalicão",
-            "placar": "4 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "06/11 20:45",
-            "mandante": "Famalicão",
-            "visitante": "Arouca",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "2",
-          "probabilidade": 0.5456546470162262,
-          "confianca": "MEDIUM",
-          "justificativa": "Famalicão projeta ≈1.9 gol(s) vs ≈1.1 do adversário. Prob vitória: 54.6% (margem: 29.5 p.p.)",
-          "edge": 0.2949,
-          "odd_decimal": 2.66,
-          "ev": 0.4596,
-          "ev_bruto": 0.4514,
-          "prob_mercado_justa": 0.3738,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.573089916411234,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈3.0. OVER 2.5: 57.3% de probabilidade",
-          "edge": 0.0731,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8056,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈3.0. | Forma: 70% casa marca, 80% visit marca",
-          "edge": 0.3056,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.429,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.1 (casa) x 1.9 (fora). Ambas marcam - Nao: 42.9% | Forma 1j/3j consecutivos com gol",
-          "edge": -0.071,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-29T19:30:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 1,
-        "visitante": 1
-      },
-      "times": {
-        "casa": "Tottenham",
-        "visitante": "Brighton Hove",
-        "escudo_casa": "https://crests.football-data.org/73.png",
-        "escudo_visitante": "https://crests.football-data.org/397.png"
-      },
-      "probabilidades": {
-        "casa": 0.40905323772777213,
-        "empate": 0.3573222639761238,
-        "visitante": 0.23362449829610402
-      },
-      "favorito": {
-        "nome": "Tottenham",
-        "prob": 0.40905323772777213,
-        "vantagem": 0.05173097375164831
-      },
-      "gols_esperados": {
-        "casa": 1.0562288171122995,
-        "visitante": 0.7342189197860961,
-        "total": 1.7904477368983955
-      },
-      "mercados": {
-        "under_25": 0.7331895315757762,
-        "over_25": 0.2668104684242239,
-        "btts_yes": 0.35606229018417124,
-        "btts_no": 0.6439377098158288
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5181818181818183,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.84,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.6493636363636365
-        },
-        "visitante": {
-          "forma_recente": 0.7000000000000001,
-          "ataque": 0.33333333333333337,
-          "defesa": 0.7333333333333334,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.6150000000000001
-        }
-      },
-      "leitura_rapida": "Tottenham favorito (41%, risco alto). Jogo fechado esperado (xG total ≈1.8). Under 2.5 com 73%. | Forma recente: Brighton Hove em alta.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "em alta"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 0,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.4,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 0,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Tottenham jogou recentemente — possível desgaste físico.",
-        "Brighton Hove jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Tottenham favorito (40.9%), margem 5.2 p.p., xG 1.1 e tendência de menos gols (Under 2.5 73%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (5.2 p.p. < 10.0 p.p.)",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Tottenham",
-            "visitante": "Bournemouth",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 17:30",
-            "mandante": "Liverpool",
-            "visitante": "Tottenham",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "14/12 20:00",
-            "mandante": "Hull City",
-            "visitante": "Tottenham",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "06/12 16:30",
-            "mandante": "Tottenham",
-            "visitante": "Arsenal",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "03/12 20:00",
-            "mandante": "Tottenham",
-            "visitante": "Fulham",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Fulham",
-            "visitante": "Brighton Hove",
-            "placar": "0 x 4",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "20/12 14:00",
-            "mandante": "Brighton Hove",
-            "visitante": "Ipswich Town",
-            "placar": "4 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "13/12 14:00",
-            "mandante": "Brighton Hove",
-            "visitante": "Everton",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 17:30",
-            "mandante": "Nottingham",
-            "visitante": "Brighton Hove",
-            "placar": "0 x 0",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "02/12 20:15",
-            "mandante": "Bournemouth",
-            "visitante": "Brighton Hove",
-            "placar": "0 x 0",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.40905323772777213,
-          "confianca": "LOW",
-          "justificativa": "Tottenham projeta ≈1.1 gol(s) vs ≈0.7 do adversário. Prob vitória: 40.9% (margem: 5.2 p.p.)",
-          "edge": 0.0517,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.5511322733075439,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈1.8. OVER 1.5: 55.1% de probabilidade",
-          "edge": 0.0511,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.5665,
-          "confianca": "LOW",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈1.8. | Forma: 80% casa marca, 50% visit marca",
-          "edge": 0.0665,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.6264,
-          "confianca": "MEDIUM",
-          "justificativa": "xG: 1.1 (casa) x 0.7 (fora). Ambas marcam - Nao: 62.6% | Forma 2j/3j consecutivos com gol",
-          "edge": 0.1264,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "EMPATE",
-          "opcao": "X",
-          "probabilidade": 0.3573222639761238,
-          "confianca": "MEDIUM",
-          "justificativa": "Ambas defesas solidas (84% / 73% de aproveitamento defensivo). Empate com 35.7% de probabilidade",
-          "edge": 0.0,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-29T19:30:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 5
-      },
-      "times": {
-        "casa": "Hull City",
-        "visitante": "Leeds United",
-        "escudo_casa": "https://crests.football-data.org/322.png",
-        "escudo_visitante": "https://crests.football-data.org/341.png"
-      },
-      "probabilidades": {
-        "casa": 0.39062653172778855,
-        "empate": 0.2797806272699936,
-        "visitante": 0.3295928410022179
-      },
-      "favorito": {
-        "nome": "Hull City",
-        "prob": 0.39062653172778855,
-        "vantagem": 0.06103369072557063
-      },
-      "gols_esperados": {
-        "casa": 1.4960000000000002,
-        "visitante": 1.36,
-        "total": 2.8560000000000003
-      },
-      "mercados": {
-        "under_25": 0.45632855405137374,
-        "over_25": 0.5436714459486263,
-        "btts_yes": 0.5919796290669038,
-        "btts_no": 0.4080203709330962
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.555
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Hull City favorito (39%, risco alto). Mercado de gols equilibrado (xG total ≈2.9).",
-      "tendencia": {
-        "casa": "indefinida",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Hull City favorito (39.1%), margem 6.1 p.p., xG 1.5 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (6.1 p.p. < 10.0 p.p.)",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.39062653172778855,
-          "confianca": "LOW",
-          "justificativa": "Hull City projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 39.1% (margem: 6.1 p.p.)",
-          "edge": 0.061,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5436714459486263,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 54.4% de probabilidade",
-          "edge": 0.0437,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7934,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9.",
-          "edge": 0.2934,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.592,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.5 (casa) x 1.4 (fora). Ambas marcam - Sim: 59.2%",
-          "edge": 0.092,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 1,
-        "visitante": 0
-      },
-      "times": {
-        "casa": "Burnley",
-        "visitante": "Lincoln City",
-        "escudo_casa": "https://crests.football-data.org/328.png",
-        "escudo_visitante": "https://crests.football-data.org/1126.png"
-      },
-      "probabilidades": {
-        "casa": 0.3840353331873635,
-        "empate": 0.290825912129716,
-        "visitante": 0.3251387546829206
-      },
-      "favorito": {
-        "nome": "Burnley",
-        "prob": 0.3840353331873635,
-        "vantagem": 0.05889657850444291
-      },
-      "gols_esperados": {
-        "casa": 1.4025,
-        "visitante": 1.275,
-        "total": 2.6775
-      },
-      "mercados": {
-        "under_25": 0.4992340762588603,
-        "over_25": 0.5007659237411397,
-        "btts_yes": 0.559272608361731,
-        "btts_no": 0.440727391638269
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.555
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Burnley favorito (38%, risco alto). Mercado de gols equilibrado (xG total ≈2.7).",
-      "tendencia": {
-        "casa": "indefinida",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Burnley favorito (38.4%), margem 5.9 p.p., xG 1.4 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (5.9 p.p. < 10.0 p.p.)",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.3840353331873635,
-          "confianca": "LOW",
-          "justificativa": "Burnley projeta ≈1.4 gol(s) vs ≈1.3 do adversário. Prob vitória: 38.4% (margem: 5.9 p.p.)",
-          "edge": 0.0589,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5007659237411397,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 50.1% de probabilidade",
-          "edge": 0.0008,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7632,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7.",
-          "edge": 0.2632,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.5593,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.4 (casa) x 1.3 (fora). Ambas marcam - Sim: 55.9%",
-          "edge": 0.0593,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 2,
-        "visitante": 2
-      },
-      "times": {
-        "casa": "Swansea",
-        "visitante": "QPR",
-        "escudo_casa": "https://crests.football-data.org/72.png",
-        "escudo_visitante": "https://crests.football-data.org/69.png"
-      },
-      "probabilidades": {
-        "casa": 0.44331799831206503,
-        "empate": 0.3086951555045167,
-        "visitante": 0.24798684618341824
-      },
-      "favorito": {
-        "nome": "Swansea",
-        "prob": 0.44331799831206503,
-        "vantagem": 0.13462284280754833
-      },
-      "gols_esperados": {
-        "casa": 1.3581916758823531,
-        "visitante": 0.958561394117647,
-        "total": 2.31675307
-      },
-      "mercados": {
-        "under_25": 0.5916568832759079,
-        "over_25": 0.4083431167240921,
-        "btts_yes": 0.47469615370668916,
-        "btts_no": 0.5253038462933108
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.4727272727272727,
-          "ataque": 0.7,
-          "defesa": 0.5,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.6004545454545455
-        },
-        "visitante": {
-          "forma_recente": 0.41818181818181815,
-          "ataque": 0.3,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.4813636363636363
-        }
-      },
-      "leitura_rapida": "Swansea favorito (44%, risco alto). Jogo fechado esperado (xG total ≈2.3). Under 2.5 com 59%. | Forma recente: QPR em alta.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "em alta"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 1.0,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 10,
-          "sequencia_sofre": 5,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 7,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Swansea jogou recentemente — possível desgaste físico.",
-        "QPR jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "media",
-        "nota": "Swansea favorito (44.3%), margem 13.5 p.p., xG 1.4 e tendência de menos gols (Under 2.5 59%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "no_event_match",
-        "reason": "não encontrou evento equivalente na consulta por liga",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Wolverhampton",
-            "visitante": "Swansea",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Swansea",
-            "visitante": "Preston NE",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Charlton",
-            "visitante": "Swansea",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Swansea",
-            "visitante": "Bolton",
-            "placar": "1 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Bristol City",
-            "visitante": "Swansea",
-            "placar": "2 x 4",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "QPR",
-            "visitante": "Bristol City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Wrexham",
-            "visitante": "QPR",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "12/12 12:30",
-            "mandante": "QPR",
-            "visitante": "Watford",
-            "placar": "3 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "QPR",
-            "visitante": "Wolverhampton",
-            "placar": "0 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Stoke",
-            "visitante": "QPR",
-            "placar": "1 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.44331799831206503,
-          "confianca": "MEDIUM",
-          "justificativa": "Swansea projeta ≈1.4 gol(s) vs ≈1.0 do adversário. Prob vitória: 44.3% (margem: 13.5 p.p.)",
-          "edge": 0.1346,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.5916568832759079,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.3. UNDER 2.5: 59.2% de probabilidade",
-          "edge": 0.0917,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8035,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.3. | Forma: 100% casa marca, 80% visit marca",
-          "edge": 0.3035,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.3952,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.4 (casa) x 1.0 (fora). Ambas marcam - Nao: 39.5% | Forma 10j/3j consecutivos com gol",
-          "edge": -0.1048,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 6
-      },
-      "times": {
-        "casa": "West Brom",
-        "visitante": "Preston NE",
-        "escudo_casa": "https://crests.football-data.org/74.png",
-        "escudo_visitante": "https://crests.football-data.org/1081.png"
-      },
-      "probabilidades": {
-        "casa": 0.43118266500272956,
-        "empate": 0.31991407497357915,
-        "visitante": 0.2489032600236913
-      },
-      "favorito": {
-        "nome": "West Brom",
-        "prob": 0.43118266500272956,
-        "vantagem": 0.1112685900291504
-      },
-      "gols_esperados": {
-        "casa": 1.2754100566844921,
-        "visitante": 0.9118766796305297,
-        "total": 2.1872867363150217
-      },
-      "mercados": {
-        "under_25": 0.6261632736668152,
-        "over_25": 0.37383672633318477,
-        "btts_yes": 0.4480918913647763,
-        "btts_no": 0.5519081086352238
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.6636363636363636,
-          "ataque": 0.64,
-          "defesa": 0.84,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.7202727272727273
-        },
-        "visitante": {
-          "forma_recente": 0.4090909090909091,
-          "ataque": 0.7,
-          "defesa": 0.7,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5981818181818181
-        }
-      },
-      "leitura_rapida": "West Brom favorito (43%, risco alto). Jogo fechado esperado (xG total ≈2.2). Under 2.5 com 63%.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.9,
-          "prob_sofre": 0.8,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 6,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "West Brom jogou recentemente — possível desgaste físico.",
-        "Preston NE jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "media",
-        "nota": "West Brom favorito (43.1%), margem 11.1 p.p., xG 1.3 e tendência de menos gols (Under 2.5 63%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "9ff1eae910f9d622906b6d019f1a6569",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Lincoln City",
-            "visitante": "West Brom",
-            "placar": "0 x 0",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "18/12 20:00",
-            "mandante": "West Brom",
-            "visitante": "Sheffield Utd",
-            "placar": "2 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 12:30",
-            "mandante": "Stoke",
-            "visitante": "West Brom",
-            "placar": "1 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "West Brom",
-            "visitante": "Cardiff",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Portsmouth",
-            "visitante": "West Brom",
-            "placar": "0 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Preston NE",
-            "visitante": "Derby County",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Swansea",
-            "visitante": "Preston NE",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 12:30",
-            "mandante": "Preston NE",
-            "visitante": "Middlesbrough",
-            "placar": "1 x 3",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "09/12 19:45",
-            "mandante": "Preston NE",
-            "visitante": "Portsmouth",
-            "placar": "0 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "06/12 12:00",
-            "mandante": "Burnley",
-            "visitante": "Preston NE",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.43118266500272956,
-          "confianca": "LOW",
-          "justificativa": "West Brom projeta ≈1.3 gol(s) vs ≈0.9 do adversário. Prob vitória: 43.1% (margem: 11.1 p.p.)",
-          "edge": 0.1113,
-          "odd_decimal": 1.45,
-          "ev": -0.3702,
-          "ev_bruto": -0.3748,
-          "prob_mercado_justa": 0.6846,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.6261632736668152,
-          "confianca": "MEDIUM",
-          "justificativa": "Gols esperados no jogo: ≈2.2. UNDER 2.5: 62.6% de probabilidade",
-          "edge": 0.1262,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7544,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.2. | Forma: 80% casa marca, 90% visit marca",
-          "edge": 0.2544,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.4431,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.3 (casa) x 0.9 (fora). Ambas marcam - Nao: 44.3% | Forma 0j/3j consecutivos com gol",
-          "edge": -0.0569,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "EMPATE",
-          "opcao": "X",
-          "probabilidade": 0.31991407497357915,
-          "confianca": "LOW",
-          "justificativa": "Ambas defesas solidas (84% / 70% de aproveitamento defensivo). Empate com 32.0% de probabilidade",
-          "edge": 0.0,
-          "odd_decimal": 4.9,
-          "ev": 0.5791,
-          "ev_bruto": 0.5676,
-          "prob_mercado_justa": 0.2026,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 3
-      },
-      "times": {
-        "casa": "Bristol City",
-        "visitante": "Stoke",
-        "escudo_casa": "https://crests.football-data.org/387.png",
-        "escudo_visitante": "https://crests.football-data.org/70.png"
-      },
-      "probabilidades": {
-        "casa": 0.19315067801957392,
-        "empate": 0.23162770979096983,
-        "visitante": 0.5752216121894562
-      },
-      "favorito": {
-        "nome": "Stoke",
-        "prob": 0.5752216121894562,
-        "vantagem": 0.3435939023984864
-      },
-      "gols_esperados": {
-        "casa": 1.1659685187165778,
-        "visitante": 2.099996665046183,
-        "total": 3.265965183762761
-      },
-      "mercados": {
-        "under_25": 0.3668636719956886,
-        "over_25": 0.6331363280043114,
-        "btts_yes": 0.6161139564047691,
-        "btts_no": 0.38388604359523093
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.12727272727272726,
-          "ataque": 0.4,
-          "defesa": 0.0,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.3045454545454545
-        },
-        "visitante": {
-          "forma_recente": 0.5181818181818182,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.36,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5333636363636364
-        }
-      },
-      "leitura_rapida": "Stoke favorito (58%, risco moderado). Jogo mais aberto (xG total ≈3.3). Over 2.5 com 63%.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 1.0,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 10,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.7,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 2,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Bristol City jogou recentemente — possível desgaste físico.",
-        "Stoke jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "2",
-        "confianca_ia": "alta",
-        "nota": "Stoke favorito (57.5%), margem 34.4 p.p., xG 2.1 e tendência de jogo aberto (Over 2.5 63%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "d81204c5ccbb5c398f828485430bd212",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "QPR",
-            "visitante": "Bristol City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Bristol City",
-            "visitante": "Cardiff",
-            "placar": "1 x 4",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "West Ham",
-            "visitante": "Bristol City",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "09/12 19:45",
-            "mandante": "Derby County",
-            "visitante": "Bristol City",
-            "placar": "3 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Bristol City",
-            "visitante": "Swansea",
-            "placar": "2 x 4",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Stoke",
-            "visitante": "Wrexham",
-            "placar": "1 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Burnley",
-            "visitante": "Stoke",
-            "placar": "3 x 3",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 12:30",
-            "mandante": "Stoke",
-            "visitante": "West Brom",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "09/12 19:45",
-            "mandante": "Lincoln City",
-            "visitante": "Stoke",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Stoke",
-            "visitante": "QPR",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "2",
-          "probabilidade": 0.5752216121894562,
-          "confianca": "MEDIUM",
-          "justificativa": "Stoke projeta ≈2.1 gol(s) vs ≈1.2 do adversário. Prob vitória: 57.5% (margem: 34.4 p.p.)",
-          "edge": 0.3436,
-          "odd_decimal": 2.4,
-          "ev": 0.3875,
-          "ev_bruto": 0.3805,
-          "prob_mercado_justa": 0.4146,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_3.5",
-          "probabilidade": 0.5887608282753839,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈3.3. UNDER 3.5: 58.9% de probabilidade",
-          "edge": 0.0888,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7735,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈3.3. | Forma: 50% casa marca, 80% visit marca",
-          "edge": 0.2735,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.4703,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.2 (casa) x 2.1 (fora). Ambas marcam - Nao: 47.0% | Forma 2j/3j consecutivos com gol",
-          "edge": -0.0297,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 4,
-        "visitante": 2
-      },
-      "times": {
-        "casa": "Millwall",
-        "visitante": "Portsmouth",
-        "escudo_casa": "https://crests.football-data.org/384.png",
-        "escudo_visitante": "https://crests.football-data.org/325.png"
-      },
-      "probabilidades": {
-        "casa": 0.3017590082652947,
-        "empate": 0.3122818414859094,
-        "visitante": 0.3859591502487959
-      },
-      "favorito": {
-        "nome": "Portsmouth",
-        "prob": 0.3859591502487959,
-        "vantagem": 0.07367730876288653
-      },
-      "gols_esperados": {
-        "casa": 1.09246635,
-        "visitante": 1.265,
-        "total": 2.35746635
-      },
-      "mercados": {
-        "under_25": 0.5809018016675678,
-        "over_25": 0.41909819833243217,
-        "btts_yes": 0.4940249946577942,
-        "btts_no": 0.5059750053422059
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5090909090909091,
-          "ataque": 0.3,
-          "defesa": 0.5,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.5131818181818182
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Portsmouth favorito (39%, risco alto). Jogo fechado esperado (xG total ≈2.4). Under 2.5 com 58%.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.6,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 5,
-          "sequencia_sofre": 0,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [
-        "Millwall jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "2",
-        "confianca_ia": "baixa",
-        "nota": "Portsmouth favorito (38.6%), margem 7.4 p.p., xG 1.3 e tendência de menos gols (Under 2.5 58%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (7.4 p.p. < 10.0 p.p.)",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Cardiff",
-            "visitante": "Millwall",
-            "placar": "0 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Millwall",
-            "visitante": "Charlton",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Wolverhampton",
-            "visitante": "Millwall",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Millwall",
-            "visitante": "Sheffield Utd",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Watford",
-            "visitante": "Millwall",
-            "placar": "1 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "2",
-          "probabilidade": 0.3859591502487959,
-          "confianca": "LOW",
-          "justificativa": "Portsmouth projeta ≈1.3 gol(s) vs ≈1.1 do adversário. Prob vitória: 38.6% (margem: 7.4 p.p.)",
-          "edge": 0.0737,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.5809018016675678,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.4. UNDER 2.5: 58.1% de probabilidade",
-          "edge": 0.0809,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.6992,
-          "confianca": "MEDIUM",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.4.",
-          "edge": 0.1992,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.506,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.1 (casa) x 1.3 (fora). Ambas marcam - Nao: 50.6%",
-          "edge": 0.006,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 0
-      },
-      "times": {
-        "casa": "Watford",
-        "visitante": "Wolverhampton",
-        "escudo_casa": "https://crests.football-data.org/346.png",
-        "escudo_visitante": "https://crests.football-data.org/76.png"
-      },
-      "probabilidades": {
-        "casa": 0.3840353331873635,
-        "empate": 0.290825912129716,
-        "visitante": 0.3251387546829206
-      },
-      "favorito": {
-        "nome": "Watford",
-        "prob": 0.3840353331873635,
-        "vantagem": 0.05889657850444291
-      },
-      "gols_esperados": {
-        "casa": 1.4025,
-        "visitante": 1.275,
-        "total": 2.6775
-      },
-      "mercados": {
-        "under_25": 0.4992340762588603,
-        "over_25": 0.5007659237411397,
-        "btts_yes": 0.559272608361731,
-        "btts_no": 0.440727391638269
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.555
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Watford favorito (38%, risco alto). Mercado de gols equilibrado (xG total ≈2.7).",
-      "tendencia": {
-        "casa": "indefinida",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Watford favorito (38.4%), margem 5.9 p.p., xG 1.4 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (5.9 p.p. < 10.0 p.p.)",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.3840353331873635,
-          "confianca": "LOW",
-          "justificativa": "Watford projeta ≈1.4 gol(s) vs ≈1.3 do adversário. Prob vitória: 38.4% (margem: 5.9 p.p.)",
-          "edge": 0.0589,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5007659237411397,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 50.1% de probabilidade",
-          "edge": 0.0008,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7632,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7.",
-          "edge": 0.2632,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.5593,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.4 (casa) x 1.3 (fora). Ambas marcam - Sim: 55.9%",
-          "edge": 0.0593,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 3,
-        "visitante": 2
-      },
-      "times": {
-        "casa": "Middlesbrough",
-        "visitante": "Bolton",
-        "escudo_casa": "https://crests.football-data.org/343.png",
-        "escudo_visitante": "https://crests.football-data.org/60.png"
-      },
-      "probabilidades": {
-        "casa": 0.4588628331212061,
-        "empate": 0.26392760022482015,
-        "visitante": 0.27720956665397367
-      },
-      "favorito": {
-        "nome": "Middlesbrough",
-        "prob": 0.4588628331212061,
-        "vantagem": 0.18165326646723245
-      },
-      "gols_esperados": {
-        "casa": 1.729024088235294,
-        "visitante": 1.310150907696412,
-        "total": 3.039174995931706
-      },
-      "mercados": {
-        "under_25": 0.414678407337547,
-        "over_25": 0.585321592662453,
-        "btts_yes": 0.6146717835676121,
-        "btts_no": 0.3853282164323879
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.6363636363636364,
-          "ataque": 0.6,
-          "defesa": 0.8,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.6927272727272727
-        },
-        "visitante": {
-          "forma_recente": 0.7346938775510203,
-          "ataque": 1.0,
-          "defesa": 0.19999999999999996,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.6871428571428572
-        }
-      },
-      "leitura_rapida": "Middlesbrough favorito (46%, risco moderado). Jogo mais aberto (xG total ≈3.0). Over 2.5 com 59%.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.6,
-          "prob_sofre": 0.6,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 1,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 1.0,
-          "prob_sofre": 0.857,
-          "sequencia_marca": 7,
-          "sequencia_sofre": 2,
-          "jogos": 7
-        }
-      },
-      "alertas": [
-        "Middlesbrough jogou recentemente — possível desgaste físico.",
-        "Bolton jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "Middlesbrough favorito (45.9%), margem 18.2 p.p., xG 1.7 e tendência de jogo aberto (Over 2.5 59%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "1464e5b2d666925ef7cf20fdc9540e0e",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 12:30",
-            "mandante": "Sheffield Utd",
-            "visitante": "Middlesbrough",
-            "placar": "1 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Middlesbrough",
-            "visitante": "Portsmouth",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 12:30",
-            "mandante": "Preston NE",
-            "visitante": "Middlesbrough",
-            "placar": "1 x 3",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 20:00",
-            "mandante": "West Ham",
-            "visitante": "Middlesbrough",
-            "placar": "0 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Middlesbrough",
-            "visitante": "Derby County",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 12:30",
-            "mandante": "Bolton",
-            "visitante": "Burnley",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Watford",
-            "visitante": "Bolton",
-            "placar": "3 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "11/12 20:00",
-            "mandante": "Bolton",
-            "visitante": "Wrexham",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Swansea",
-            "visitante": "Bolton",
-            "placar": "1 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Bolton",
-            "visitante": "Blackburn",
-            "placar": "3 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.4588628331212061,
-          "confianca": "MEDIUM",
-          "justificativa": "Middlesbrough projeta ≈1.7 gol(s) vs ≈1.3 do adversário. Prob vitória: 45.9% (margem: 18.2 p.p.)",
-          "edge": 0.1817,
-          "odd_decimal": 1.41,
-          "ev": -0.3486,
-          "ev_bruto": -0.353,
-          "prob_mercado_justa": 0.7044,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.585321592662453,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈3.0. OVER 2.5: 58.5% de probabilidade",
-          "edge": 0.0853,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8155,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈3.0. | Forma: 60% casa marca, 100% visit marca",
-          "edge": 0.3155,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.6088,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.7 (casa) x 1.3 (fora). Ambas marcam - Sim: 60.9% | Forma 0j/7j consecutivos com gol",
-          "edge": 0.1088,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 1,
-        "visitante": 0
-      },
-      "times": {
-        "casa": "Norwich",
-        "visitante": "Charlton",
-        "escudo_casa": "https://crests.football-data.org/68.png",
-        "escudo_visitante": "https://crests.football-data.org/348.png"
-      },
-      "probabilidades": {
-        "casa": 0.5573877406605002,
-        "empate": 0.2716509200408759,
-        "visitante": 0.17096133929862387
-      },
-      "favorito": {
-        "nome": "Norwich",
-        "prob": 0.5573877406605002,
-        "vantagem": 0.28573682061962435
-      },
-      "gols_esperados": {
-        "casa": 1.6701232676470585,
-        "visitante": 0.833441498395722,
-        "total": 2.5035647660427807
-      },
-      "mercados": {
-        "under_25": 0.5430880622670703,
-        "over_25": 0.4569119377329297,
-        "btts_yes": 0.47378596768136594,
-        "btts_no": 0.5262140323186341
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.6363636363636364,
-          "ataque": 0.7,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.6777272727272727
-        },
-        "visitante": {
-          "forma_recente": 0.5545454545454546,
-          "ataque": 0.2,
-          "defesa": 0.4,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.4640909090909091
-        }
-      },
-      "leitura_rapida": "Norwich favorito (56%, risco moderado). Mercado de gols equilibrado (xG total ≈2.5).",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 1.0,
-          "prob_sofre": 0.8,
-          "sequencia_marca": 10,
-          "sequencia_sofre": 8,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.7,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 6,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Norwich jogou recentemente — possível desgaste físico.",
-        "Charlton jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "Norwich favorito (55.7%), margem 28.6 p.p., xG 1.7 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "329f6584171248cf65e86ad42b7934fb",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "West Ham",
-            "visitante": "Norwich",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Norwich",
-            "visitante": "Wolverhampton",
-            "placar": "3 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "13/12 14:00",
-            "mandante": "Lincoln City",
-            "visitante": "Norwich",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Blackburn",
-            "visitante": "Norwich",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Norwich",
-            "visitante": "Wrexham",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Charlton",
-            "visitante": "Southampton",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Millwall",
-            "visitante": "Charlton",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Charlton",
-            "visitante": "Swansea",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Wrexham",
-            "visitante": "Charlton",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Charlton",
-            "visitante": "Birmingham",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.5573877406605002,
-          "confianca": "MEDIUM",
-          "justificativa": "Norwich projeta ≈1.7 gol(s) vs ≈0.8 do adversário. Prob vitória: 55.7% (margem: 28.6 p.p.)",
-          "edge": 0.2857,
-          "odd_decimal": 1.57,
-          "ev": -0.1203,
-          "ev_bruto": -0.1249,
-          "prob_mercado_justa": 0.6336,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.5430880622670703,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.5. UNDER 2.5: 54.3% de probabilidade",
-          "edge": 0.0431,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8073,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.5. | Forma: 100% casa marca, 70% visit marca",
-          "edge": 0.3073,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.4357,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.7 (casa) x 0.8 (fora). Ambas marcam - Nao: 43.6% | Forma 10j/3j consecutivos com gol",
-          "edge": -0.0643,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 2,
-        "visitante": 2
-      },
-      "times": {
-        "casa": "Derby County",
-        "visitante": "Sheffield Utd",
-        "escudo_casa": "https://crests.football-data.org/342.png",
-        "escudo_visitante": "https://crests.football-data.org/356.png"
-      },
-      "probabilidades": {
-        "casa": 0.5136066782412058,
-        "empate": 0.27832448515753666,
-        "visitante": 0.20806883660125763
-      },
-      "favorito": {
-        "nome": "Derby County",
-        "prob": 0.5136066782412058,
-        "vantagem": 0.2352821930836691
-      },
-      "gols_esperados": {
-        "casa": 1.6250015786314524,
-        "visitante": 0.9616754426619132,
-        "total": 2.5866770212933656
-      },
-      "mercados": {
-        "under_25": 0.5219339720017488,
-        "over_25": 0.4780660279982512,
-        "btts_yes": 0.511364881401837,
-        "btts_no": 0.488635118598163
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.6122448979591836,
-          "ataque": 0.5333333333333333,
-          "defesa": 0.8666666666666667,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.680952380952381
-        },
-        "visitante": {
-          "forma_recente": 0.6,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.28,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.546
-        }
-      },
-      "leitura_rapida": "Derby County favorito (51%, risco moderado). Mercado de gols equilibrado (xG total ≈2.6).",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.714,
-          "prob_sofre": 0.571,
-          "sequencia_marca": 5,
-          "sequencia_sofre": 2,
-          "jogos": 7
-        },
-        "visitante": {
-          "prob_marca": 0.9,
-          "prob_sofre": 0.7,
-          "sequencia_marca": 1,
-          "sequencia_sofre": 0,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Derby County jogou recentemente — possível desgaste físico.",
-        "Sheffield Utd jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "Derby County favorito (51.4%), margem 23.5 p.p., xG 1.6 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "052cf565c951029b5c3a3fb75ba31b62",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Preston NE",
-            "visitante": "Derby County",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Derby County",
-            "visitante": "Lincoln City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Blackburn",
-            "visitante": "Derby County",
-            "placar": "0 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "09/12 19:45",
-            "mandante": "Derby County",
-            "visitante": "Bristol City",
-            "placar": "3 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 12:30",
-            "mandante": "Middlesbrough",
-            "visitante": "Derby County",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 12:30",
-            "mandante": "Sheffield Utd",
-            "visitante": "Middlesbrough",
-            "placar": "1 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "18/12 20:00",
-            "mandante": "West Brom",
-            "visitante": "Sheffield Utd",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Sheffield Utd",
-            "visitante": "Burnley",
-            "placar": "3 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 19:45",
-            "mandante": "Millwall",
-            "visitante": "Sheffield Utd",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "04/12 20:00",
-            "mandante": "Sheffield Utd",
-            "visitante": "West Ham",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.5136066782412058,
-          "confianca": "MEDIUM",
-          "justificativa": "Derby County projeta ≈1.6 gol(s) vs ≈1.0 do adversário. Prob vitória: 51.4% (margem: 23.5 p.p.)",
-          "edge": 0.2353,
-          "odd_decimal": 3.5,
-          "ev": 0.8226,
-          "ev_bruto": 0.7976,
-          "prob_mercado_justa": 0.2818,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.5219339720017488,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.6. UNDER 2.5: 52.2% de probabilidade",
-          "edge": 0.0219,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7912,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.6. | Forma: 71% casa marca, 90% visit marca",
-          "edge": 0.2912,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.4361,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.6 (casa) x 1.0 (fora). Ambas marcam - Nao: 43.6% | Forma 5j/1j consecutivos com gol",
-          "edge": -0.0639,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T20:00:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 3,
-        "visitante": 4
-      },
-      "times": {
-        "casa": "Birmingham",
-        "visitante": "Cardiff",
-        "escudo_casa": "https://crests.football-data.org/332.png",
-        "escudo_visitante": "https://crests.football-data.org/715.png"
-      },
-      "probabilidades": {
-        "casa": 0.3840353331873635,
-        "empate": 0.290825912129716,
-        "visitante": 0.3251387546829206
-      },
-      "favorito": {
-        "nome": "Birmingham",
-        "prob": 0.3840353331873635,
-        "vantagem": 0.05889657850444291
-      },
-      "gols_esperados": {
-        "casa": 1.4025,
-        "visitante": 1.275,
-        "total": 2.6775
-      },
-      "mercados": {
-        "under_25": 0.4992340762588603,
-        "over_25": 0.5007659237411397,
-        "btts_yes": 0.559272608361731,
-        "btts_no": 0.440727391638269
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.555
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Birmingham favorito (38%, risco alto). Mercado de gols equilibrado (xG total ≈2.7).",
-      "tendencia": {
-        "casa": "indefinida",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Birmingham favorito (38.4%), margem 5.9 p.p., xG 1.4 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (5.9 p.p. < 10.0 p.p.)",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.3840353331873635,
-          "confianca": "LOW",
-          "justificativa": "Birmingham projeta ≈1.4 gol(s) vs ≈1.3 do adversário. Prob vitória: 38.4% (margem: 5.9 p.p.)",
-          "edge": 0.0589,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5007659237411397,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 50.1% de probabilidade",
-          "edge": 0.0008,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7632,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7.",
-          "edge": 0.2632,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.5593,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.4 (casa) x 1.3 (fora). Ambas marcam - Sim: 55.9%",
-          "edge": 0.0593,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Championship",
-      "data": "2026-12-29T20:15:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 3
-      },
-      "times": {
-        "casa": "Southampton",
-        "visitante": "West Ham",
-        "escudo_casa": "https://crests.football-data.org/340.png",
-        "escudo_visitante": "https://crests.football-data.org/563.png"
-      },
-      "probabilidades": {
-        "casa": 0.4913987444250269,
-        "empate": 0.2771255877843204,
-        "visitante": 0.2314756677906527
-      },
-      "favorito": {
-        "nome": "Southampton",
-        "prob": 0.4913987444250269,
-        "vantagem": 0.2142731566407065
-      },
-      "gols_esperados": {
-        "casa": 1.631292228342246,
-        "visitante": 1.0599821259115214,
-        "total": 2.6912743542537676
-      },
-      "mercados": {
-        "under_25": 0.4959188048087292,
-        "over_25": 0.5040811951912708,
-        "btts_yes": 0.5408579178645714,
-        "btts_no": 0.4591420821354286
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.41818181818181815,
-          "ataque": 0.8,
-          "defesa": 0.7,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.6463636363636364
-        },
-        "visitante": {
-          "forma_recente": 0.5818181818181818,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.44000000000000006,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5716363636363637
-        }
-      },
-      "leitura_rapida": "Southampton favorito (49%, risco moderado). Mercado de gols equilibrado (xG total ≈2.7). | Forma recente: West Ham em alta.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "em alta"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.9,
-          "prob_sofre": 0.8,
-          "sequencia_marca": 8,
-          "sequencia_sofre": 5,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.7,
-          "sequencia_marca": 3,
-          "sequencia_sofre": 1,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Southampton jogou recentemente — possível desgaste físico.",
-        "West Ham jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "Southampton favorito (49.1%), margem 21.4 p.p., xG 1.6 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Championship",
-        "sport_key": "soccer_efl_champ",
-        "odds_match_id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "pass",
-        "ev_reason": "há palpite com EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": true,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Charlton",
-            "visitante": "Southampton",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Southampton",
-            "visitante": "Blackburn",
-            "placar": "3 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "Cardiff",
-            "visitante": "Southampton",
-            "placar": "4 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "09/12 20:00",
-            "mandante": "Southampton",
-            "visitante": "Burnley",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Wolverhampton",
-            "visitante": "Southampton",
-            "placar": "4 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "West Ham",
-            "visitante": "Norwich",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "19/12 12:30",
-            "mandante": "Birmingham",
-            "visitante": "West Ham",
-            "placar": "0 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 15:00",
-            "mandante": "West Ham",
-            "visitante": "Bristol City",
-            "placar": "2 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 20:00",
-            "mandante": "West Ham",
-            "visitante": "Middlesbrough",
-            "placar": "0 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "04/12 20:00",
-            "mandante": "Sheffield Utd",
-            "visitante": "West Ham",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.4913987444250269,
-          "confianca": "MEDIUM",
-          "justificativa": "Southampton projeta ≈1.6 gol(s) vs ≈1.1 do adversário. Prob vitória: 49.1% (margem: 21.4 p.p.)",
-          "edge": 0.2143,
-          "odd_decimal": 2.64,
-          "ev": 0.3075,
-          "ev_bruto": 0.2973,
-          "prob_mercado_justa": 0.3758,
-          "valor_esperado_positivo": true,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5040811951912708,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 50.4% de probabilidade",
-          "edge": 0.0041,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8276,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7. | Forma: 90% casa marca, 80% visit marca",
-          "edge": 0.3276,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.3875,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.6 (casa) x 1.1 (fora). Ambas marcam - Nao: 38.7% | Forma 8j/3j consecutivos com gol",
-          "edge": -0.1125,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-29T20:15:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 0,
-        "visitante": 0
-      },
-      "times": {
-        "casa": "Everton",
-        "visitante": "Man City",
-        "escudo_casa": "https://crests.football-data.org/62.png",
-        "escudo_visitante": "https://crests.football-data.org/65.png"
-      },
-      "probabilidades": {
-        "casa": 0.38802914899681434,
-        "empate": 0.27709717842876436,
-        "visitante": 0.3348736725744213
-      },
-      "favorito": {
-        "nome": "Everton",
-        "prob": 0.38802914899681434,
-        "vantagem": 0.053155476422393044
-      },
-      "gols_esperados": {
-        "casa": 1.5120493623529412,
-        "visitante": 1.3927174354885754,
-        "total": 2.904766797841517
-      },
-      "mercados": {
-        "under_25": 0.4449864661982267,
-        "over_25": 0.5550135338017733,
-        "btts_yes": 0.6008507335971913,
-        "btts_no": 0.3991492664028087
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.19999999999999998,
-          "ataque": 0.6,
-          "defesa": 0.4,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.46
-        },
-        "visitante": {
-          "forma_recente": 0.6454545454545454,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.28,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5619090909090909
-        }
-      },
-      "leitura_rapida": "Everton favorito (39%, risco alto). Jogo mais aberto (xG total ≈2.9). Over 2.5 com 56%. | Forma recente: Man City em alta.",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "em alta"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.7,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 8,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 1.0,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 10,
-          "sequencia_sofre": 5,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Everton jogou recentemente — possível desgaste físico.",
-        "Man City jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Everton favorito (38.8%), margem 5.3 p.p., xG 1.5 e tendência de jogo aberto (Over 2.5 56%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (5.3 p.p. < 10.0 p.p.)",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Everton",
-            "visitante": "Sunderland",
-            "placar": "0 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "20/12 14:00",
-            "mandante": "Nottingham",
-            "visitante": "Everton",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "13/12 14:00",
-            "mandante": "Brighton Hove",
-            "visitante": "Everton",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "06/12 14:00",
-            "mandante": "Everton",
-            "visitante": "Fulham",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "02/12 20:15",
-            "mandante": "Aston Villa",
-            "visitante": "Everton",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 20:00",
-            "mandante": "Newcastle",
-            "visitante": "Man City",
-            "placar": "1 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Man City",
-            "visitante": "Hull City",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 17:30",
-            "mandante": "Man City",
-            "visitante": "Chelsea",
-            "placar": "3 x 3",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "08/12 20:00",
-            "mandante": "Barça",
-            "visitante": "Man City",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 20:00",
-            "mandante": "Brentford",
-            "visitante": "Man City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.38802914899681434,
-          "confianca": "LOW",
-          "justificativa": "Everton projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 38.8% (margem: 5.3 p.p.)",
-          "edge": 0.0532,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5550135338017733,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 55.5% de probabilidade",
-          "edge": 0.055,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8358,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9. | Forma: 70% casa marca, 100% visit marca",
-          "edge": 0.3358,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.6405,
-          "confianca": "MEDIUM",
-          "justificativa": "xG: 1.5 (casa) x 1.4 (fora). Ambas marcam - Sim: 64.1% | Forma 0j/10j consecutivos com gol",
-          "edge": 0.1405,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Primeira Liga",
-      "data": "2026-12-29T20:45:00Z",
-      "status": "FINISHED",
-      "placar_atual": {
-        "casa": 3,
-        "visitante": 1
-      },
-      "times": {
-        "casa": "SL Benfica",
-        "visitante": "Sporting CP",
-        "escudo_casa": "https://crests.football-data.org/1903.png",
-        "escudo_visitante": "https://crests.football-data.org/498.png"
-      },
-      "probabilidades": {
-        "casa": 0.4811985029756047,
-        "empate": 0.27956969952677035,
-        "visitante": 0.239231797497625
-      },
-      "favorito": {
-        "nome": "SL Benfica",
-        "prob": 0.4811985029756047,
-        "vantagem": 0.20162880344883433
-      },
-      "gols_esperados": {
-        "casa": 1.6055755945632133,
-        "visitante": 1.0756108214168179,
-        "total": 2.681186415980031
-      },
-      "mercados": {
-        "under_25": 0.49838570397860316,
-        "over_25": 0.5016142960213968,
-        "btts_yes": 0.5419576028099318,
-        "btts_no": 0.45804239719006823
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.9636363636363636,
-          "ataque": 1.0,
-          "defesa": 0.76,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.8992727272727272
-        },
-        "visitante": {
-          "forma_recente": 0.7545454545454544,
-          "ataque": 0.5599999999999999,
-          "defesa": 0.84,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.7120909090909091
-        }
-      },
-      "leitura_rapida": "SL Benfica favorito (48%, risco moderado). Mercado de gols equilibrado (xG total ≈2.7).",
-      "tendencia": {
-        "casa": "estavel",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 1.0,
-          "prob_sofre": 0.6,
-          "sequencia_marca": 10,
-          "sequencia_sofre": 2,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.8,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 1,
-          "jogos": 10
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "alta",
-        "nota": "SL Benfica favorito (48.1%), margem 20.2 p.p., xG 1.6 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Primeira Liga",
-        "sport_key": "soccer_portugal_primeira_liga",
-        "odds_match_id": "f5387f42bf1e682bd490c4fd05c42f4b",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "21/12 18:45",
-            "mandante": "Rio Ave",
-            "visitante": "SL Benfica",
-            "placar": "2 x 5",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "14/12 20:15",
-            "mandante": "SL Benfica",
-            "visitante": "Braga",
-            "placar": "3 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 15:30",
-            "mandante": "CD Nacional",
-            "visitante": "SL Benfica",
-            "placar": "0 x 4",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "30/11 20:15",
-            "mandante": "SL Benfica",
-            "visitante": "Famalicão",
-            "placar": "4 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/11 20:30",
-            "mandante": "Amadora",
-            "visitante": "SL Benfica",
-            "placar": "2 x 3",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "22/12 20:45",
-            "mandante": "Sporting CP",
-            "visitante": "Estoril Praia",
-            "placar": "3 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "12/12 20:30",
-            "mandante": "Gil Vicente",
-            "visitante": "Sporting CP",
-            "placar": "0 x 4",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "08/12 20:00",
-            "mandante": "Roma",
-            "visitante": "Sporting CP",
-            "placar": "0 x 0",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "04/12 20:15",
-            "mandante": "Sporting CP",
-            "visitante": "Marítimo",
-            "placar": "3 x 2",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "29/11 20:30",
-            "mandante": "Porto",
-            "visitante": "Sporting CP",
-            "placar": "2 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.4811985029756047,
-          "confianca": "MEDIUM",
-          "justificativa": "SL Benfica projeta ≈1.6 gol(s) vs ≈1.1 do adversário. Prob vitória: 48.1% (margem: 20.2 p.p.)",
-          "edge": 0.2016,
-          "odd_decimal": 1.65,
-          "ev": -0.1991,
-          "ev_bruto": -0.206,
-          "prob_mercado_justa": 0.6008,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5016142960213968,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.7. OVER 2.5: 50.2% de probabilidade",
-          "edge": 0.0016,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8535,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.7. | Forma: 100% casa marca, 80% visit marca",
-          "edge": 0.3535,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.3548,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.6 (casa) x 1.1 (fora). Ambas marcam - Nao: 35.5% | Forma 10j/2j consecutivos com gol",
-          "edge": -0.1452,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "placar_atual": {
-        "casa": null,
-        "visitante": null
-      },
-      "times": {
-        "casa": "Coventry City",
-        "visitante": "Brentford",
-        "escudo_casa": "https://crests.football-data.org/1076.png",
-        "escudo_visitante": "https://crests.football-data.org/402.png"
-      },
-      "probabilidades": {
-        "casa": 0.2871106015283186,
-        "empate": 0.2597058789013291,
-        "visitante": 0.4531835195703522
-      },
-      "favorito": {
-        "nome": "Brentford",
-        "prob": 0.4531835195703522,
-        "vantagem": 0.1660729180420336
-      },
-      "gols_esperados": {
-        "casa": 1.3751166000000004,
-        "visitante": 1.7633333333333332,
-        "total": 3.1384499333333338
-      },
-      "mercados": {
-        "under_25": 0.39312752932561223,
-        "over_25": 0.6068724706743878,
-        "btts_yes": 0.6326575921578662,
-        "btts_no": 0.3673424078421338
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.30000000000000004,
-          "ataque": 0.6,
-          "defesa": 0.13333333333333341,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.4416666666666667
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Brentford favorito (45%, risco moderado). Jogo mais aberto (xG total ≈3.1). Over 2.5 com 61%. | Forma recente: Coventry City em baixa.",
-      "tendencia": {
-        "casa": "em baixa",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.7,
-          "prob_sofre": 0.9,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 4,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [
-        "Coventry City jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "2",
-        "confianca_ia": "media",
-        "nota": "Brentford favorito (45.3%), margem 16.6 p.p., xG 1.8 e tendência de jogo aberto (Over 2.5 61%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "odds_match_id": "59173e89b34c91bdb63264dfe7bc8d44",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "27/12 14:00",
-            "mandante": "Coventry City",
-            "visitante": "Chelsea",
-            "placar": "1 x 3",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Bournemouth",
-            "visitante": "Coventry City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "13/12 16:30",
-            "mandante": "Coventry City",
-            "visitante": "Aston Villa",
-            "placar": "0 x 6",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 16:35",
-            "mandante": "Man United",
-            "visitante": "Coventry City",
-            "placar": "3 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "01/12 20:00",
-            "mandante": "Coventry City",
-            "visitante": "Ipswich Town",
-            "placar": "2 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          }
-        ],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "2",
-          "probabilidade": 0.4531835195703522,
-          "confianca": "MEDIUM",
-          "justificativa": "Brentford projeta ≈1.8 gol(s) vs ≈1.4 do adversário. Prob vitória: 45.3% (margem: 16.6 p.p.)",
-          "edge": 0.1661,
-          "odd_decimal": 1.85,
-          "ev": -0.1735,
-          "ev_bruto": -0.1616,
-          "prob_mercado_justa": 0.5483,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.6068724706743878,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈3.1. OVER 2.5: 60.7% de probabilidade",
-          "edge": 0.1069,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.8342,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈3.1.",
-          "edge": 0.3342,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.6327,
-          "confianca": "MEDIUM",
-          "justificativa": "xG: 1.4 (casa) x 1.8 (fora). Ambas marcam - Sim: 63.3%",
-          "edge": 0.1327,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "placar_atual": {
-        "casa": null,
-        "visitante": null
-      },
-      "times": {
-        "casa": "Newcastle",
-        "visitante": "Nottingham",
-        "escudo_casa": "https://crests.football-data.org/67.png",
-        "escudo_visitante": "https://crests.football-data.org/351.png"
-      },
-      "probabilidades": {
-        "casa": 0.39062653172778855,
-        "empate": 0.2797806272699936,
-        "visitante": 0.3295928410022179
-      },
-      "favorito": {
-        "nome": "Newcastle",
-        "prob": 0.39062653172778855,
-        "vantagem": 0.06103369072557063
-      },
-      "gols_esperados": {
-        "casa": 1.4960000000000002,
-        "visitante": 1.36,
-        "total": 2.8560000000000003
-      },
-      "mercados": {
-        "under_25": 0.45632855405137374,
-        "over_25": 0.5436714459486263,
-        "btts_yes": 0.5919796290669038,
-        "btts_no": 0.4080203709330962
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.555
-        },
-        "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.535
-        }
-      },
-      "leitura_rapida": "Newcastle favorito (39%, risco alto). Mercado de gols equilibrado (xG total ≈2.9).",
-      "tendencia": {
-        "casa": "indefinida",
-        "visitante": "indefinida"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        },
-        "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
-        }
-      },
-      "alertas": [],
-      "analise_ia": {
-        "palpite_ia": "1",
-        "confianca_ia": "baixa",
-        "nota": "Newcastle favorito (39.1%), margem 6.1 p.p., xG 1.5 e mercado de gols equilibrado."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (6.1 p.p. < 10.0 p.p.)",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": false,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [],
-        "visitante": []
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "1",
-          "probabilidade": 0.39062653172778855,
-          "confianca": "LOW",
-          "justificativa": "Newcastle projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 39.1% (margem: 6.1 p.p.)",
-          "edge": 0.061,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5436714459486263,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 54.4% de probabilidade",
-          "edge": 0.0437,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7934,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9.",
-          "edge": 0.2934,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.592,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.5 (casa) x 1.4 (fora). Ambas marcam - Sim: 59.2%",
-          "edge": 0.092,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        }
-      ]
-    },
-    {
-      "competicao": "Premier League",
-      "data": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "placar_atual": {
-        "casa": null,
-        "visitante": null
-      },
-      "times": {
-        "casa": "Crystal Palace",
-        "visitante": "Bournemouth",
-        "escudo_casa": "https://crests.football-data.org/354.png",
-        "escudo_visitante": "https://crests.football-data.org/bournemouth.png"
-      },
-      "probabilidades": {
-        "casa": 0.2906414666718243,
-        "empate": 0.27389482534393994,
-        "visitante": 0.4354637079842358
-      },
-      "favorito": {
-        "nome": "Bournemouth",
-        "prob": 0.4354637079842358,
-        "vantagem": 0.1448222413124115
-      },
-      "gols_esperados": {
-        "casa": 1.287171776178901,
-        "visitante": 1.6132696477659432,
-        "total": 2.9004414239448444
-      },
-      "mercados": {
-        "under_25": 0.4460105113385736,
-        "over_25": 0.5539894886614264,
-        "btts_yes": 0.5945125110761105,
-        "btts_no": 0.4054874889238895
-      },
-      "scores": {
-        "casa": {
-          "forma_recente": 0.38181818181818183,
-          "ataque": 0.48,
-          "defesa": 0.19999999999999996,
-          "fator_mando": 1.1,
-          "h2h_factor": 0.5,
-          "score_total": 0.45363636363636367
-        },
-        "visitante": {
-          "forma_recente": 0.4090909090909091,
-          "ataque": 0.64,
-          "defesa": 0.44000000000000006,
-          "fator_mando": 0.9,
-          "h2h_factor": 0.5,
-          "score_total": 0.5311818181818183
-        }
-      },
-      "leitura_rapida": "Bournemouth favorito (44%, risco alto). Jogo mais aberto (xG total ≈2.9). Over 2.5 com 55%. | Forma recente: Crystal Palace em alta.",
-      "tendencia": {
-        "casa": "em alta",
-        "visitante": "estavel"
-      },
-      "tendencia_gols": {
-        "casa": {
-          "prob_marca": 0.8,
-          "prob_sofre": 1.0,
-          "sequencia_marca": 8,
-          "sequencia_sofre": 10,
-          "jogos": 10
-        },
-        "visitante": {
-          "prob_marca": 0.7,
-          "prob_sofre": 0.6,
-          "sequencia_marca": 0,
-          "sequencia_sofre": 4,
-          "jogos": 10
-        }
-      },
-      "alertas": [
-        "Crystal Palace jogou recentemente — possível desgaste físico.",
-        "Bournemouth jogou recentemente — possível desgaste físico."
-      ],
-      "analise_ia": {
-        "palpite_ia": "2",
-        "confianca_ia": "media",
-        "nota": "Bournemouth favorito (43.5%), margem 14.5 p.p., xG 1.6 e tendência de jogo aberto (Over 2.5 55%)."
-      },
-      "odds_debug": {
-        "enabled": "false",
-        "status": "matched",
-        "reason": "odds h2h encontradas com sucesso",
-        "competition": "Premier League",
-        "sport_key": "soccer_epl",
-        "odds_match_id": "614e16c3fea8e90c03ccb61f5f66eea7",
-        "bookmakers_outcomes": "3",
-        "ev_filter": "fail",
-        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
-      },
-      "odds_integradas": true,
-      "odds_valor_alto": false,
-      "historico": {
-        "casa": [
-          {
-            "data": "27/12 19:00",
-            "mandante": "Crystal Palace",
-            "visitante": "Arsenal",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "20/12 14:00",
-            "mandante": "Sunderland",
-            "visitante": "Crystal Palace",
-            "placar": "2 x 2",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "13/12 19:00",
-            "mandante": "Crystal Palace",
-            "visitante": "Man United",
-            "placar": "2 x 1",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Aston Villa",
-            "visitante": "Crystal Palace",
-            "placar": "3 x 3",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "02/12 19:30",
-            "mandante": "Chelsea",
-            "visitante": "Crystal Palace",
-            "placar": "2 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          }
-        ],
-        "visitante": [
-          {
-            "data": "26/12 15:00",
-            "mandante": "Tottenham",
-            "visitante": "Bournemouth",
-            "placar": "1 x 0",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "19/12 15:00",
-            "mandante": "Bournemouth",
-            "visitante": "Coventry City",
-            "placar": "1 x 1",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          },
-          {
-            "data": "13/12 14:00",
-            "mandante": "Arsenal",
-            "visitante": "Bournemouth",
-            "placar": "4 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "05/12 15:00",
-            "mandante": "Bournemouth",
-            "visitante": "Hull City",
-            "placar": "0 x 2",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "02/12 20:15",
-            "mandante": "Bournemouth",
-            "visitante": "Brighton Hove",
-            "placar": "0 x 0",
-            "resultado": "E",
-            "resultado_label": "Empate"
-          }
-        ]
-      },
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "2",
-          "probabilidade": 0.4354637079842358,
-          "confianca": "MEDIUM",
-          "justificativa": "Bournemouth projeta ≈1.6 gol(s) vs ≈1.3 do adversário. Prob vitória: 43.5% (margem: 14.5 p.p.)",
-          "edge": 0.1448,
-          "odd_decimal": 2.1,
-          "ev": -0.0862,
-          "ev_bruto": -0.0855,
-          "prob_mercado_justa": 0.4765,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_2.5",
-          "probabilidade": 0.5539894886614264,
-          "confianca": "LOW",
-          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 55.4% de probabilidade",
-          "edge": 0.054,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER_1.5",
-          "probabilidade": 0.7882,
-          "confianca": "HIGH",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9. | Forma: 80% casa marca, 70% visit marca",
-          "edge": 0.2882,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "BTTS",
-          "opcao": "YES",
-          "probabilidade": 0.5807,
-          "confianca": "LOW",
-          "justificativa": "xG: 1.3 (casa) x 1.6 (fora). Ambas marcam - Sim: 58.1% | Forma 8j/0j consecutivos com gol",
-          "edge": 0.0807,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        }
-      ]
-    },
     {
       "competicao": "Premier League",
       "data": "2026-12-30T19:30:00Z",
@@ -4751,9 +436,9 @@
           "justificativa": "Arsenal projeta ≈1.6 gol(s) vs ≈0.9 do adversário. Prob vitória: 51.5% (margem: 23.3 p.p.)",
           "edge": 0.2327,
           "odd_decimal": 1.53,
-          "ev": -0.2079,
+          "ev": -0.2136,
           "ev_bruto": -0.212,
-          "prob_mercado_justa": 0.6502,
+          "prob_mercado_justa": 0.6549,
           "valor_esperado_positivo": false,
           "resultado_verificador": null
         },
@@ -4802,163 +487,209 @@
       ]
     },
     {
-      "competicao": "Primeira Liga",
-      "data": "2026-12-30T20:15:00Z",
+      "competicao": "Premier League",
+      "data": "2026-12-30T19:30:00Z",
       "status": "TIMED",
       "placar_atual": {
         "casa": null,
         "visitante": null
       },
       "times": {
-        "casa": "Estoril Praia",
-        "visitante": "Alverca",
-        "escudo_casa": "https://crests.football-data.org/582.png",
-        "escudo_visitante": "https://crests.football-data.org/7822.png"
+        "casa": "Crystal Palace",
+        "visitante": "Bournemouth",
+        "escudo_casa": "https://crests.football-data.org/354.png",
+        "escudo_visitante": "https://crests.football-data.org/bournemouth.png"
       },
       "probabilidades": {
-        "casa": 0.3162506142305258,
-        "empate": 0.32966613757814417,
-        "visitante": 0.35408324819133
+        "casa": 0.2906414666718243,
+        "empate": 0.27389482534393994,
+        "visitante": 0.4354637079842358
       },
       "favorito": {
-        "nome": "Alverca",
-        "prob": 0.35408324819133,
-        "vantagem": 0.024417110613185855
+        "nome": "Bournemouth",
+        "prob": 0.4354637079842358,
+        "vantagem": 0.1448222413124115
       },
       "gols_esperados": {
-        "casa": 1.0400145454545453,
-        "visitante": 1.1145454545454545,
-        "total": 2.15456
+        "casa": 1.287171776178901,
+        "visitante": 1.6132696477659432,
+        "total": 2.9004414239448444
       },
       "mercados": {
-        "under_25": 0.6349442553253757,
-        "over_25": 0.3650557446746243,
-        "btts_yes": 0.45190599948061616,
-        "btts_no": 0.5480940005193838
+        "under_25": 0.4460105113385736,
+        "over_25": 0.5539894886614264,
+        "btts_yes": 0.5945125110761105,
+        "btts_no": 0.4054874889238895
       },
       "scores": {
         "casa": {
-          "forma_recente": 0.24545454545454548,
-          "ataque": 0.32,
-          "defesa": 0.6,
+          "forma_recente": 0.38181818181818183,
+          "ataque": 0.48,
+          "defesa": 0.19999999999999996,
           "fator_mando": 1.1,
           "h2h_factor": 0.5,
-          "score_total": 0.44590909090909087
+          "score_total": 0.45363636363636367
         },
         "visitante": {
-          "forma_recente": 0.5,
-          "ataque": 0.4,
-          "defesa": 0.6,
+          "forma_recente": 0.4090909090909091,
+          "ataque": 0.64,
+          "defesa": 0.44000000000000006,
           "fator_mando": 0.9,
           "h2h_factor": 0.5,
-          "score_total": 0.535
+          "score_total": 0.5311818181818183
         }
       },
-      "leitura_rapida": "Alverca favorito (35%, risco alto). Jogo fechado esperado (xG total ≈2.2). Under 2.5 com 63%. | Forma recente: Estoril Praia em alta.",
+      "leitura_rapida": "Bournemouth favorito (44%, risco alto). Jogo mais aberto (xG total ≈2.9). Over 2.5 com 55%. | Forma recente: Crystal Palace em alta.",
       "tendencia": {
         "casa": "em alta",
-        "visitante": "indefinida"
+        "visitante": "estavel"
       },
       "tendencia_gols": {
         "casa": {
-          "prob_marca": 0.6,
-          "prob_sofre": 0.7,
-          "sequencia_marca": 2,
-          "sequencia_sofre": 1,
+          "prob_marca": 0.8,
+          "prob_sofre": 1.0,
+          "sequencia_marca": 8,
+          "sequencia_sofre": 10,
           "jogos": 10
         },
         "visitante": {
-          "prob_marca": 0.5,
-          "prob_sofre": 0.5,
+          "prob_marca": 0.7,
+          "prob_sofre": 0.6,
           "sequencia_marca": 0,
-          "sequencia_sofre": 0,
-          "jogos": 0
+          "sequencia_sofre": 4,
+          "jogos": 10
         }
       },
-      "alertas": [],
+      "alertas": [
+        "Crystal Palace jogou recentemente — possível desgaste físico.",
+        "Bournemouth jogou recentemente — possível desgaste físico."
+      ],
       "analise_ia": {
         "palpite_ia": "2",
-        "confianca_ia": "baixa",
-        "nota": "Alverca favorito (35.4%), margem 2.4 p.p., xG 1.1 e tendência de menos gols (Under 2.5 63%)."
+        "confianca_ia": "media",
+        "nota": "Bournemouth favorito (43.5%), margem 14.5 p.p., xG 1.6 e tendência de jogo aberto (Over 2.5 55%)."
       },
       "odds_debug": {
         "enabled": "false",
-        "status": "skip_edge_gate",
-        "reason": "edge abaixo do gate (2.4 p.p. < 10.0 p.p.)",
-        "competition": "Primeira Liga",
-        "sport_key": "soccer_portugal_primeira_liga",
+        "status": "matched",
+        "reason": "odds h2h encontradas com sucesso",
+        "competition": "Premier League",
+        "sport_key": "soccer_epl",
+        "odds_match_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+        "bookmakers_outcomes": "3",
         "ev_filter": "fail",
         "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
       },
-      "odds_integradas": false,
+      "odds_integradas": true,
       "odds_valor_alto": false,
       "historico": {
         "casa": [
           {
-            "data": "22/12 20:45",
-            "mandante": "Sporting CP",
-            "visitante": "Estoril Praia",
-            "placar": "3 x 1",
-            "resultado": "D",
-            "resultado_label": "Derrota"
-          },
-          {
-            "data": "12/12 15:30",
-            "mandante": "Estoril Praia",
-            "visitante": "Santa Clara",
-            "placar": "2 x 0",
-            "resultado": "V",
-            "resultado_label": "Vitoria"
-          },
-          {
-            "data": "06/12 18:00",
-            "mandante": "Estoril Praia",
-            "visitante": "Vitória SC",
-            "placar": "0 x 0",
+            "data": "27/12 19:00",
+            "mandante": "Crystal Palace",
+            "visitante": "Arsenal",
+            "placar": "1 x 1",
             "resultado": "E",
             "resultado_label": "Empate"
           },
           {
-            "data": "29/11 18:00",
-            "mandante": "Gil Vicente",
-            "visitante": "Estoril Praia",
+            "data": "20/12 14:00",
+            "mandante": "Sunderland",
+            "visitante": "Crystal Palace",
+            "placar": "2 x 2",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "13/12 19:00",
+            "mandante": "Crystal Palace",
+            "visitante": "Man United",
+            "placar": "2 x 1",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "05/12 15:00",
+            "mandante": "Aston Villa",
+            "visitante": "Crystal Palace",
+            "placar": "3 x 3",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "02/12 19:30",
+            "mandante": "Chelsea",
+            "visitante": "Crystal Palace",
+            "placar": "2 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          }
+        ],
+        "visitante": [
+          {
+            "data": "26/12 15:00",
+            "mandante": "Tottenham",
+            "visitante": "Bournemouth",
+            "placar": "1 x 0",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "19/12 15:00",
+            "mandante": "Bournemouth",
+            "visitante": "Coventry City",
+            "placar": "1 x 1",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "13/12 14:00",
+            "mandante": "Arsenal",
+            "visitante": "Bournemouth",
             "placar": "4 x 1",
             "resultado": "D",
             "resultado_label": "Derrota"
           },
           {
-            "data": "31/10 20:30",
-            "mandante": "Porto",
-            "visitante": "Estoril Praia",
-            "placar": "4 x 0",
+            "data": "05/12 15:00",
+            "mandante": "Bournemouth",
+            "visitante": "Hull City",
+            "placar": "0 x 2",
             "resultado": "D",
             "resultado_label": "Derrota"
+          },
+          {
+            "data": "02/12 20:15",
+            "mandante": "Bournemouth",
+            "visitante": "Brighton Hove",
+            "placar": "0 x 0",
+            "resultado": "E",
+            "resultado_label": "Empate"
           }
-        ],
-        "visitante": []
+        ]
       },
       "palpites": [
         {
           "tipo": "WINNER",
           "opcao": "2",
-          "probabilidade": 0.35408324819133,
-          "confianca": "LOW",
-          "justificativa": "Alverca projeta ≈1.1 gol(s) vs ≈1.0 do adversário. Prob vitória: 35.4% (margem: 2.4 p.p.)",
-          "edge": 0.0244,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
+          "probabilidade": 0.4354637079842358,
+          "confianca": "MEDIUM",
+          "justificativa": "Bournemouth projeta ≈1.6 gol(s) vs ≈1.3 do adversário. Prob vitória: 43.5% (margem: 14.5 p.p.)",
+          "edge": 0.1448,
+          "odd_decimal": 2.06,
+          "ev": -0.1021,
+          "ev_bruto": -0.1029,
+          "prob_mercado_justa": 0.485,
           "valor_esperado_positivo": false,
           "resultado_verificador": null
         },
         {
           "tipo": "OVER_UNDER",
-          "opcao": "UNDER_2.5",
-          "probabilidade": 0.6349442553253757,
-          "confianca": "MEDIUM",
-          "justificativa": "Gols esperados no jogo: ≈2.2. UNDER 2.5: 63.5% de probabilidade",
-          "edge": 0.1349,
+          "opcao": "OVER_2.5",
+          "probabilidade": 0.5539894886614264,
+          "confianca": "LOW",
+          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 55.4% de probabilidade",
+          "edge": 0.054,
           "odd_decimal": null,
           "ev": null,
           "ev_bruto": null,
@@ -4969,10 +700,10 @@
         {
           "tipo": "OVER_UNDER",
           "opcao": "OVER_1.5",
-          "probabilidade": 0.6517,
-          "confianca": "MEDIUM",
-          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.2.",
-          "edge": 0.1517,
+          "probabilidade": 0.7882,
+          "confianca": "HIGH",
+          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9. | Forma: 80% casa marca, 70% visit marca",
+          "edge": 0.2882,
           "odd_decimal": null,
           "ev": null,
           "ev_bruto": null,
@@ -4982,25 +713,11 @@
         },
         {
           "tipo": "BTTS",
-          "opcao": "NO",
-          "probabilidade": 0.5481,
+          "opcao": "YES",
+          "probabilidade": 0.5807,
           "confianca": "LOW",
-          "justificativa": "xG: 1.0 (casa) x 1.1 (fora). Ambas marcam - Nao: 54.8%",
-          "edge": 0.0481,
-          "odd_decimal": null,
-          "ev": null,
-          "ev_bruto": null,
-          "prob_mercado_justa": null,
-          "valor_esperado_positivo": false,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "EMPATE",
-          "opcao": "X",
-          "probabilidade": 0.32966613757814417,
-          "confianca": "LOW",
-          "justificativa": "Ambas defesas solidas (60% / 60% de aproveitamento defensivo). Empate com 33.0% de probabilidade",
-          "edge": 0.0,
+          "justificativa": "xG: 1.3 (casa) x 1.6 (fora). Ambas marcam - Sim: 58.1% | Forma 8j/0j consecutivos com gol",
+          "edge": 0.0807,
           "odd_decimal": null,
           "ev": null,
           "ev_bruto": null,
@@ -5012,17 +729,17 @@
     },
     {
       "competicao": "Premier League",
-      "data": "2026-12-30T20:15:00Z",
+      "data": "2026-12-30T19:30:00Z",
       "status": "TIMED",
       "placar_atual": {
         "casa": null,
         "visitante": null
       },
       "times": {
-        "casa": "Ipswich Town",
-        "visitante": "Chelsea",
-        "escudo_casa": "https://crests.football-data.org/349.png",
-        "escudo_visitante": "https://crests.football-data.org/61.png"
+        "casa": "Coventry City",
+        "visitante": "Brentford",
+        "escudo_casa": "https://crests.football-data.org/1076.png",
+        "escudo_visitante": "https://crests.football-data.org/402.png"
       },
       "probabilidades": {
         "casa": 0.39062653172778855,
@@ -5030,7 +747,7 @@
         "visitante": 0.3295928410022179
       },
       "favorito": {
-        "nome": "Ipswich Town",
+        "nome": "Coventry City",
         "prob": 0.39062653172778855,
         "vantagem": 0.06103369072557063
       },
@@ -5063,7 +780,7 @@
           "score_total": 0.535
         }
       },
-      "leitura_rapida": "Ipswich Town favorito (39%, risco alto). Mercado de gols equilibrado (xG total ≈2.9).",
+      "leitura_rapida": "Coventry City favorito (39%, risco alto). Mercado de gols equilibrado (xG total ≈2.9).",
       "tendencia": {
         "casa": "indefinida",
         "visitante": "indefinida"
@@ -5088,7 +805,7 @@
       "analise_ia": {
         "palpite_ia": "1",
         "confianca_ia": "baixa",
-        "nota": "Ipswich Town favorito (39.1%), margem 6.1 p.p., xG 1.5 e mercado de gols equilibrado."
+        "nota": "Coventry City favorito (39.1%), margem 6.1 p.p., xG 1.5 e mercado de gols equilibrado."
       },
       "odds_debug": {
         "enabled": "false",
@@ -5111,7 +828,161 @@
           "opcao": "1",
           "probabilidade": 0.39062653172778855,
           "confianca": "LOW",
-          "justificativa": "Ipswich Town projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 39.1% (margem: 6.1 p.p.)",
+          "justificativa": "Coventry City projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 39.1% (margem: 6.1 p.p.)",
+          "edge": 0.061,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER_2.5",
+          "probabilidade": 0.5436714459486263,
+          "confianca": "LOW",
+          "justificativa": "Gols esperados no jogo: ≈2.9. OVER 2.5: 54.4% de probabilidade",
+          "edge": 0.0437,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER_1.5",
+          "probabilidade": 0.7934,
+          "confianca": "HIGH",
+          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.9.",
+          "edge": 0.2934,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "BTTS",
+          "opcao": "YES",
+          "probabilidade": 0.592,
+          "confianca": "LOW",
+          "justificativa": "xG: 1.5 (casa) x 1.4 (fora). Ambas marcam - Sim: 59.2%",
+          "edge": 0.092,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "competicao": "Premier League",
+      "data": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "placar_atual": {
+        "casa": null,
+        "visitante": null
+      },
+      "times": {
+        "casa": "Newcastle",
+        "visitante": "Nottingham",
+        "escudo_casa": "https://crests.football-data.org/67.png",
+        "escudo_visitante": "https://crests.football-data.org/351.png"
+      },
+      "probabilidades": {
+        "casa": 0.39062653172778855,
+        "empate": 0.2797806272699936,
+        "visitante": 0.3295928410022179
+      },
+      "favorito": {
+        "nome": "Newcastle",
+        "prob": 0.39062653172778855,
+        "vantagem": 0.06103369072557063
+      },
+      "gols_esperados": {
+        "casa": 1.4960000000000002,
+        "visitante": 1.36,
+        "total": 2.8560000000000003
+      },
+      "mercados": {
+        "under_25": 0.45632855405137374,
+        "over_25": 0.5436714459486263,
+        "btts_yes": 0.5919796290669038,
+        "btts_no": 0.4080203709330962
+      },
+      "scores": {
+        "casa": {
+          "forma_recente": 0.5,
+          "ataque": 0.4,
+          "defesa": 0.6,
+          "fator_mando": 1.1,
+          "h2h_factor": 0.5,
+          "score_total": 0.555
+        },
+        "visitante": {
+          "forma_recente": 0.5,
+          "ataque": 0.4,
+          "defesa": 0.6,
+          "fator_mando": 0.9,
+          "h2h_factor": 0.5,
+          "score_total": 0.535
+        }
+      },
+      "leitura_rapida": "Newcastle favorito (39%, risco alto). Mercado de gols equilibrado (xG total ≈2.9).",
+      "tendencia": {
+        "casa": "indefinida",
+        "visitante": "indefinida"
+      },
+      "tendencia_gols": {
+        "casa": {
+          "prob_marca": 0.5,
+          "prob_sofre": 0.5,
+          "sequencia_marca": 0,
+          "sequencia_sofre": 0,
+          "jogos": 0
+        },
+        "visitante": {
+          "prob_marca": 0.5,
+          "prob_sofre": 0.5,
+          "sequencia_marca": 0,
+          "sequencia_sofre": 0,
+          "jogos": 0
+        }
+      },
+      "alertas": [],
+      "analise_ia": {
+        "palpite_ia": "1",
+        "confianca_ia": "baixa",
+        "nota": "Newcastle favorito (39.1%), margem 6.1 p.p., xG 1.5 e mercado de gols equilibrado."
+      },
+      "odds_debug": {
+        "enabled": "false",
+        "status": "skip_edge_gate",
+        "reason": "edge abaixo do gate (6.1 p.p. < 10.0 p.p.)",
+        "competition": "Premier League",
+        "sport_key": "soccer_epl",
+        "ev_filter": "fail",
+        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
+      },
+      "odds_integradas": false,
+      "odds_valor_alto": false,
+      "historico": {
+        "casa": [],
+        "visitante": []
+      },
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "1",
+          "probabilidade": 0.39062653172778855,
+          "confianca": "LOW",
+          "justificativa": "Newcastle projeta ≈1.5 gol(s) vs ≈1.4 do adversário. Prob vitória: 39.1% (margem: 6.1 p.p.)",
           "edge": 0.061,
           "odd_decimal": null,
           "ev": null,
@@ -5354,10 +1225,10 @@
           "confianca": "MEDIUM",
           "justificativa": "Aston Villa projeta ≈1.5 gol(s) vs ≈1.2 do adversário. Prob vitória: 42.9% (margem: 14.1 p.p.)",
           "edge": 0.1409,
-          "odd_decimal": 2.7,
-          "ev": 0.1563,
-          "ev_bruto": 0.1589,
-          "prob_mercado_justa": 0.3712,
+          "odd_decimal": 2.64,
+          "ev": 0.125,
+          "ev_bruto": 0.1332,
+          "prob_mercado_justa": 0.3816,
           "valor_esperado_positivo": true,
           "resultado_verificador": null
         },
@@ -5404,42 +1275,513 @@
           "resultado_verificador": null
         }
       ]
+    },
+    {
+      "competicao": "Primeira Liga",
+      "data": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "placar_atual": {
+        "casa": null,
+        "visitante": null
+      },
+      "times": {
+        "casa": "Estoril Praia",
+        "visitante": "Alverca",
+        "escudo_casa": "https://crests.football-data.org/582.png",
+        "escudo_visitante": "https://crests.football-data.org/7822.png"
+      },
+      "probabilidades": {
+        "casa": 0.2590532060380772,
+        "empate": 0.2997841477999392,
+        "visitante": 0.44116264616198364
+      },
+      "favorito": {
+        "nome": "Alverca",
+        "prob": 0.44116264616198364,
+        "vantagem": 0.1413784983620444
+      },
+      "gols_esperados": {
+        "casa": 1.0361076538487806,
+        "visitante": 1.4177161296732088,
+        "total": 2.4538237835219894
+      },
+      "mercados": {
+        "under_25": 0.555783339735028,
+        "over_25": 0.444216660264972,
+        "btts_yes": 0.5052604144734698,
+        "btts_no": 0.4947395855265302
+      },
+      "scores": {
+        "casa": {
+          "forma_recente": 0.24545454545454548,
+          "ataque": 0.32,
+          "defesa": 0.6,
+          "fator_mando": 1.1,
+          "h2h_factor": 0.5,
+          "score_total": 0.44590909090909087
+        },
+        "visitante": {
+          "forma_recente": 0.43636363636363645,
+          "ataque": 0.8,
+          "defesa": 0.52,
+          "fator_mando": 0.9,
+          "h2h_factor": 0.5,
+          "score_total": 0.5967272727272728
+        }
+      },
+      "leitura_rapida": "Alverca favorito (44%, risco alto). Mercado de gols equilibrado (xG total ≈2.5). | Forma recente: Estoril Praia em alta.",
+      "tendencia": {
+        "casa": "em alta",
+        "visitante": "estavel"
+      },
+      "tendencia_gols": {
+        "casa": {
+          "prob_marca": 0.6,
+          "prob_sofre": 0.7,
+          "sequencia_marca": 2,
+          "sequencia_sofre": 1,
+          "jogos": 10
+        },
+        "visitante": {
+          "prob_marca": 0.7,
+          "prob_sofre": 0.9,
+          "sequencia_marca": 0,
+          "sequencia_sofre": 8,
+          "jogos": 10
+        }
+      },
+      "alertas": [],
+      "analise_ia": {
+        "palpite_ia": "2",
+        "confianca_ia": "media",
+        "nota": "Alverca favorito (44.1%), margem 14.1 p.p., xG 1.4 e tendência de menos gols (Under 2.5 56%)."
+      },
+      "odds_debug": {
+        "enabled": "false",
+        "status": "matched",
+        "reason": "odds h2h encontradas com sucesso",
+        "competition": "Primeira Liga",
+        "sport_key": "soccer_portugal_primeira_liga",
+        "odds_match_id": "9d9180226dc7290c9f2031a598678ed0",
+        "bookmakers_outcomes": "3",
+        "ev_filter": "pass",
+        "ev_reason": "há palpite com EV >= 3.0%"
+      },
+      "odds_integradas": true,
+      "odds_valor_alto": true,
+      "historico": {
+        "casa": [
+          {
+            "data": "22/12 20:45",
+            "mandante": "Sporting CP",
+            "visitante": "Estoril Praia",
+            "placar": "3 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "12/12 15:30",
+            "mandante": "Estoril Praia",
+            "visitante": "Santa Clara",
+            "placar": "2 x 0",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "06/12 18:00",
+            "mandante": "Estoril Praia",
+            "visitante": "Vitória SC",
+            "placar": "0 x 0",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "29/11 18:00",
+            "mandante": "Gil Vicente",
+            "visitante": "Estoril Praia",
+            "placar": "4 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "31/10 20:30",
+            "mandante": "Porto",
+            "visitante": "Estoril Praia",
+            "placar": "4 x 0",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          }
+        ],
+        "visitante": [
+          {
+            "data": "19/12 18:00",
+            "mandante": "Alverca",
+            "visitante": "Gil Vicente",
+            "placar": "0 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "13/12 18:00",
+            "mandante": "Vitória SC",
+            "visitante": "Alverca",
+            "placar": "2 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "07/12 20:15",
+            "mandante": "Alverca",
+            "visitante": "Moreirense",
+            "placar": "4 x 2",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "28/11 18:00",
+            "mandante": "Acad. Viseu",
+            "visitante": "Alverca",
+            "placar": "1 x 2",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "07/11 18:00",
+            "mandante": "Alverca",
+            "visitante": "Casa Pia",
+            "placar": "1 x 1",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          }
+        ]
+      },
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "2",
+          "probabilidade": 0.44116264616198364,
+          "confianca": "MEDIUM",
+          "justificativa": "Alverca projeta ≈1.4 gol(s) vs ≈1.0 do adversário. Prob vitória: 44.1% (margem: 14.1 p.p.)",
+          "edge": 0.1414,
+          "odd_decimal": 2.82,
+          "ev": 0.2558,
+          "ev_bruto": 0.2441,
+          "prob_mercado_justa": 0.3513,
+          "valor_esperado_positivo": true,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER_2.5",
+          "probabilidade": 0.555783339735028,
+          "confianca": "LOW",
+          "justificativa": "Gols esperados no jogo: ≈2.5. UNDER 2.5: 55.6% de probabilidade",
+          "edge": 0.0558,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER_1.5",
+          "probabilidade": 0.6896,
+          "confianca": "MEDIUM",
+          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.5. | Forma: 60% casa marca, 70% visit marca",
+          "edge": 0.1896,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "BTTS",
+          "opcao": "NO",
+          "probabilidade": 0.5288,
+          "confianca": "LOW",
+          "justificativa": "xG: 1.0 (casa) x 1.4 (fora). Ambas marcam - Nao: 52.9% | Forma 2j/0j consecutivos com gol",
+          "edge": 0.0288,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "competicao": "Premier League",
+      "data": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "placar_atual": {
+        "casa": null,
+        "visitante": null
+      },
+      "times": {
+        "casa": "Ipswich Town",
+        "visitante": "Chelsea",
+        "escudo_casa": "https://crests.football-data.org/349.png",
+        "escudo_visitante": "https://crests.football-data.org/61.png"
+      },
+      "probabilidades": {
+        "casa": 0.267260925371491,
+        "empate": 0.2740928722679306,
+        "visitante": 0.45864620236057835
+      },
+      "favorito": {
+        "nome": "Chelsea",
+        "prob": 0.45864620236057835,
+        "vantagem": 0.18455333009264774
+      },
+      "gols_esperados": {
+        "casa": 1.208154784171123,
+        "visitante": 1.6367144960622264,
+        "total": 2.8448692802333495
+      },
+      "mercados": {
+        "under_25": 0.45898371645475655,
+        "over_25": 0.5410162835452434,
+        "btts_yes": 0.5796760130213306,
+        "btts_no": 0.42032398697866935
+      },
+      "scores": {
+        "casa": {
+          "forma_recente": 0.16363636363636364,
+          "ataque": 0.32,
+          "defesa": 0.36,
+          "fator_mando": 1.1,
+          "h2h_factor": 0.5,
+          "score_total": 0.36927272727272725
+        },
+        "visitante": {
+          "forma_recente": 0.5272727272727272,
+          "ataque": 0.8,
+          "defesa": 0.19999999999999996,
+          "fator_mando": 0.9,
+          "h2h_factor": 0.5,
+          "score_total": 0.5645454545454546
+        }
+      },
+      "leitura_rapida": "Chelsea favorito (46%, risco moderado). Mercado de gols equilibrado (xG total ≈2.8). | Forma recente: Chelsea em baixa.",
+      "tendencia": {
+        "casa": "estavel",
+        "visitante": "em baixa"
+      },
+      "tendencia_gols": {
+        "casa": {
+          "prob_marca": 0.5,
+          "prob_sofre": 0.9,
+          "sequencia_marca": 0,
+          "sequencia_sofre": 0,
+          "jogos": 10
+        },
+        "visitante": {
+          "prob_marca": 0.7,
+          "prob_sofre": 0.8,
+          "sequencia_marca": 1,
+          "sequencia_sofre": 3,
+          "jogos": 10
+        }
+      },
+      "alertas": [
+        "Ipswich Town jogou recentemente — possível desgaste físico.",
+        "Chelsea jogou recentemente — possível desgaste físico."
+      ],
+      "analise_ia": {
+        "palpite_ia": "2",
+        "confianca_ia": "alta",
+        "nota": "Chelsea favorito (45.9%), margem 18.5 p.p., xG 1.6 e mercado de gols equilibrado."
+      },
+      "odds_debug": {
+        "enabled": "false",
+        "status": "matched",
+        "reason": "odds h2h encontradas com sucesso",
+        "competition": "Premier League",
+        "sport_key": "soccer_epl",
+        "odds_match_id": "9c2249676e25040a6e28e430b8067ed3",
+        "bookmakers_outcomes": "3",
+        "ev_filter": "fail",
+        "ev_reason": "nenhum palpite atingiu EV >= 3.0%"
+      },
+      "odds_integradas": true,
+      "odds_valor_alto": false,
+      "historico": {
+        "casa": [
+          {
+            "data": "26/12 15:00",
+            "mandante": "Ipswich Town",
+            "visitante": "Brentford",
+            "placar": "0 x 0",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "20/12 14:00",
+            "mandante": "Brighton Hove",
+            "visitante": "Ipswich Town",
+            "placar": "4 x 0",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "12/12 15:00",
+            "mandante": "Ipswich Town",
+            "visitante": "Newcastle",
+            "placar": "0 x 3",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "05/12 15:00",
+            "mandante": "Leeds United",
+            "visitante": "Ipswich Town",
+            "placar": "2 x 1",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "01/12 20:00",
+            "mandante": "Coventry City",
+            "visitante": "Ipswich Town",
+            "placar": "2 x 0",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          }
+        ],
+        "visitante": [
+          {
+            "data": "27/12 14:00",
+            "mandante": "Coventry City",
+            "visitante": "Chelsea",
+            "placar": "1 x 3",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "21/12 20:00",
+            "mandante": "Chelsea",
+            "visitante": "Aston Villa",
+            "placar": "0 x 2",
+            "resultado": "D",
+            "resultado_label": "Derrota"
+          },
+          {
+            "data": "12/12 17:30",
+            "mandante": "Man City",
+            "visitante": "Chelsea",
+            "placar": "3 x 3",
+            "resultado": "E",
+            "resultado_label": "Empate"
+          },
+          {
+            "data": "05/12 12:30",
+            "mandante": "Chelsea",
+            "visitante": "Liverpool",
+            "placar": "3 x 0",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          },
+          {
+            "data": "02/12 19:30",
+            "mandante": "Chelsea",
+            "visitante": "Crystal Palace",
+            "placar": "2 x 1",
+            "resultado": "V",
+            "resultado_label": "Vitoria"
+          }
+        ]
+      },
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "2",
+          "probabilidade": 0.45864620236057835,
+          "confianca": "MEDIUM",
+          "justificativa": "Chelsea projeta ≈1.6 gol(s) vs ≈1.2 do adversário. Prob vitória: 45.9% (margem: 18.5 p.p.)",
+          "edge": 0.1846,
+          "odd_decimal": 1.69,
+          "ev": -0.2312,
+          "ev_bruto": -0.2249,
+          "prob_mercado_justa": 0.5966,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER_2.5",
+          "probabilidade": 0.5410162835452434,
+          "confianca": "LOW",
+          "justificativa": "Gols esperados no jogo: ≈2.8. OVER 2.5: 54.1% de probabilidade",
+          "edge": 0.041,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER_1.5",
+          "probabilidade": 0.7109,
+          "confianca": "HIGH",
+          "justificativa": "Pelo menos 2 gols no jogo. xG total: ≈2.8. | Forma: 50% casa marca, 70% visit marca",
+          "edge": 0.2109,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "BTTS",
+          "opcao": "NO",
+          "probabilidade": 0.5122,
+          "confianca": "LOW",
+          "justificativa": "xG: 1.2 (casa) x 1.6 (fora). Ambas marcam - Nao: 51.2% | Forma 0j/1j consecutivos com gol",
+          "edge": 0.0122,
+          "odd_decimal": null,
+          "ev": null,
+          "ev_bruto": null,
+          "prob_mercado_justa": null,
+          "valor_esperado_positivo": false,
+          "resultado_verificador": null
+        }
+      ]
     }
   ],
   "acertos_hoje": {
-    "acertos": 34,
-    "total": 70,
-    "taxa": 0.486
+    "acertos": 0,
+    "total": 0,
+    "taxa": null
   },
   "daily_tips_ids": [
     {
-      "casa": "SL Benfica",
-      "visitante": "Sporting CP",
-      "data": "2026-12-29T20:45:00Z",
+      "casa": "Fulham",
+      "visitante": "Arsenal",
+      "data": "2026-12-30T19:30:00Z",
       "tipo": "OVER_UNDER",
       "opcao": "OVER_1.5",
-      "probabilidade": 0.8535
+      "probabilidade": 0.8023
     },
     {
-      "casa": "Wrexham",
-      "visitante": "Blackburn",
-      "data": "2026-12-29T18:00:00Z",
+      "casa": "Aston Villa",
+      "visitante": "Liverpool",
+      "data": "2026-12-30T20:15:00Z",
       "tipo": "OVER_UNDER",
       "opcao": "OVER_1.5",
-      "probabilidade": 0.8514
-    },
-    {
-      "casa": "Everton",
-      "visitante": "Man City",
-      "data": "2026-12-29T20:15:00Z",
-      "tipo": "OVER_UNDER",
-      "opcao": "OVER_1.5",
-      "probabilidade": 0.8358
+      "probabilidade": 0.8021
     }
   ],
-  "daily_tips_date": "2026-12-29",
+  "daily_tips_date": "2026-12-30",
   "recovery_tip": {
     "ativo": false
   },
-  "recovery_tip_date": "2026-12-29"
+  "recovery_tip_date": "2026-12-30"
 }
