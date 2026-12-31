@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:18:15-03:00",
+  "generated_at": "2026-12-31T19:25:34-03:00",
   "analysis_date": "2026-12-31",
   "total_jogos": 9,
   "temporada": 2026,
@@ -180,30 +180,30 @@
       "game_id": 21718399,
       "competicao": "NBA",
       "data": "2026-12-31T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 1:51",
+      "tempo": "Final",
       "times": {
         "casa": "Cleveland Cavaliers",
         "visitante": "LA Clippers",
         "abrev_casa": "CLE",
         "abrev_visit": "LAC"
       },
-      "placar_casa": 130,
-      "placar_visitante": 117,
+      "placar_casa": 135,
+      "placar_visitante": 123,
       "quarters": {
         "casa": [
           35,
           30,
           36,
-          29
+          34
         ],
         "visitante": [
           24,
           39,
           22,
-          32
+          38
         ]
       },
       "probabilidades": {
@@ -239,7 +239,7 @@
           "confianca": "HIGH",
           "justificativa": "Cleveland Cavaliers favorito com 86.8% de chance (spread esperado: +12.1 pts).",
           "edge": 0.735,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -249,7 +249,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 238.9 pts. Linha: 239.5. Tendência de UNDER.",
           "edge": 0.0058,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -258,7 +258,7 @@
           "confianca": "HIGH",
           "justificativa": "Cleveland Cavaliers favorito por ~12.1 pontos.",
           "edge": 0.605,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         }
       ]
     },
@@ -266,30 +266,30 @@
       "game_id": 21718400,
       "competicao": "NBA",
       "data": "2026-12-31T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 3:34",
+      "tempo": "Final",
       "times": {
         "casa": "Indiana Pacers",
         "visitante": "Orlando Magic",
         "abrev_casa": "IND",
         "abrev_visit": "ORL"
       },
-      "placar_casa": 96,
-      "placar_visitante": 128,
+      "placar_casa": 110,
+      "placar_visitante": 135,
       "quarters": {
         "casa": [
           19,
           27,
           26,
-          24
+          38
         ],
         "visitante": [
           32,
           29,
           36,
-          31
+          38
         ]
       },
       "probabilidades": {
@@ -325,7 +325,7 @@
           "confianca": "MEDIUM",
           "justificativa": "Indiana Pacers favorito com 61.6% de chance (spread esperado: +3.1 pts).",
           "edge": 0.2324,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -335,7 +335,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 224.8 pts. Linha: 225.5. Tendência de UNDER.",
           "edge": 0.0068,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         },
         {
           "tipo": "SPREAD",
@@ -344,7 +344,7 @@
           "confianca": "LOW",
           "justificativa": "Indiana Pacers favorito por ~3.1 pontos.",
           "edge": 0.155,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -801,8 +801,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 5,
-    "total": 6,
-    "taxa": 0.8333
+    "acertos": 7,
+    "total": 12,
+    "taxa": 0.5833
   }
 }
