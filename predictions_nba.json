@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:23:28-03:00",
+  "generated_at": "2026-12-31T17:31:26-03:00",
   "analysis_date": "2026-12-31",
   "total_jogos": 9,
   "temporada": 2026,
@@ -8,30 +8,30 @@
       "game_id": 21718397,
       "competicao": "NBA",
       "data": "2026-12-31T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 2:31",
+      "tempo": "Final",
       "times": {
         "casa": "Charlotte Hornets",
         "visitante": "San Antonio Spurs",
         "abrev_casa": "CHA",
         "abrev_visit": "SAS"
       },
-      "placar_casa": 88,
-      "placar_visitante": 109,
+      "placar_casa": 93,
+      "placar_visitante": 115,
       "quarters": {
         "casa": [
           29,
           29,
           14,
-          16
+          21
         ],
         "visitante": [
           24,
           31,
           27,
-          27
+          33
         ]
       },
       "probabilidades": {
@@ -67,7 +67,7 @@
           "confianca": "HIGH",
           "justificativa": "San Antonio Spurs favorito com 93.8% de chance (spread esperado: -17.5 pts).",
           "edge": 0.8754,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -77,7 +77,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 210.3 pts. Linha: 210.5. Tendência de UNDER.",
           "edge": 0.0019,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "SPREAD",
@@ -86,7 +86,7 @@
           "confianca": "HIGH",
           "justificativa": "San Antonio Spurs favorito por ~17.5 pontos.",
           "edge": 0.875,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -97,24 +97,24 @@
       "status": "IN_PLAY",
       "status_display": "1st Qtr",
       "periodo": 1,
-      "tempo": "Q1 5:57",
+      "tempo": "Q1 2:49",
       "times": {
         "casa": "Atlanta Hawks",
         "visitante": "Milwaukee Bucks",
         "abrev_casa": "ATL",
         "abrev_visit": "MIL"
       },
-      "placar_casa": 14,
-      "placar_visitante": 13,
+      "placar_casa": 23,
+      "placar_visitante": 21,
       "quarters": {
         "casa": [
-          14,
+          23,
           0,
           0,
           0
         ],
         "visitante": [
-          13,
+          21,
           0,
           0,
           0
@@ -183,24 +183,24 @@
       "status": "IN_PLAY",
       "status_display": "1st Qtr",
       "periodo": 1,
-      "tempo": "Q1 5:30",
+      "tempo": "Q1 2:33",
       "times": {
         "casa": "Cleveland Cavaliers",
         "visitante": "LA Clippers",
         "abrev_casa": "CLE",
         "abrev_visit": "LAC"
       },
-      "placar_casa": 22,
-      "placar_visitante": 12,
+      "placar_casa": 26,
+      "placar_visitante": 22,
       "quarters": {
         "casa": [
-          22,
+          26,
           0,
           0,
           0
         ],
         "visitante": [
-          12,
+          22,
           0,
           0,
           0
@@ -269,24 +269,24 @@
       "status": "IN_PLAY",
       "status_display": "1st Qtr",
       "periodo": 1,
-      "tempo": "Q1 5:40",
+      "tempo": "Q1 2:27",
       "times": {
         "casa": "Indiana Pacers",
         "visitante": "Orlando Magic",
         "abrev_casa": "IND",
         "abrev_visit": "ORL"
       },
-      "placar_casa": 10,
-      "placar_visitante": 14,
+      "placar_casa": 17,
+      "placar_visitante": 25,
       "quarters": {
         "casa": [
-          10,
+          17,
           0,
           0,
           0
         ],
         "visitante": [
-          14,
+          25,
           0,
           0,
           0
@@ -801,8 +801,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 0,
-    "total": 0,
-    "taxa": null
+    "acertos": 2,
+    "total": 3,
+    "taxa": 0.6667
   }
 }
