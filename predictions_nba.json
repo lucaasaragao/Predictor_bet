@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:22:47-03:00",
+  "generated_at": "2026-12-31T22:30:40-03:00",
   "analysis_date": "2026-12-31",
   "total_jogos": 9,
   "temporada": 2026,
@@ -438,10 +438,10 @@
       "game_id": 21718402,
       "competicao": "NBA",
       "data": "2026-12-31T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "4th Qtr",
+      "status": "FINISHED",
+      "status_display": "Final",
       "periodo": 4,
-      "tempo": "Q4 :32.4",
+      "tempo": "Final",
       "times": {
         "casa": "Sacramento Kings",
         "visitante": "Brooklyn Nets",
@@ -497,7 +497,7 @@
           "confianca": "MEDIUM",
           "justificativa": "Brooklyn Nets favorito com 58.4% de chance (spread esperado: -2.2 pts).",
           "edge": 0.1672,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "OVER_UNDER",
@@ -507,7 +507,7 @@
           "confianca": "LOW",
           "justificativa": "Total esperado de 233.6 pts. Linha: 233.5. Tendência de OVER.",
           "edge": 0.001,
-          "resultado_verificador": null
+          "resultado_verificador": "ACERTO"
         },
         {
           "tipo": "SPREAD",
@@ -516,7 +516,7 @@
           "confianca": "LOW",
           "justificativa": "Brooklyn Nets favorito por ~2.2 pontos.",
           "edge": 0.11,
-          "resultado_verificador": null
+          "resultado_verificador": "ERRO"
         }
       ]
     },
@@ -527,24 +527,24 @@
       "status": "IN_PLAY",
       "status_display": "1st Qtr",
       "periodo": 1,
-      "tempo": "Q1 6:14",
+      "tempo": "Q1 3:17",
       "times": {
         "casa": "New Orleans Pelicans",
         "visitante": "Los Angeles Lakers",
         "abrev_casa": "NOP",
         "abrev_visit": "LAL"
       },
-      "placar_casa": 10,
-      "placar_visitante": 23,
+      "placar_casa": 21,
+      "placar_visitante": 28,
       "quarters": {
         "casa": [
-          10,
+          21,
           0,
           0,
           0
         ],
         "visitante": [
-          23,
+          28,
           0,
           0,
           0
@@ -613,24 +613,24 @@
       "status": "IN_PLAY",
       "status_display": "1st Qtr",
       "periodo": 1,
-      "tempo": "Q1 6:05",
+      "tempo": "Q1 2:56",
       "times": {
         "casa": "Oklahoma City Thunder",
         "visitante": "Miami Heat",
         "abrev_casa": "OKC",
         "abrev_visit": "MIA"
       },
-      "placar_casa": 16,
-      "placar_visitante": 13,
+      "placar_casa": 21,
+      "placar_visitante": 15,
       "quarters": {
         "casa": [
-          16,
+          21,
           0,
           0,
           0
         ],
         "visitante": [
-          13,
+          15,
           0,
           0,
           0
@@ -801,8 +801,8 @@
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 7,
-    "total": 15,
-    "taxa": 0.4667
+    "acertos": 9,
+    "total": 18,
+    "taxa": 0.5
   }
 }
