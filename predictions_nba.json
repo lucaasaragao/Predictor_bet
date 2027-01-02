@@ -1,451 +1,795 @@
 {
-  "generated_at": "2027-01-01T22:45:12-03:00",
-  "analysis_date": "2027-01-01",
-  "total_jogos": 6,
+  "generated_at": "2027-01-02T05:48:16-03:00",
+  "analysis_date": "2027-01-02",
+  "total_jogos": 10,
   "temporada": 2026,
   "jogos": [
     {
-      "game_id": 21718407,
+      "game_id": 21718413,
       "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
-      "status": "FINISHED",
-      "status_display": "Final",
-      "periodo": 4,
-      "tempo": "Final",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-02T18:00:00Z",
+      "periodo": 0,
+      "tempo": "",
       "times": {
-        "casa": "Washington Wizards",
-        "visitante": "San Antonio Spurs",
-        "abrev_casa": "WAS",
-        "abrev_visit": "SAS"
+        "casa": "Charlotte Hornets",
+        "visitante": "Cleveland Cavaliers",
+        "abrev_casa": "CHA",
+        "abrev_visit": "CLE"
       },
-      "placar_casa": 101,
-      "placar_visitante": 120,
+      "placar_casa": null,
+      "placar_visitante": null,
       "quarters": {
         "casa": [
-          31,
-          22,
-          20,
-          28
+          null,
+          null,
+          null,
+          null
         ],
         "visitante": [
-          38,
-          24,
-          37,
-          21
+          null,
+          null,
+          null,
+          null
         ]
       },
       "probabilidades": {
-        "casa": 0.078,
-        "visitante": 0.922
+        "casa": 0.1811,
+        "visitante": 0.8189
       },
       "favorito": {
-        "nome": "San Antonio Spurs",
-        "prob": 0.922,
-        "vantagem": 0.844
+        "nome": "Cleveland Cavaliers",
+        "prob": 0.8189,
+        "vantagem": 0.6378
       },
       "pts_esperados": {
-        "casa": 107.0,
-        "visitante": 122.9,
-        "total": 229.9
+        "casa": 105.2,
+        "visitante": 114.9,
+        "total": 220.1
       },
-      "spread_esperado": -16.0,
+      "spread_esperado": -9.8,
       "mercados": {
-        "over_linha": 230.5,
-        "prob_over": 0.4971,
-        "prob_under": 0.5029
-      },
-      "forma": {
-        "casa": 0.0,
-        "visitante": 0.714
-      },
-      "leitura_rapida": "San Antonio Spurs favorito com 92.2% de chance. Spread esperado de 16.0 pts. Total projetado: 229.9 pts.",
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "VISIT",
-          "probabilidade": 0.922,
-          "confianca": "HIGH",
-          "justificativa": "San Antonio Spurs favorito com 92.2% de chance (spread esperado: -16.0 pts).",
-          "edge": 0.844,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER",
-          "linha": 230.5,
-          "probabilidade": 0.5029,
-          "confianca": "LOW",
-          "justificativa": "Total esperado de 229.9 pts. Linha: 230.5. Tendência de UNDER.",
-          "edge": 0.0058,
-          "resultado_verificador": "ACERTO"
-        },
-        {
-          "tipo": "SPREAD",
-          "opcao": "-16.0",
-          "probabilidade": 0.922,
-          "confianca": "HIGH",
-          "justificativa": "San Antonio Spurs favorito por ~16.0 pontos.",
-          "edge": 0.8,
-          "resultado_verificador": "ERRO"
-        }
-      ]
-    },
-    {
-      "game_id": 21718408,
-      "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Half",
-      "times": {
-        "casa": "Detroit Pistons",
-        "visitante": "Orlando Magic",
-        "abrev_casa": "DET",
-        "abrev_visit": "ORL"
-      },
-      "placar_casa": 65,
-      "placar_visitante": 54,
-      "quarters": {
-        "casa": [
-          34,
-          31,
-          0,
-          0
-        ],
-        "visitante": [
-          23,
-          31,
-          0,
-          0
-        ]
-      },
-      "probabilidades": {
-        "casa": 0.863,
-        "visitante": 0.137
-      },
-      "favorito": {
-        "nome": "Detroit Pistons",
-        "prob": 0.863,
-        "vantagem": 0.726
-      },
-      "pts_esperados": {
-        "casa": 116.8,
-        "visitante": 104.9,
-        "total": 221.7
-      },
-      "spread_esperado": 11.9,
-      "mercados": {
-        "over_linha": 221.5,
-        "prob_over": 0.501,
-        "prob_under": 0.499
-      },
-      "forma": {
-        "casa": 0.557,
-        "visitante": 0.757
-      },
-      "leitura_rapida": "Detroit Pistons favorito com 86.3% de chance. Spread esperado de 11.9 pts. Total projetado: 221.7 pts.",
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "CASA",
-          "probabilidade": 0.863,
-          "confianca": "HIGH",
-          "justificativa": "Detroit Pistons favorito com 86.3% de chance (spread esperado: +11.9 pts).",
-          "edge": 0.726,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "OVER",
-          "linha": 221.5,
-          "probabilidade": 0.501,
-          "confianca": "LOW",
-          "justificativa": "Total esperado de 221.7 pts. Linha: 221.5. Tendência de OVER.",
-          "edge": 0.0019,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "SPREAD",
-          "opcao": "+11.9",
-          "probabilidade": 0.863,
-          "confianca": "HIGH",
-          "justificativa": "Detroit Pistons favorito por ~11.9 pontos.",
-          "edge": 0.595,
-          "resultado_verificador": null
-        }
-      ]
-    },
-    {
-      "game_id": 21718409,
-      "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Half",
-      "times": {
-        "casa": "Toronto Raptors",
-        "visitante": "LA Clippers",
-        "abrev_casa": "TOR",
-        "abrev_visit": "LAC"
-      },
-      "placar_casa": 60,
-      "placar_visitante": 47,
-      "quarters": {
-        "casa": [
-          33,
-          27,
-          0,
-          0
-        ],
-        "visitante": [
-          29,
-          18,
-          0,
-          0
-        ]
-      },
-      "probabilidades": {
-        "casa": 0.8149,
-        "visitante": 0.1851
-      },
-      "favorito": {
-        "nome": "Toronto Raptors",
-        "prob": 0.8149,
-        "vantagem": 0.6298
-      },
-      "pts_esperados": {
-        "casa": 119.2,
-        "visitante": 109.7,
-        "total": 228.9
-      },
-      "spread_esperado": 9.6,
-      "mercados": {
-        "over_linha": 229.5,
-        "prob_over": 0.4971,
-        "prob_under": 0.5029
-      },
-      "forma": {
-        "casa": 0.0,
-        "visitante": 0.271
-      },
-      "leitura_rapida": "Toronto Raptors favorito com 81.5% de chance. Spread esperado de 9.6 pts. Total projetado: 228.9 pts.",
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "CASA",
-          "probabilidade": 0.8149,
-          "confianca": "HIGH",
-          "justificativa": "Toronto Raptors favorito com 81.5% de chance (spread esperado: +9.6 pts).",
-          "edge": 0.6298,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER",
-          "linha": 229.5,
-          "probabilidade": 0.5029,
-          "confianca": "LOW",
-          "justificativa": "Total esperado de 228.9 pts. Linha: 229.5. Tendência de UNDER.",
-          "edge": 0.0058,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "SPREAD",
-          "opcao": "+9.6",
-          "probabilidade": 0.8149,
-          "confianca": "HIGH",
-          "justificativa": "Toronto Raptors favorito por ~9.6 pontos.",
-          "edge": 0.48,
-          "resultado_verificador": null
-        }
-      ]
-    },
-    {
-      "game_id": 21718410,
-      "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "2nd Qtr",
-      "periodo": 2,
-      "tempo": "Q2 8:52",
-      "times": {
-        "casa": "Milwaukee Bucks",
-        "visitante": "Philadelphia 76ers",
-        "abrev_casa": "MIL",
-        "abrev_visit": "PHI"
-      },
-      "placar_casa": 21,
-      "placar_visitante": 31,
-      "quarters": {
-        "casa": [
-          19,
-          2,
-          0,
-          0
-        ],
-        "visitante": [
-          29,
-          2,
-          0,
-          0
-        ]
-      },
-      "probabilidades": {
-        "casa": 0.1236,
-        "visitante": 0.8764
-      },
-      "favorito": {
-        "nome": "Philadelphia 76ers",
-        "prob": 0.8764,
-        "vantagem": 0.7528
-      },
-      "pts_esperados": {
-        "casa": 108.8,
-        "visitante": 121.5,
-        "total": 230.3
-      },
-      "spread_esperado": -12.7,
-      "mercados": {
-        "over_linha": 230.5,
-        "prob_over": 0.499,
-        "prob_under": 0.501
-      },
-      "forma": {
-        "casa": 0.0,
-        "visitante": 0.843
-      },
-      "leitura_rapida": "Philadelphia 76ers favorito com 87.6% de chance. Spread esperado de 12.7 pts. Total projetado: 230.3 pts.",
-      "palpites": [
-        {
-          "tipo": "WINNER",
-          "opcao": "VISIT",
-          "probabilidade": 0.8764,
-          "confianca": "HIGH",
-          "justificativa": "Philadelphia 76ers favorito com 87.6% de chance (spread esperado: -12.7 pts).",
-          "edge": 0.7528,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "OVER_UNDER",
-          "opcao": "UNDER",
-          "linha": 230.5,
-          "probabilidade": 0.501,
-          "confianca": "LOW",
-          "justificativa": "Total esperado de 230.3 pts. Linha: 230.5. Tendência de UNDER.",
-          "edge": 0.0019,
-          "resultado_verificador": null
-        },
-        {
-          "tipo": "SPREAD",
-          "opcao": "-12.7",
-          "probabilidade": 0.8764,
-          "confianca": "HIGH",
-          "justificativa": "Philadelphia 76ers favorito por ~12.7 pontos.",
-          "edge": 0.635,
-          "resultado_verificador": null
-        }
-      ]
-    },
-    {
-      "game_id": 21718411,
-      "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
-      "status": "IN_PLAY",
-      "status_display": "1st Qtr",
-      "periodo": 1,
-      "tempo": "Q1 9:57",
-      "times": {
-        "casa": "Houston Rockets",
-        "visitante": "Dallas Mavericks",
-        "abrev_casa": "HOU",
-        "abrev_visit": "DAL"
-      },
-      "placar_casa": 2,
-      "placar_visitante": 2,
-      "quarters": {
-        "casa": [
-          2,
-          0,
-          0,
-          0
-        ],
-        "visitante": [
-          2,
-          0,
-          0,
-          0
-        ]
-      },
-      "probabilidades": {
-        "casa": 0.8699,
-        "visitante": 0.1301
-      },
-      "favorito": {
-        "nome": "Houston Rockets",
-        "prob": 0.8699,
-        "vantagem": 0.7398
-      },
-      "pts_esperados": {
-        "casa": 120.7,
-        "visitante": 108.4,
-        "total": 229.1
-      },
-      "spread_esperado": 12.3,
-      "mercados": {
-        "over_linha": 229.5,
+        "over_linha": 220.5,
         "prob_over": 0.4981,
         "prob_under": 0.5019
       },
       "forma": {
-        "casa": 0.714,
-        "visitante": 0.4
+        "casa": 0.114,
+        "visitante": 0.686
       },
-      "leitura_rapida": "Houston Rockets favorito com 87.0% de chance. Spread esperado de 12.3 pts. Total projetado: 229.1 pts.",
+      "leitura_rapida": "Cleveland Cavaliers favorito com 81.9% de chance. Spread esperado de 9.8 pts. Total projetado: 220.1 pts.",
       "palpites": [
         {
           "tipo": "WINNER",
-          "opcao": "CASA",
-          "probabilidade": 0.8699,
+          "opcao": "VISIT",
+          "probabilidade": 0.8189,
           "confianca": "HIGH",
-          "justificativa": "Houston Rockets favorito com 87.0% de chance (spread esperado: +12.3 pts).",
-          "edge": 0.7398,
+          "justificativa": "Cleveland Cavaliers favorito com 81.9% de chance (spread esperado: -9.8 pts).",
+          "edge": 0.6378,
           "resultado_verificador": null
         },
         {
           "tipo": "OVER_UNDER",
           "opcao": "UNDER",
-          "linha": 229.5,
+          "linha": 220.5,
           "probabilidade": 0.5019,
           "confianca": "LOW",
-          "justificativa": "Total esperado de 229.1 pts. Linha: 229.5. Tendência de UNDER.",
+          "justificativa": "Total esperado de 220.1 pts. Linha: 220.5. Tendência de UNDER.",
           "edge": 0.0039,
           "resultado_verificador": null
         },
         {
           "tipo": "SPREAD",
-          "opcao": "+12.3",
-          "probabilidade": 0.8699,
+          "opcao": "-9.8",
+          "probabilidade": 0.8189,
           "confianca": "HIGH",
-          "justificativa": "Houston Rockets favorito por ~12.3 pontos.",
-          "edge": 0.615,
+          "justificativa": "Cleveland Cavaliers favorito por ~9.8 pontos.",
+          "edge": 0.49,
           "resultado_verificador": null
         }
       ]
     },
     {
-      "game_id": 21718412,
+      "game_id": 21718415,
       "competicao": "NBA",
-      "data": "2027-01-01T00:00:00.000Z",
+      "data": "2027-01-02T00:00:00.000Z",
       "status": "SCHEDULED",
-      "status_display": "2027-01-02T02:30:00Z",
+      "status_display": "2027-01-02T22:00:00Z",
       "periodo": 0,
       "tempo": "",
       "times": {
-        "casa": "Utah Jazz",
+        "casa": "Denver Nuggets",
+        "visitante": "New York Knicks",
+        "abrev_casa": "DEN",
+        "abrev_visit": "NYK"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.4545,
+        "visitante": 0.5455
+      },
+      "favorito": {
+        "nome": "New York Knicks",
+        "prob": 0.5455,
+        "vantagem": 0.091
+      },
+      "pts_esperados": {
+        "casa": 109.9,
+        "visitante": 111.1,
+        "total": 221.0
+      },
+      "spread_esperado": -1.2,
+      "mercados": {
+        "over_linha": 221.5,
+        "prob_over": 0.4976,
+        "prob_under": 0.5024
+      },
+      "forma": {
+        "casa": 0.843,
+        "visitante": 0.729
+      },
+      "leitura_rapida": "New York Knicks favorito com 54.5% de chance. Spread esperado de 1.2 pts. Total projetado: 221.0 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "VISIT",
+          "probabilidade": 0.5455,
+          "confianca": "LOW",
+          "justificativa": "New York Knicks favorito com 54.5% de chance (spread esperado: -1.2 pts).",
+          "edge": 0.091,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 221.5,
+          "probabilidade": 0.5024,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 221.0 pts. Linha: 221.5. Tendência de UNDER.",
+          "edge": 0.0048,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "-1.2",
+          "probabilidade": 0.5455,
+          "confianca": "LOW",
+          "justificativa": "New York Knicks favorito por ~1.2 pontos.",
+          "edge": 0.06,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718416,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T00:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Indiana Pacers",
+        "visitante": "Minnesota Timberwolves",
+        "abrev_casa": "IND",
+        "abrev_visit": "MIN"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.163,
+        "visitante": 0.837
+      },
+      "favorito": {
+        "nome": "Minnesota Timberwolves",
+        "prob": 0.837,
+        "vantagem": 0.674
+      },
+      "pts_esperados": {
+        "casa": 107.4,
+        "visitante": 118.0,
+        "total": 225.4
+      },
+      "spread_esperado": -10.6,
+      "mercados": {
+        "over_linha": 225.5,
+        "prob_over": 0.4995,
+        "prob_under": 0.5005
+      },
+      "forma": {
+        "casa": 0.357,
+        "visitante": 0.8
+      },
+      "leitura_rapida": "Minnesota Timberwolves favorito com 83.7% de chance. Spread esperado de 10.6 pts. Total projetado: 225.4 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "VISIT",
+          "probabilidade": 0.837,
+          "confianca": "HIGH",
+          "justificativa": "Minnesota Timberwolves favorito com 83.7% de chance (spread esperado: -10.6 pts).",
+          "edge": 0.674,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 225.5,
+          "probabilidade": 0.5005,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 225.4 pts. Linha: 225.5. Tendência de UNDER.",
+          "edge": 0.001,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "-10.6",
+          "probabilidade": 0.837,
+          "confianca": "HIGH",
+          "justificativa": "Minnesota Timberwolves favorito por ~10.6 pontos.",
+          "edge": 0.53,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718417,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T00:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "New Orleans Pelicans",
+        "visitante": "Miami Heat",
+        "abrev_casa": "NOP",
+        "abrev_visit": "MIA"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.3162,
+        "visitante": 0.6838
+      },
+      "favorito": {
+        "nome": "Miami Heat",
+        "prob": 0.6838,
+        "vantagem": 0.3676
+      },
+      "pts_esperados": {
+        "casa": 125.5,
+        "visitante": 130.5,
+        "total": 256.0
+      },
+      "spread_esperado": -5.0,
+      "mercados": {
+        "over_linha": 256.5,
+        "prob_over": 0.4976,
+        "prob_under": 0.5024
+      },
+      "forma": {
+        "casa": 0.286,
+        "visitante": 1.0
+      },
+      "leitura_rapida": "Miami Heat favorito com 68.4% de chance. Spread esperado de 5.0 pts. Total projetado: 256.0 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "VISIT",
+          "probabilidade": 0.6838,
+          "confianca": "HIGH",
+          "justificativa": "Miami Heat favorito com 68.4% de chance (spread esperado: -5.0 pts).",
+          "edge": 0.3676,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 256.5,
+          "probabilidade": 0.5024,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 256.0 pts. Linha: 256.5. Tendência de UNDER.",
+          "edge": 0.0048,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "-5.0",
+          "probabilidade": 0.6838,
+          "confianca": "MEDIUM",
+          "justificativa": "Miami Heat favorito por ~5.0 pontos.",
+          "edge": 0.25,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718418,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T00:30:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Atlanta Hawks",
+        "visitante": "Dallas Mavericks",
+        "abrev_casa": "ATL",
+        "abrev_visit": "DAL"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.7171,
+        "visitante": 0.2829
+      },
+      "favorito": {
+        "nome": "Atlanta Hawks",
+        "prob": 0.7171,
+        "vantagem": 0.4342
+      },
+      "pts_esperados": {
+        "casa": 120.6,
+        "visitante": 114.6,
+        "total": 235.2
+      },
+      "spread_esperado": 6.0,
+      "mercados": {
+        "over_linha": 235.5,
+        "prob_over": 0.4985,
+        "prob_under": 0.5015
+      },
+      "forma": {
+        "casa": 0.643,
+        "visitante": 0.4
+      },
+      "leitura_rapida": "Atlanta Hawks favorito com 71.7% de chance. Spread esperado de 6.0 pts. Total projetado: 235.2 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "CASA",
+          "probabilidade": 0.7171,
+          "confianca": "HIGH",
+          "justificativa": "Atlanta Hawks favorito com 71.7% de chance (spread esperado: +6.0 pts).",
+          "edge": 0.4342,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 235.5,
+          "probabilidade": 0.5015,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 235.2 pts. Linha: 235.5. Tendência de UNDER.",
+          "edge": 0.0029,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "+6.0",
+          "probabilidade": 0.7171,
+          "confianca": "MEDIUM",
+          "justificativa": "Atlanta Hawks favorito por ~6.0 pontos.",
+          "edge": 0.3,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718420,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T01:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Chicago Bulls",
+        "visitante": "Los Angeles Lakers",
+        "abrev_casa": "CHI",
+        "abrev_visit": "LAL"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.114,
+        "visitante": 0.886
+      },
+      "favorito": {
+        "nome": "Los Angeles Lakers",
+        "prob": 0.886,
+        "vantagem": 0.772
+      },
+      "pts_esperados": {
+        "casa": 119.2,
+        "visitante": 132.5,
+        "total": 251.7
+      },
+      "spread_esperado": -13.3,
+      "mercados": {
+        "over_linha": 251.5,
+        "prob_over": 0.501,
+        "prob_under": 0.499
+      },
+      "forma": {
+        "casa": 0.514,
+        "visitante": 1.0
+      },
+      "leitura_rapida": "Los Angeles Lakers favorito com 88.6% de chance. Spread esperado de 13.3 pts. Total projetado: 251.7 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "VISIT",
+          "probabilidade": 0.886,
+          "confianca": "HIGH",
+          "justificativa": "Los Angeles Lakers favorito com 88.6% de chance (spread esperado: -13.3 pts).",
+          "edge": 0.772,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "OVER",
+          "linha": 251.5,
+          "probabilidade": 0.501,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 251.7 pts. Linha: 251.5. Tendência de OVER.",
+          "edge": 0.0019,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "-13.3",
+          "probabilidade": 0.886,
+          "confianca": "HIGH",
+          "justificativa": "Los Angeles Lakers favorito por ~13.3 pontos.",
+          "edge": 0.665,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718421,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T01:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Oklahoma City Thunder",
+        "visitante": "Utah Jazz",
+        "abrev_casa": "OKC",
+        "abrev_visit": "UTA"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.9207,
+        "visitante": 0.0793
+      },
+      "favorito": {
+        "nome": "Oklahoma City Thunder",
+        "prob": 0.9207,
+        "vantagem": 0.8414
+      },
+      "pts_esperados": {
+        "casa": 119.1,
+        "visitante": 103.2,
+        "total": 222.3
+      },
+      "spread_esperado": 15.8,
+      "mercados": {
+        "over_linha": 222.5,
+        "prob_over": 0.499,
+        "prob_under": 0.501
+      },
+      "forma": {
+        "casa": 0.243,
+        "visitante": 0.286
+      },
+      "leitura_rapida": "Oklahoma City Thunder favorito com 92.1% de chance. Spread esperado de 15.8 pts. Total projetado: 222.3 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "CASA",
+          "probabilidade": 0.9207,
+          "confianca": "HIGH",
+          "justificativa": "Oklahoma City Thunder favorito com 92.1% de chance (spread esperado: +15.8 pts).",
+          "edge": 0.8414,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 222.5,
+          "probabilidade": 0.501,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 222.3 pts. Linha: 222.5. Tendência de UNDER.",
+          "edge": 0.0019,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "+15.8",
+          "probabilidade": 0.9207,
+          "confianca": "HIGH",
+          "justificativa": "Oklahoma City Thunder favorito por ~15.8 pontos.",
+          "edge": 0.79,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718422,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T01:30:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Golden State Warriors",
+        "visitante": "Brooklyn Nets",
+        "abrev_casa": "GSW",
+        "abrev_visit": "BKN"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.8648,
+        "visitante": 0.1352
+      },
+      "favorito": {
+        "nome": "Golden State Warriors",
+        "prob": 0.8648,
+        "vantagem": 0.7296
+      },
+      "pts_esperados": {
+        "casa": 122.2,
+        "visitante": 110.2,
+        "total": 232.4
+      },
+      "spread_esperado": 12.0,
+      "mercados": {
+        "over_linha": 232.5,
+        "prob_over": 0.4995,
+        "prob_under": 0.5005
+      },
+      "forma": {
+        "casa": 0.114,
+        "visitante": 0.114
+      },
+      "leitura_rapida": "Golden State Warriors favorito com 86.5% de chance. Spread esperado de 12.0 pts. Total projetado: 232.4 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "CASA",
+          "probabilidade": 0.8648,
+          "confianca": "HIGH",
+          "justificativa": "Golden State Warriors favorito com 86.5% de chance (spread esperado: +12.0 pts).",
+          "edge": 0.7296,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 232.5,
+          "probabilidade": 0.5005,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 232.4 pts. Linha: 232.5. Tendência de UNDER.",
+          "edge": 0.001,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "+12.0",
+          "probabilidade": 0.8648,
+          "confianca": "HIGH",
+          "justificativa": "Golden State Warriors favorito por ~12.0 pontos.",
+          "edge": 0.6,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718423,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T02:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Phoenix Suns",
+        "visitante": "Sacramento Kings",
+        "abrev_casa": "PHX",
+        "abrev_visit": "SAC"
+      },
+      "placar_casa": null,
+      "placar_visitante": null,
+      "quarters": {
+        "casa": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "visitante": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "probabilidades": {
+        "casa": 0.9181,
+        "visitante": 0.0819
+      },
+      "favorito": {
+        "nome": "Phoenix Suns",
+        "prob": 0.9181,
+        "vantagem": 0.8362
+      },
+      "pts_esperados": {
+        "casa": 124.3,
+        "visitante": 108.6,
+        "total": 232.9
+      },
+      "spread_esperado": 15.6,
+      "mercados": {
+        "over_linha": 233.5,
+        "prob_over": 0.4971,
+        "prob_under": 0.5029
+      },
+      "forma": {
+        "casa": 0.843,
+        "visitante": 0.0
+      },
+      "leitura_rapida": "Phoenix Suns favorito com 91.8% de chance. Spread esperado de 15.6 pts. Total projetado: 232.9 pts.",
+      "palpites": [
+        {
+          "tipo": "WINNER",
+          "opcao": "CASA",
+          "probabilidade": 0.9181,
+          "confianca": "HIGH",
+          "justificativa": "Phoenix Suns favorito com 91.8% de chance (spread esperado: +15.6 pts).",
+          "edge": 0.8362,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "OVER_UNDER",
+          "opcao": "UNDER",
+          "linha": 233.5,
+          "probabilidade": 0.5029,
+          "confianca": "LOW",
+          "justificativa": "Total esperado de 232.9 pts. Linha: 233.5. Tendência de UNDER.",
+          "edge": 0.0058,
+          "resultado_verificador": null
+        },
+        {
+          "tipo": "SPREAD",
+          "opcao": "+15.6",
+          "probabilidade": 0.9181,
+          "confianca": "HIGH",
+          "justificativa": "Phoenix Suns favorito por ~15.6 pontos.",
+          "edge": 0.78,
+          "resultado_verificador": null
+        }
+      ]
+    },
+    {
+      "game_id": 21718424,
+      "competicao": "NBA",
+      "data": "2027-01-02T00:00:00.000Z",
+      "status": "SCHEDULED",
+      "status_display": "2027-01-03T03:00:00Z",
+      "periodo": 0,
+      "tempo": "",
+      "times": {
+        "casa": "Portland Trail Blazers",
         "visitante": "Boston Celtics",
-        "abrev_casa": "UTA",
+        "abrev_casa": "POR",
         "abrev_visit": "BOS"
       },
       "placar_casa": null,
@@ -465,57 +809,57 @@
         ]
       },
       "probabilidades": {
-        "casa": 0.0846,
-        "visitante": 0.9154
+        "casa": 0.4481,
+        "visitante": 0.5519
       },
       "favorito": {
         "nome": "Boston Celtics",
-        "prob": 0.9154,
-        "vantagem": 0.8308
+        "prob": 0.5519,
+        "vantagem": 0.1038
       },
       "pts_esperados": {
-        "casa": 102.3,
-        "visitante": 117.6,
-        "total": 219.9
+        "casa": 110.2,
+        "visitante": 111.6,
+        "total": 221.8
       },
-      "spread_esperado": -15.4,
+      "spread_esperado": -1.3,
       "mercados": {
-        "over_linha": 220.5,
-        "prob_over": 0.4971,
-        "prob_under": 0.5029
+        "over_linha": 222.5,
+        "prob_over": 0.4966,
+        "prob_under": 0.5034
       },
       "forma": {
-        "casa": 0.286,
+        "casa": 0.557,
         "visitante": 0.471
       },
-      "leitura_rapida": "Boston Celtics favorito com 91.5% de chance. Spread esperado de 15.4 pts. Total projetado: 219.9 pts.",
+      "leitura_rapida": "Boston Celtics favorito com 55.2% de chance. Spread esperado de 1.3 pts. Total projetado: 221.8 pts.",
       "palpites": [
         {
           "tipo": "WINNER",
           "opcao": "VISIT",
-          "probabilidade": 0.9154,
-          "confianca": "HIGH",
-          "justificativa": "Boston Celtics favorito com 91.5% de chance (spread esperado: -15.4 pts).",
-          "edge": 0.8308,
+          "probabilidade": 0.5519,
+          "confianca": "LOW",
+          "justificativa": "Boston Celtics favorito com 55.2% de chance (spread esperado: -1.3 pts).",
+          "edge": 0.1038,
           "resultado_verificador": null
         },
         {
           "tipo": "OVER_UNDER",
           "opcao": "UNDER",
-          "linha": 220.5,
-          "probabilidade": 0.5029,
+          "linha": 222.5,
+          "probabilidade": 0.5034,
           "confianca": "LOW",
-          "justificativa": "Total esperado de 219.9 pts. Linha: 220.5. Tendência de UNDER.",
-          "edge": 0.0058,
+          "justificativa": "Total esperado de 221.8 pts. Linha: 222.5. Tendência de UNDER.",
+          "edge": 0.0068,
           "resultado_verificador": null
         },
         {
           "tipo": "SPREAD",
-          "opcao": "-15.4",
-          "probabilidade": 0.9154,
-          "confianca": "HIGH",
-          "justificativa": "Boston Celtics favorito por ~15.4 pontos.",
-          "edge": 0.77,
+          "opcao": "-1.3",
+          "probabilidade": 0.5519,
+          "confianca": "LOW",
+          "justificativa": "Boston Celtics favorito por ~1.3 pontos.",
+          "edge": 0.065,
           "resultado_verificador": null
         }
       ]
@@ -523,28 +867,28 @@
   ],
   "daily_tips_ids": [
     {
-      "casa": "Washington Wizards",
-      "visitante": "San Antonio Spurs",
-      "data": "2027-01-01T00:00:00.000Z"
+      "casa": "Oklahoma City Thunder",
+      "visitante": "Utah Jazz",
+      "data": "2027-01-02T00:00:00.000Z"
     },
     {
-      "casa": "Utah Jazz",
-      "visitante": "Boston Celtics",
-      "data": "2027-01-01T00:00:00.000Z"
+      "casa": "Phoenix Suns",
+      "visitante": "Sacramento Kings",
+      "data": "2027-01-02T00:00:00.000Z"
     },
     {
-      "casa": "Milwaukee Bucks",
-      "visitante": "Philadelphia 76ers",
-      "data": "2027-01-01T00:00:00.000Z"
+      "casa": "Chicago Bulls",
+      "visitante": "Los Angeles Lakers",
+      "data": "2027-01-02T00:00:00.000Z"
     }
   ],
-  "daily_tips_date": "2027-01-01",
+  "daily_tips_date": "2027-01-02",
   "recovery_tip": {
     "ativo": false
   },
   "acertos_hoje": {
-    "acertos": 2,
-    "total": 3,
-    "taxa": 0.6667
+    "acertos": 0,
+    "total": 0,
+    "taxa": null
   }
 }
